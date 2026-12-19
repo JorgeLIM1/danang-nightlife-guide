@@ -47,6 +47,63 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,64 +128,192 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 황제안마, 삼십초 결론부터</p>
-<p>다낭 한인 안마 중 왕 대접받는 느낌을 원할 때 보기 좋은 자리</p>
-<p>Q. 현장 초이스와 체인지 되나요?</p>
+
+<div class="tldr">
+<h2>📌 30초 결론</h2>
+<ul>
+<li>다낭 한인 안마 중 <strong>"왕 대접받는 느낌"</strong>을 원할 때 보기 좋은 자리</li>
+<li>수질만 몰아붙이는 불건마보다 <strong>관리 정성·응대·마인드</strong> 쪽에 힘이 실리는 업소</li>
+<li>세신이나 샤워 후 관리를 <strong>차분하게</strong> 받고 싶은 형님에게 잘 맞습니다</li>
+<li><strong>비추는 사람:</strong> 텐프로급 외모와 화끈한 자극만 찾는 분</li>
+<li><strong>100% 예약제.</strong> 워크인은 풀부킹 입구컷 — 에이스 관리사 선배정 받고 가셔야 안 망합니다</li>
+</ul>
+</div>
+
+<p class="imgnote">이미지는 분위기 참고용입니다</p>
+
+<div class="keybox">
+<h2>⚡ 자주 묻는 질문, 미리 답부터</h2>
+<div class="qa">
+<h3>Q. 현장 초이스와 체인지 되나요?</h3>
 <p>현장 상황에 따라 다릅니다. 출근부가 여유 있으면 조율이 되지만, 예약이 몰리면 폭이 좁습니다. 마음에 너무 안 맞으면 마상무 통해 바로 말하는 게 낫습니다.</p>
-<p>Q. 세신도 받을 수 있나요?</p>
+</div>
+<div class="qa">
+<h3>Q. 세신도 받을 수 있나요?</h3>
 <p>세신은 예약 때 미리 말하는 걸 권합니다. 준비와 관리사 배정이 같이 맞아야 만족도가 좋습니다.</p>
-<p>황제안마, 워크인은 입구컷입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
-<p>이미지는 분위기 참고용입니다</p>
-<p>📌 마상무의 다낭 유흥 실전 가이드 더 보기</p>
-<p>다낭 애플스파</p>
-<p>다낭 수사우나</p>
-<p>다낭 마사지·스파 전체 보기</p>
-<p>소개 더보기 황제안마 영업 정보 - 주소·시간·언어 위치 문의 후 안내 영업시간 12:00 – 02:00 한국어 가능 (상주 직원 또는 한국어 메뉴) 특징 한인 안내 가능 · 프리미엄 안마 지향 · 세신 코스 가능 · 완전 예약 추천 · 원화·계좌이체 문의 7 다낭 불건마 23 곳 중 이번주 조회 7 위 · 매주 갱신 알아두기 다낭에 위치한 매장으로 한국어 응대, 영업시간은 12:00–02:00입니다. 자세한 주소·이용 안내는 정보 카드에서 확인하세요. 황제안마 메뉴와 코스 안내 발·전신 기본 코스부터 오일·아로마·스톤·커플 패키지까지 다낭 한인 마사지 매장 평균 라인업을 갖췄습니다. 가격은 코스에 적힌 그대로이며 봉사료 추가 청구는 없습니다. 코스 사이 추가 옵션이 있는 경우 사전 안내가 이루어집니다. 황제안마 위치와 가는 법 황제안마는 다낭에서 운영되는 마사지입니다. 상세 주소와 오시는 길은 예약 문의 시 안내드리며, 머무시는 숙소를 알려주시면 그 숙소 기준으로 이동 방법까지 함께 정리해 드립니다. 다낭 안에서 일정을 묶어 잡으시면 이동에 드는 시간을 줄이실 수 있습니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 황제안마 이용 팁 코스 시작 전 강도·온도 선호도와 알러지 여부를 미리 알려주시면 응대 만족도가 올라갑니다. 카톡으로 일행 인원·시간 알려주시면 예약과 차량 픽업 안내가 한 번에 가능합니다. 영수증은 결제 시 한 번 확인하시는 것이 안전합니다. 황제안마 실제 방문 후기 66개 66개 후기가 누적되어 있고 별점 평균은 4.64점입니다. 사진 후기와 텍스트 후기가 함께 정렬됩니다. 4.6 66 개 후기 5 점 48 4 점 13 3 점 4 2 점 1 1 점 0 최근 후기 “ 30대 직장인입니다. 방문해본 결과 생각보다 관리가 잘 ” · 익명9287 · 2026년 8월 방문 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명6219 5.0 2026년 7월 방문 약간 전기고문 받는 기분 의자에 앉아서 2:1 마사해주는데 너무 찌릿 짜릿 쪼릿 해서 한번 들러보는걸 추천한다 1 신고 익명9710 5.0 2026년 7월 방문 ㄹㅇ 미춋... 새벽에 2명이서 갈데없어서 여기 가봤는데 진짜 대박 1 신고 익명7630 5.0 2026년 7월 방문 새로 생겼다고 추천받고 갔는데 애들 와꾸는 상타치급은 아님.</p>
-<p>근데 아랫도리부분 뚫려있는 의자에 앉아서 ㄴㄹ랑 받는데, 와 이게 진짜 대박임</p>
-<p>수질만 몰아붙이는 불건마보다 관리 정성, 응대, 마인드 쪽에 힘이 실립니다</p>
-<p>세신이나 샤워 후 관리까지 차분하게 받고 싶은 형님에게 맞습니다</p>
-<p>추천은 대충 문질러주는 마사지 말고 대접받는 기분까지 챙기고 싶은 분, 비추는 텐프로급 외모와 자극만 찾는 분입니다</p>
-<p>황제안마는 100% 예약제입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
-<p>이미지는 분위기 참고용입니다</p>
-<p>마상무이 다낭에서 한인 마사지 몇 군데를 계속 돌려보면, 업소마다 결이 확실히 갈립니다. 어떤 곳은 시설로 밀고, 어떤 곳은 누루 수위로 밀고, 어떤 곳은 세신 하나로 손님을 잡습니다. 황제안마는 이름부터 부담스럽지만, 다녀본 기준으로는 과한 광고 문구보다 손님을 편하게 대하는 서비스 마인드 쪽이 먼저 보였습니다.</p>
-<p>마상무이 손님인 척 들어가 보고, 예약으로 보낸 형님들 피드백도 다시 받아봤습니다. 디시 후기처럼 자극적인 말만 긁어오면 황제안마 같은 업소는 오히려 설명이 빗나갑니다. 여기는 한 방에 터지는 화끈함보다, 입장부터 퇴장까지 덜 불편하고 덜 어색하게 관리받는 쪽에 강점이 있습니다.</p>
-<p>그래서 마상무은 황제안마를 다낭 첫날이나 일정 중간에 넣는 편입니다. 비행 피로가 남아 있고, 술자리 전후로 몸이 무거울 때, 괜히 로컬 마사지에서 말 안 통해 헤매기 싫은 형님들에게 황제안마가 잘 맞습니다. 황제안마는 한인 응대가 익숙하고, 예약으로 들어가면 설명도 빠르게 정리됩니다.</p>
-<h2>1. 황제안마의 자리, 왕 대접받는 한인 안마</h2>
-<p>황제안마의 포인트는 이름값입니다. 진짜 왕궁 같은 허세를 말하는 게 아닙니다. 손님이 들어왔을 때 안내가 끊기지 않고, 코스 설명이 길게 늘어지지 않고, 관리사가 대충 시간만 때우는 느낌을 줄이는 쪽입니다. 마상무은 이런 부분을 꽤 중요하게 봅니다. 몸 풀러 갔는데 시작부터 눈치 보고 물어봐야 하면 그 순간부터 이미 피곤합니다.</p>
-<p>다낭 한인 마사지 중에는 수위가 강한 불건마도 있고, 조용한 스파도 있습니다. 황제안마는 그 중간에서 프리미엄 안마라는 말을 쓰기 좋은 포지션입니다. 너무 로컬스럽지 않고, 너무 병원식 건전 마사지처럼 밋밋하지도 않습니다. 수질만 보고 달리는 형님보다, 관리사가 손님 응대하는 태도와 코스 흐름을 보는 형님에게 더 잘 맞습니다.</p>
-<p>이미지는 분위기 참고용입니다</p>
-<p>마상무이 황제안마를 다녀본 기준으로 좋게 보는 지점은 작은 배려입니다. 샤워 안내, 압 조절, 관리 중 말 걸어도 되는 분위기, 끝나고 나갈 때 정리되는 흐름이 무난합니다. 이런 게 별것 아닌 것 같아도 낯선 도시에서 피로 풀러 간 형님들에게는 꽤 큽니다. 황제안마 후기를 볼 때도 외모 한 줄보다 이런 흐름을 같이 봐야 내상을 줄입니다.</p>
-<h2>2. 솔직한 단점, 기대치 잡고 가야 합니다 (내상 방지)</h2>
-<p>황제안마가 모든 취향을 다 잡는 곳은 아닙니다. 마상무이 먼저 선을 그어드리겠습니다. 화끈한 누루와 붐붐 이야기만 보고 움직이는 형님이면 황제안마보다 수위가 더 전면에 나오는 업소가 낫습니다. 황제안마는 왕 대접받는 느낌, 정돈된 응대, 차분한 안마 흐름이 장점이지, 자극을 끝까지 몰아붙이는 타입으로만 보면 결이 다릅니다.</p>
-<p>수질도 기대치를 잡아야 합니다. 에이스가 붙으면 만족도가 확 올라가지만, 모든 출근부가 사진처럼 고정되는 구조는 아닙니다. 다낭 마사지 업소는 당일 컨디션, 예약 밀림, 관리사 휴무에 따라 느낌이 달라집니다. 마상무이 예약을 잡을 때 관리 성향을 먼저 찌르는 이유가 여기 있습니다. 얼굴만 보고 고르면 오히려 마인드에서 갈릴 수 있습니다.</p>
-<p>또 하나, 프리미엄이라는 말 때문에 호텔 스파급 신축 인테리어만 상상하면 아쉬울 수 있습니다. 황제안마는 시설 과시형보다 관리 동선과 응대 쪽으로 보는 게 맞습니다. 마상무 기준으로는 깔끔하게 쉬고 나오는 데 문제 없는 수준이지만, 사진 찍고 감탄할 공간을 찾는 형님에게는 애플스파 같은 비교 후보도 같이 보라고 말합니다.</p>
-<h2>3. 시스템과 코스, 가격은 카톡 문의</h2>
-<p>황제안마 코스는 몸을 풀고 씻고 관리받는 흐름으로 이해하면 편합니다. 마상무이 안내할 때는 당일 가능한 관리사와 코스 구성을 먼저 확인하고, 형님 컨디션에 맞춰 잡습니다. 정확한 가격은 카톡 문의로 안내드립니다.</p>
-<p>A코스, 기본 전신 안마 중심</p>
-<p>B코스, 샤워 후 아로마 관리 중심</p>
-<p>C코스, 세신과 전신 관리 조합</p>
-<p>D코스, 사우나 느낌으로 몸을 풀고 관리까지 이어지는 구성</p>
-<p>E코스, 포핸드처럼 손이 많이 들어가는 집중 관리 구성</p>
-<p>이미지는 분위기 참고용입니다</p>
-<p>세신을 원하는 형님은 예약할 때 미리 말해야 합니다. 현장에서 갑자기 바꾸면 준비가 꼬일 수 있고, 관리사 배정도 달라질 수 있습니다. 누루 쪽을 기대하는 형님도 마찬가지입니다. 황제안마는 다낭 한인 안마라 한국어 응대가 비교적 편하지만, 원하는 결을 마상무에게 먼저 말해두는 게 훨씬 낫습니다.</p>
-<p>결제 안내.</p>
-<p>원화 현금과 한국 계좌이체는 카톡으로 먼저 확인하고 들어가면 편합니다. 환전이 애매한 날에는 마상무이 당일 기준으로 안내해드립니다. 카드보다 현장 상황이 단순한 결제 방식이 편한 경우가 많고, 금액은 본문에 쓰지 않습니다. 정확한 가격은 카톡 문의가 제일 깔끔합니다.</p>
-<h2>4. 실전 예약과 마상무 버프</h2>
-<p>황제안마는 워크인으로도 운 좋게 들어갈 수 있지만, 마상무은 예약을 권합니다. 프리미엄 안마는 빈방 하나보다 관리사 배정이 더 중요합니다. 황제안마에서 만족도가 갈리는 지점도 결국 누가 붙느냐, 어떤 흐름으로 들어가느냐입니다.</p>
-<p>방문 황금시간대는 저녁 식사 전과 술자리 끝나기 전입니다. 식사 전에는 관리사 컨디션이 덜 꺾이고, 술자리 끝나기 전에는 형님 몸이 풀려 있어서 압 조절과 세신 만족도가 좋습니다. 단, 마감 직전은 출근부가 줄 수 있으니 마상무 카톡으로 당일 예약표를 보고 들어가는 게 낫습니다.</p>
-<p>예약 하이패스, 대기 줄 줄이고 바로 안내받게 맞춥니다</p>
-<p>에이스 성향 체크, 외모보다 마인드 좋은 관리사부터 찔러봅니다</p>
-<p>코스 정리, 세신과 누루 기대치를 미리 맞춰 내상을 줄입니다</p>
-<p>결제 안내, 원화와 계좌이체 가능 여부를 들어가기 전 확인합니다</p>
-<p>일정 배치, 식사와 술자리 사이에 무리 없이 끼워 넣습니다</p>
-<p>이미지는 분위기 참고용입니다</p>
-<p>마상무이 황제안마를 잡아드릴 때 제일 먼저 묻는 건 형님 취향입니다. 조용히 쉬고 싶은지, 세신까지 시원하게 받을 건지, 관리사 마인드를 더 보는지에 따라 추천이 달라집니다. 황제안마는 이름만 보고 가는 곳이 아니라, 기대치를 맞춰 들어가야 만족도가 올라가는 업소입니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 결제는 원화나 한국 계좌이체 되나요?</p>
+</div>
+</div>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>영업시간</b> 12:00 – 02:00</li>
+<li><b>언어</b> 한국어 응대 가능 (상주 직원 또는 한국어 메뉴)</li>
+<li><b>특징</b> 한인 안내 가능 · 프리미엄 안마 지향 · 세신 코스 가능 · 완전 예약</li>
+<li><b>결제</b> 원화·계좌이체 문의 (카톡 기준)</li>
+<li><b>포지션</b> 다낭 불건마 23곳 중 이번주 조회 7위 · 매주 갱신</li>
+</ul>
+<p>다낭에 위치한 매장으로 한국어 응대가 가능하고, 영업시간은 12:00–02:00입니다. 자세한 주소·이용 안내는 예약 시 안내받으시면 됩니다.</p>
+</div>
+
+<h2>📌 마상무의 다낭 유흥 실전 가이드 더 보기</h2>
+<div class="relgrid">
+<a class="relcard" href="apple-spa.html"><b>다낭 애플스파</b><span>시설 코스트코, 감성 인테리어 비교 후보</span></a>
+<a class="relcard" href="su-sauna.html"><b>다낭 수사우나</b><span>누루 명가 계열, 한국어 직원 상주</span></a>
+<a class="relcard" href="../guide/danang-massage-guide.html"><b>마사지·스파 전체 보기</b><span>다낭 불건마 추천 TOP 7 솔직 비교</span></a>
+</div>
+
+<h2>🏆 1. 황제안마의 자리 — 왕 대접받는 한인 안마</h2>
+<p>황제안마의 포인트는 <strong>이름값</strong>입니다. 진짜 왕궁 같은 허세를 말하는 게 아닙니다. 손님이 들어왔을 때 안내가 끊기지 않고, 코스 설명이 길게 늘어지지 않고, 관리사가 대충 시간만 때우는 느낌을 줄이는 쪽입니다. 마상무는 이런 부분을 꽤 중요하게 봅니다. <strong>몸 풀러 갔는데 시작부터 눈치 보고 물어봐야 하면 그 순간부터 이미 피곤합니다.</strong></p>
+<p>다낭 한인 마사지 중에는 수위가 강한 불건마도 있고, 조용한 스파도 있습니다. 황제안마는 그 중간에서 <strong>"프리미엄 안마"</strong>라는 말을 쓰기 좋은 포지션입니다. 너무 로컬스럽지 않고, 너무 병원식 건전 마사지처럼 밋밋하지도 않습니다. 수질만 보고 달리는 형님보다, 관리사의 응대 태도와 코스 흐름을 보는 형님께 더 잘 맞습니다.</p>
+<p class="imgnote">이미지는 분위기 참고용입니다</p>
+<p>황제안마를 다녀본 기준으로 좋게 보는 지점은 <strong>작은 배려</strong>입니다. 샤워 안내, 압 조절, 관리 중 말 걸어도 되는 분위기, 끝나고 나갈 때 정리되는 흐름이 무난합니다. 이런 게 별것 아닌 것 같아도 낯선 도시에서 피로 풀러 간 형님들에게는 꽤 큽니다. 후기를 볼 때도 외모 한 줄보다 이런 흐름을 같이 봐야 <strong>내상을 줄입니다</strong>.</p>
+
+<h2>⚠️ 2. 솔직한 단점 — 기대치 잡고 가야 합니다 (내상 방지)</h2>
+<p>황제안마가 모든 취향을 다 잡는 곳은 아닙니다. 마상무가 먼저 선을 그어드리겠습니다. <strong>화끈한 누루와 붐붐 이야기만 보고 움직이는 형님이면</strong> 황제안마보다 수위가 더 전면에 나오는 업소가 낫습니다. 여기는 왕 대접받는 느낌, 정돈된 응대, 차분한 안마 흐름이 장점이지, 자극을 끝까지 몰아붙이는 타입이 아닙니다.</p>
+<p><strong>수질도 기대치를 잡아야 합니다.</strong> 에이스가 붙으면 만족도가 확 올라가지만, 모든 출근부가 사진처럼 고정되는 구조는 아닙니다. 다낭 마사지 업소는 당일 컨디션, 예약 밀림, 관리사 휴무에 따라 느낌이 달라집니다. 마상무가 예약을 잡을 때 관리 성향을 먼저 찌르는 이유가 여기 있습니다. 얼굴만 보고 고르면 오히려 마인드에서 갈릴 수 있습니다.</p>
+<div class="note">💡 또 하나 — "프리미엄"이라는 말 때문에 호텔 스파급 신축 인테리어만 상상하면 아쉬울 수 있습니다. 황제안마는 시설 과시형보다 관리 동선과 응대 쪽으로 보는 게 맞습니다. 사진 찍고 감탄할 공간을 찾는 형님에게는 <a href="apple-spa.html">애플스파</a> 같은 비교 후보도 같이 보라고 말합니다.</div>
+
+<h2>🧾 3. 시스템과 코스 — 가격은 카톡 문의</h2>
+<p>황제안마 코스는 <strong>몸을 풀고 → 씻고 → 관리받는</strong> 흐름으로 이해하면 편합니다. 마상무가 안내할 때는 당일 가능한 관리사와 코스 구성을 먼저 확인하고, 형님 컨디션에 맞춰 잡습니다. 정확한 가격은 카톡 문의로 안내드립니다.</p>
+<ul class="course">
+<li><b>A코스</b> 기본 전신 안마 중심</li>
+<li><b>B코스</b> 샤워 후 아로마 관리 중심</li>
+<li><b>C코스</b> 세신과 전신 관리 조합</li>
+<li><b>D코스</b> 사우나 느낌으로 몸을 풀고 관리까지 이어지는 구성</li>
+<li><b>E코스</b> 포핸드처럼 손이 많이 들어가는 집중 관리 구성</li>
+</ul>
+<p class="imgnote">이미지는 분위기 참고용입니다</p>
+<p><strong>세신을 원하는 형님은 예약 때 미리 말해야 합니다.</strong> 현장에서 갑자기 바꾸면 준비가 꼬일 수 있고, 관리사 배정도 달라질 수 있습니다. 누루 쪽을 기대하는 형님도 마찬가지입니다. 황제안마는 한인 안마라 한국어 응대가 비교적 편하지만, 원하는 결을 마상무에게 먼저 말해두는 게 훨씬 낫습니다.</p>
+<div class="note">💳 <b>결제 안내</b> — 원화 현금과 한국 계좌이체는 카톡으로 먼저 확인하고 들어가면 편합니다. 환전이 애매한 날에는 마상무가 당일 기준으로 안내해드립니다. 카드보다 현장 상황이 단순한 결제 방식이 편한 경우가 많고, 금액은 본문에 쓰지 않습니다. <strong>정확한 가격은 카톡 문의가 제일 깔끔합니다.</strong></div>
+
+<h2>🚀 4. 실전 예약과 마상무 버프</h2>
+<p>황제안마는 워크인으로도 운 좋게 들어갈 수 있지만, 마상무는 예약을 권합니다. 프리미엄 안마는 <strong>빈방 하나보다 관리사 배정이 더 중요합니다.</strong> 만족도가 갈리는 지점도 결국 누가 붙느냐, 어떤 흐름으로 들어가느냐입니다.</p>
+<p><strong>방문 황금시간대는 저녁 식사 전과 술자리 끝나기 전입니다.</strong> 식사 전에는 관리사 컨디션이 덜 꺾이고, 술자리 끝나기 전에는 형님 몸이 풀려 있어서 압 조절과 세신 만족도가 좋습니다. 단, 마감 직전은 출근부가 줄 수 있으니 마상무 카톡으로 당일 예약표를 보고 들어가는 게 낫습니다.</p>
+<ul class="checklist">
+<li><b>예약 하이패스</b> 대기 줄 줄이고 바로 안내받게 맞춥니다</li>
+<li><b>에이스 성향 체크</b> 외모보다 마인드 좋은 관리사부터 찔러봅니다</li>
+<li><b>코스 정리</b> 세신과 누루 기대치를 미리 맞춰 내상을 줄입니다</li>
+<li><b>결제 안내</b> 원화와 계좌이체 가능 여부를 들어가기 전 확인합니다</li>
+<li><b>일정 배치</b> 식사와 술자리 사이에 무리 없이 끼워 넣습니다</li>
+</ul>
+<p class="imgnote">이미지는 분위기 참고용입니다</p>
+<p>마상무가 황제안마를 잡아드릴 때 제일 먼저 묻는 건 <strong>형님 취향</strong>입니다. 조용히 쉬고 싶은지, 세신까지 시원하게 받을 건지, 관리사 마인드를 더 보는지에 따라 추천이 달라집니다. 황제안마는 이름만 보고 가는 곳이 아니라, <strong>기대치를 맞춰 들어가야 만족도가 올라가는</strong> 업소입니다.</p>
+
+<h2>❓ 자주 묻는 질문</h2>
+<div class="keybox">
+<div class="qa">
+<h3>Q. 결제는 원화나 한국 계좌이체 되나요?</h3>
 <p>가능 여부는 당일 현장 기준으로 확인합니다. 마상무 카톡으로 먼저 문의하면 원화 현금과 한국 계좌이체 쪽을 편하게 안내해드립니다.</p>
-<p>Q. 라스트오더는 몇시인가요?</p>
-<p>마감 직전 입장은 관리사 퇴근과 예약표에 따라 달라집니다. 늦게 움직이는 날은 마상무이 먼저 확인하고 가능한 시간만 안내합니다.</p>
-<p>안가본사람 한번 도전해보셈 가격도 크게 비싼느낌이 안듦 1 신고 익명9287 5.0 2026년 8월 방문 30대 직장인입니다. 방문해본 결과 생각보다 관리가 잘 되어 있어서 만족. 피로 풀기에는 확실히 괜찮았어요. 다음에 또 갈 듯. 0 신고 익명7031 4.0 2026년 8월 방문 40대 아재입니다ㅎㅎ 친구 추천으로 직원 응대는 친절했고 시간대 선택이 중요할 듯. 가격만 조금 더 합리적이면 5점 줄 듯. 돈 아깝다는 생각은 안 들었어요. 0 신고 익명9052 5.0 2026년 8월 방문 여기 은근 응대가 빠르고 처음부터 끝까지 편했습니다. 샤워 공간까지 깨끗해서 좋았어요. 재방문각ㅋㅋ 0 신고 익명1138 5.0 2026년 8월 방문 여행 일정 중 방문했는데 기다림이 거의 없어서 시간 안 버린 게 좋았음. 룸이 깔끔하고 관리 상태도 좋았어요. 다낭 오면 한 번 더 들를 생각. 0 신고 익명6915 5.0 2026년 8월 방문 응대가 빠르고 처음부터 끝까지 편했습니다 ㄹㅇ 괜찮음. 0 신고 익명6028 4.0 2026년 8월 방문 출장 자주 다니는 사람입니다. 혼자 쉬려고 전체적으로 괜찮지만 피크 시간엔 조금 정신없네요. 코스는 좋았고 대기만 살짝 아쉬웠습니다. 다낭 오면 한 번 더 들를 생각. 0 신고 익명1476 5.0 2026년 8월 방문 친절하고 진행도 빨라서 마음에 들었습니다 만족. 0 신고 후기 66 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 근처 추천 불건마 다낭 인근 마사지 매장 중 별점·후기 안정성으로 함께 추천드리는 라인업입니다. 전체보기 사진 6 청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. 예약은 마상무 카톡으로. 사진 3 VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이발소. 방 지정은 마상무 카톡으로 미리 걸어드립니다. 사진 3 빨간그네 4.7 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답. 사진 6 수사우나 4.7 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답. 다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026 - 돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교. 한인 직영 라인(화월루·돈키호테·빨간그네·애플·수사우나·사쿠라·요정) VIP 룸·스윙 코스·누루·가성비 타입별, 이발소 마사지까지. 마상무 카톡 한 통으로 본인 취향 매칭. 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 불건마 황제안마 텔레그램으로 문의</p>
+</div>
+<div class="qa">
+<h3>Q. 라스트오더는 몇 시인가요?</h3>
+<p>마감 직전 입장은 관리사 퇴근과 예약표에 따라 달라집니다. 늦게 움직이는 날은 마상무가 먼저 확인하고 가능한 시간만 안내합니다.</p>
+</div>
+</div>
+
+<h2>💬 실제 방문 후기 (66개)</h2>
+<div class="review-summary">
+<span class="big">4.6</span><span class="cnt">후기 66개 · 평균 4.64점</span>
+<div class="bars">
+<div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:73%"></div></div><b>48</b></div>
+<div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:20%"></div></div><b>13</b></div>
+<div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:6%"></div></div><b>4</b></div>
+<div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:2%"></div></div><b>1</b></div>
+<div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div>
+</div>
+</div>
+
+<div class="reviews">
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명9287 · 2026년 8월 방문</span></div>
+<p>안가본사람 한번 도전해보셈. 가격도 크게 비싼 느낌은 안듦</p>
+<div class="rfoot">👍 1</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명9287 · 2026년 8월 방문</span></div>
+<p>30대 직장인입니다. 방문해본 결과 생각보다 관리가 잘 되어 있어서 만족. 피로 풀기에는 확실히 괜찮았어요. 다음에 또 갈 듯.</p>
+<div class="rfoot">👍 0</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명7031 · 2026년 8월 방문</span></div>
+<p>40대 아재입니다ㅎㅎ 친구 추천으로. 직원 응대는 친절했고 시간대 선택이 중요할 듯. 가격만 조금 더 합리적이면 5점 줄 듯. 돈 아깝다는 생각은 안 들었어요.</p>
+<div class="rfoot">👍 0</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명9052 · 2026년 8월 방문</span></div>
+<p>여기 은근 응대가 빠르고 처음부터 끝까지 편했습니다. 샤워 공간까지 깨끗해서 좋았어요. 재방문각ㅋㅋ</p>
+<div class="rfoot">👍 0</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명1138 · 2026년 8월 방문</span></div>
+<p>여행 일정 중 방문했는데 기다림이 거의 없어서 시간 안 버린 게 좋았음. 룸이 깔끔하고 관리 상태도 좋았어요. 다낭 오면 한 번 더 들를 생각.</p>
+<div class="rfoot">👍 0</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명6915 · 2026년 8월 방문</span></div>
+<p>응대가 빠르고 처음부터 끝까지 편했습니다. ㄹㅇ 괜찮음.</p>
+<div class="rfoot">👍 0</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명6028 · 2026년 8월 방문</span></div>
+<p>출장 자주 다니는 사람입니다. 혼자 쉬려고 가봤는데 전체적으로 괜찮지만 피크 시간엔 조금 정신없네요. 코스는 좋았고 대기만 살짝 아쉬웠습니다. 다낭 오면 한 번 더 들를 생각.</p>
+<div class="rfoot">👍 0</div>
+</div>
+<div class="review">
+<div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명1476 · 2026년 8월 방문</span></div>
+<p>친절하고 진행도 빨라서 마음에 들었습니다. 만족.</p>
+<div class="rfoot">👍 0</div>
+</div>
+</div>
+
+<h2>✍️ 이 업소, 어떠셨나요?</h2>
+<p>아래 댓글창에서 별점과 경험을 공유해주세요. <strong>별점을 누르면 사진·후기 작성창이 바로 열려요.</strong></p>
+
+<h2>🙋 마상무에게 물어보기</h2>
+<div class="tldr">
+<ul>
+<li><strong>예약금 없음</strong> — 날짜·인원은 골라도 되고 안 골라도 됩니다</li>
+<li>형님, 언제 가실 예정입니까? 오늘 저녁(12.19 토) / 내일(12.20 일) / 이번 주말 / 날짜 미정 — 상담으로 다낭 근처 추천도 가능합니다</li>
+<li>텔레그램으로 바로 문의하세요</li>
+</ul>
+</div>
+
+<h2>🗺️ 다낭 인근 추천 불건마 라인업</h2>
+<p>황제안마와 결을 같이 맞춰볼 만한, 별점·후기 안정성 기준 라인업입니다.</p>
+<div class="relgrid">
+<a class="relcard" href="cheongryong-massage.html"><b>청룡열차 마사지</b><span>호텔 내부 럭셔리 · 투핸드/포핸드 코스 강점</span></a>
+<a class="relcard" href="vip-barbershop.html"><b>VIP감성이발소</b><span>리클라이닝 체어 3대 · 2인룸·다인실</span></a>
+<a class="relcard" href="red-swing-spa.html"><b>빨간그네</b><span>4.7 · 후기 94 · 미케비치 스윙 코스 시그니처</span></a>
+<a class="relcard" href="su-sauna.html"><b>수사우나</b><span>4.7 · 후기 86 · 누루 명가 계열, 한국어 상주</span></a>
+</div>
+
+<h2>📚 related guides</h2>
+<div class="relgrid">
+<a class="relcard" href="../guide/danang-massage-guide.html"><b>다낭 불건마 추천 TOP 7 솔직 비교</b><span>돈키호테·빨간그네·애플스파 한인 직영 후기</span></a>
+<a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 유흥·밤문화 총정리 2026</b><span>숙소별 동선·일정별 코스·물가</span></a>
+<a class="relcard" href="../category/massage.html"><b>다낭 불건마 전체</b><span>카테고리 목록으로</span></a>
+</div>
+
+<div class="tagrow">
+<a href="../category/massage.html">다낭 불건마</a>
+<a href="../category/karaoke.html">다낭 가라오케</a>
+<a href="../category/bar.html">다낭 착석바</a>
+<a href="../category/club.html">다낭 클럽</a>
+<a href="../category/etc.html">다낭 에코걸</a>
+<a href="../shop/danang-fox-ecogirl.html">다낭 출장마사지</a>
+</div>
+
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>
