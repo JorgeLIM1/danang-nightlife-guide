@@ -47,6 +47,71 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+.addrline{font-size:0.85rem;color:var(--muted);margin:10px 0 0!important;line-height:1.7}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -62,39 +127,56 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 <div class="wrap">
 <div class="breadcrumb"><a href="../index.html">홈</a> › 가이드 › 다낭 이발소 추천 2026, 제일·럭셔리·VIP 건전 이발소 실사 비교</div>
 <div class="detail-hero"><h1>다낭 이발소 추천 2026, 제일·럭셔리·VIP 건전 이발소 실사 비교</h1></div>
-<div class="prose"><p>마상무 가이드 매거진 다낭 다낭 이발소 추천 2026, 제일·럭셔리·VIP 건전 이발소 실사 비교 다낭 다낭 이발소 추천 2026, 제일·럭셔리·VIP 건전 이발소 실사 비교 by 마상무 최종 수정 2026.11.25 (원본 2026.11.25 ) 2 분 읽기 목차 · 이 글의 목차 ( 6 개) 1 . 다낭 이발소 3곳 한눈에 비교: 동네·시설·영업시간 2 . 동네 감각: 팜반동 한인타운과 시내 3 . 1. 제일이발관: 팜반동 한인타운, 귀청소 시그니처 건전 케어 4 . 2. 럭셔리 이발소: 다낭 시내, 간판에 한국어 이발소 5 . 3. VIP감성이발소: 다낭 시내, 2인룸과 다인실 복합형 6 . 다낭 이발소와 마사지, 뭐가 다른가 형님들, 다낭 이발소는 마사지만큼 자주 받는 코스인데도 정리된 글이 없어 늘 같은 질문을 받습니다. 2026년 마상무가이드가 다낭 한인 이발소 세 곳을 현장 사진과 업소 공식 안내로 확인해, 이발에 귀청소·면도·마무리 케어까지 어디서 받으면 좋은지 비교했습니다.</p>
+<div class="prose">
+
+<div class="tldr"><h2>📌 30초 결론 — 다낭 이발소 3곳, 30초 요약</h2><ul><li>팜반동 한인타운 안에서 가볍게 받으려면 제일이발관 입니다. 귀청소가 시그니처이고 가족·커플도 됩니다</li><li>로비부터 분위기를 보려면 시내 럭셔리 이발소 입니다. 간판에 한국어로 이발소라 적어 찾기 쉽습니다</li><li>이발 시술석에 2인룸, 다인실까지 갖춘 복합형은 VIP감성이발소 입니다. 밤 12시까지 엽니다</li><li>한국어 상담은 제일이발관과 럭셔리 이발소가 되고, VIP감성이발소는 한국어가 약해 마상무이 대신 잡아 드립니다</li><li>어느 쪽이든 숙소 위치와 받고 싶은 손질만 주시면, 그날 되는 곳으로 마상무이 방 지정과 견적까지 잡아 드립니다. 이 글 보고 고민되면, 마상무이 골라드려요 언제·몇 명인지만 고르면 아래 메시지가 완성됩니다 언제 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 몇 명 2명 소수 일행 3~4명 룸 권장 5명 이상 단체 보낼 메시지: [다낭 유흥] 추천 부탁드립니다 · 오늘 저녁 2명 텔레그램으로 추천받기 텔레그램은 메시지가 담긴 채로 열립니다 · 예약금 없음 텔레그램 문의</li></ul></div>
+
 <p>여기서 다루는 세 곳은 모두 불건마가 아니라 이발과 손질을 받는 건전 케어 라인입니다. 전신 마사지나 스파를 찾으시면 다낭 마사지 안내 와 다낭 마사지 전체 목록 을 보십시오.</p>
-<p>세 곳 모두 가격은 코스마다 달라 카톡으로 견적 드립니다</p>
+
+<ul class="checklist"><li>세 곳 모두 가격은 코스마다 달라 카톡으로 견적 드립니다</li></ul>
+
 <p>다낭 숙소 위치만 주시면 세 곳 중 동선 맞는 이발소로 잡아 드립니다 귀청소·면도·마무리 코스 확인과 방 지정, 견적까지 미리 정리해 드립니다 자세한 일정 상담은 글 하단 또는 우측 하단 상담 버튼에서 이어갈 수 있습니다.</p>
-<p>다낭 이발소 3곳 한눈에 비교: 동네·시설·영업시간</p>
+
+<h2>다낭 이발소 3곳 한눈에 비교: 동네·시설·영업시간</h2>
+
 <p>영업시간은 2026년 구글 지도와 업소 안내 기준입니다.</p>
+
 <p>제일이발관 : 팜반동 한인타운 · 귀청소 시그니처, 건전 풀케어, 가족·커플 가능 · 오전 9시부터 밤 9시 반</p>
+
 <p>럭셔리 이발소 : 다낭 시내 · 유럽풍 몰딩 로비에 크리스탈 샹들리에, 2층 구조 · 오전 11시부터 자정</p>
+
 <p>VIP감성이발소 : 다낭 시내 · 이발 시술석 3대에 2인 동시 시술룸, 베드 6대 다인실 · 오전 11시부터 자정</p>
-<p>동네 감각: 팜반동 한인타운과 시내</p>
+
+<h2>동네 감각: 팜반동 한인타운과 시내</h2>
+
 <p>제일이발관은 다낭 한인 손님이 모여 사는 팜반동 한인타운 안에 있습니다. 숙소가 미케 비치나 한강 쪽이어도 그랩으로 금방이고, 한인 식당·마트와 한 생활권이라 식사 뒤 가볍게 들르기 좋습니다.</p>
+
 <p>럭셔리 이발소와 VIP감성이발소는 다낭 시내에 있습니다. 두 곳 다 밤 12시까지 열어, 저녁 자리를 마치고 늦게 손질을 받고 싶은 날에 맞습니다. 간판에 한국어가 적힌 럭셔리 이발소가 그랩 기사에게 설명하기 가장 쉽습니다.</p>
-<h2>1. 제일이발관: 팜반동 한인타운, 귀청소 시그니처 건전 케어</h2>
+
 <p>제일이발관은 팜반동 한인타운에 자리한 한국어 카운터 이발소입니다. 업소 안내로는 이발과 면도, 귀청소, 전신 케어를 깔끔하게 받는 건전 이발소이고, 귀청소를 시그니처로 내겁니다. 화끈한 집을 찾는 분께 맞는 곳은 아니고, 깔끔한 손질과 귀청소가 목적인 분께 맞습니다.</p>
+
 <p>가족이나 커플이 같이 와도 되고, 예약 없이 워크인으로도 받습니다. 영업은 오전 9시부터 밤 9시 반까지라 낮에 받기 좋습니다. 한인타운 안이라 식사와 묶어 동선을 짜기 편합니다.</p>
-<p>제일이발관 3.9 ( 25 ) 팜반동 한국어 가능 이 업소 예약 문의 업소 정보·후기 자세히 보기 →</p>
-<h2>2. 럭셔리 이발소: 다낭 시내, 간판에 한국어 이발소</h2>
+
+<a class="relcard" href="../shop/jeil-barbershop.html"><b>제일이발관</b><span>3.9점 · 후기 25 · 팜반동 한국어 가능</span></a>
+
 <p>럭셔리 이발소는 다낭 시내에 있고, 간판에 한국어로 이발소라고 박아 두어 그랩 기사에게 보여 주기 쉽습니다. 1층 로비는 유럽풍 몰딩 벽에 크리스탈 샹들리에 세 개와 대리석 리셉션 카운터를 둔 라운지입니다. 안쪽은 2층 내부 계단으로 올라가는 구조입니다.</p>
+
 <p>한국어 상담이 되고, 홀에 CCTV를 둔 것도 사진으로 보입니다. 영업은 오전 11시부터 자정까지라 저녁 늦게도 받을 수 있습니다. 룸 구성과 코스는 그날 상황에 따라 다르니, 원하는 손질을 미리 말씀해 주시면 마상무이 대신 물어 잡아 드립니다.</p>
-<p>럭셔리 이발소 4.0 ( 13 ) 다낭 시내 한국어 가능 이 업소 예약 문의 업소 정보·후기 자세히 보기 →</p>
-<h2>3. VIP감성이발소: 다낭 시내, 2인룸과 다인실 복합형</h2>
+
+<a class="relcard" href="../shop/luxury-barbershop.html"><b>럭셔리 이발소</b><span>4.0점 · 후기 13 · 다낭 시내 한국어 가능</span></a>
+
 <p>VIP감성이발소는 이발 시술석과 룸을 함께 둔 복합형 이발소입니다. 이발용 리클라이닝 체어가 세 대 있고, 2인이 같이 들어가는 시술룸과 베드 여섯 대를 둔 다인실, 유리문 샤워를 둔 룸, 창이 있는 룸까지 확인했습니다. 일행이 여럿일 때 한 공간에서 받기 좋은 구조입니다.</p>
+
 <p>한국어는 약한 편이라, 방 지정과 코스는 마상무 카톡으로 미리 걸어 두시는 게 편합니다. 영업은 오전 11시부터 자정까지입니다.</p>
+
 <p>VIP감성이발소 다낭 시내 이 업소 예약 문의 업소 정보·후기 자세히 보기 →</p>
+
 <p>다낭 이발소와 마사지, 뭐가 다른가</p>
+
 <p>이발소는 이발과 면도, 귀청소, 세족에 마무리 케어를 받는 건전 손질 코스입니다. 룸 안에서 받는 세신·사우나·누루 같은 코스를 찾으시면 이발소가 아니라 불건마 쪽이니, 다낭 불건마 추천 TOP 과 다낭 마사지 전체 목록 을 보십시오.</p>
-<p>이 글은 AI가 아닙니다. 마상무이 직접 다녀본 경험으로 수기 작성했습니다.</p>
-<p>AI 요약 다낭 이발소 3곳, 30초 요약 마상무 원문 기준 · 전문은 아래에서</p>
-<p>팜반동 한인타운 안에서 가볍게 받으려면 제일이발관 입니다. 귀청소가 시그니처이고 가족·커플도 됩니다</p>
-<p>로비부터 분위기를 보려면 시내 럭셔리 이발소 입니다. 간판에 한국어로 이발소라 적어 찾기 쉽습니다</p>
-<p>이발 시술석에 2인룸, 다인실까지 갖춘 복합형은 VIP감성이발소 입니다. 밤 12시까지 엽니다</p>
-<p>한국어 상담은 제일이발관과 럭셔리 이발소가 되고, VIP감성이발소는 한국어가 약해 마상무이 대신 잡아 드립니다</p>
-<p>어느 쪽이든 숙소 위치와 받고 싶은 손질만 주시면, 그날 되는 곳으로 마상무이 방 지정과 견적까지 잡아 드립니다. 이 글 보고 고민되면, 마상무이 골라드려요 언제·몇 명인지만 고르면 아래 메시지가 완성됩니다 언제 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 몇 명 2명 소수 일행 3~4명 룸 권장 5명 이상 단체 보낼 메시지: [다낭 유흥] 추천 부탁드립니다 · 오늘 저녁 2명 텔레그램으로 추천받기 텔레그램은 메시지가 담긴 채로 열립니다 · 예약금 없음 텔레그램 문의</p></div>
+
+<div class="tagrow"><a href="../category/massage.html">다낭 불건마</a><a href="../category/karaoke.html">다낭 가라오케</a><a href="../category/bar.html">다낭 착석바</a><a href="../category/club.html">다낭 클럽</a><a href="../category/etc.html">다낭 에코걸</a><a href="../category/pool-villa.html">다낭 풀빌라</a></div>
+</div>
 <div class="community"><h2>💬 커뮤니티 댓글</h2><p class="sub">궁금한 점이나 경험을 공유해주세요.</p><script src="https://giscus.app/client.js"
         data-repo="JorgeLIM1/danang-nightlife-guide" data-repo-id="R_kgDOWZEx0g"
         data-category="General" data-category-id="DIC_kwDOWZEx0s4DN0aA"
