@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,39 +135,98 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 다낭 풀빌라, 30초 결론부터 선짜구 한인타운 한복판, 미케 비치까지 차로 15분 거리라 시내 동선이 짧습니다. 5~6룸에 10~14인까지, 단독 수영장에 사우나, 노래방, BBQ, 거실 2개, 4층을 통째로 우리끼리만 씁니다. 가족 호캉스부터 골프 뒤풀이, 워크숍, 친구들 단체 모임까지 인원만 모이면 호텔보다 이게 답입니다. 조용히 가족끼리 쉬려는 2~3인 소규모면 굳이 이 큰 집은 과합니다. 그런 분은 마상무이 다른 사이즈로 따로 안내드립니다.</p>
+
 <p>다낭 한인타운 파티 독채 풀빌라 일정·견적, 마상무이 도와드립니다 양쪽 견적과 안전한 동선을 카톡으로 안내드립니다. 텔레그램으로 예약 문의</p>
+
 <p>마당에는 단독 수영장이 있습니다. 옆방 모르는 손님 신경 쓸 일 없이 우리끼리만 들어가는 프라이빗 풀이라, 애들 놀리기도 좋고 어른들 맥주 한잔 들고 발 담그기도 좋습니다. 수영장 옆에는 BBQ 시설이 갖춰져 있어서, 장만 봐오면 마당에서 바로 고기를 굽습니다. 다낭 물가에 한인마트 고기까지 더하면 호텔 식당보다 훨씬 푸짐하게 먹습니다.</p>
+
 <p>실내에는 사우나가 따로 있습니다. 골프 치고 들어와서 뭉친 다리 풀기 딱 좋고, 수영하고 으슬으슬할 때 몸 데우기도 좋습니다. 노래방 기기도 집 안에 들어가 있어서, 밖에 나가 따로 가라오케 잡을 필요 없이 빌라 안에서 다 돌아갑니다. 음향 빵빵하게 틀어도 독채라 옆집 눈치 볼 일이 적습니다.</p>
-<h2>3. 이런 일행에게</h2>
+
 <p>가족 단위 호캉스라면 이만한 집이 없습니다. 아이들은 수영장에서 놀고, 어른들은 사우나에 거실에 흩어져서 각자 편하게 쉽니다. 방이 넉넉하니 삼대가 같이 와도 서로 안 부대낍니다.</p>
+
 <p>골프팀 뒤풀이로도 많이 찾습니다. 라운딩 끝나고 사우나로 다리 풀고, 마당에서 고기 구우면서 그날 스코어로 한참 떠들고, 노래방으로 마무리하는 코스가 빌라 안에서 다 돌아갑니다. 차로 골프장 픽드랍까지 마상무이 같이 잡아드릴 수 있습니다.</p>
+
 <p>회사 워크숍이나 동호회 단체도 잘 맞습니다. 거실 2개에 넓은 공간이라 모여서 회의 비슷한 것도 하고, 저녁엔 그대로 회식 자리로 전환됩니다.</p>
+
 <p>그리고 친구들끼리 통째로 빌려 자유롭게 놀고 싶은 팀. 4층 독채를 24시간 우리끼리만 쓰니까 시간 눈치 안 보고 프라이빗하게 즐기실 수 있습니다. 이쪽으로 동선을 더 짜고 싶은 형님들은 카톡으로 따로 말씀 주시면 마상무이 별도로 안내드리겠습니다.</p>
-<h2>4. 예약·이용 안내</h2>
+
 <p>예약은 100% 마상무이 매칭해서 잡아드리는 방식입니다. 우리가 검증한 한인타운 독채 풀빌라 중에서, 형님 일행 인원과 날짜에 맞는 집을 골라 붙여드립니다.</p>
+
 <p>이용은 보통 이렇게 돌아갑니다. 먼저 인원과 날짜, 그리고 골프나 픽업이 필요한지 말씀 주시면 마상무이 빌라와 차량을 함께 견적 냅니다. 공항 도착 시간에 맞춰 16인승으로 픽업 나가고, 빌라 체크인까지 안내해 드립니다. BBQ 하실 거면 한인마트 장보기 동선도 같이 알려드리고, 필요하면 장보기 대행이나 현지 청소·정리 지원까지 마상무이 챙깁니다.</p>
+
 <p>가격은 인원과 날짜, 시즌에 따라 달라져서 여기 적어두지 않습니다. 성수기냐 비수기냐, 며칠 묵느냐, 픽업과 골프를 묶느냐에 따라 견적이 바뀌니까, 카톡으로 인원과 날짜만 주시면 그 자리에서 맞춤 견적을 뽑아드립니다. 송금은 원화 계좌이체로도 받습니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 몇 명까지 묵을 수 있나요</p>
-<p>5~6룸 구성으로 10명에서 14명까지 한 집에서 묵습니다. 인원이 어중간하면 카톡으로 말씀 주세요. 마상무이 사이즈 맞는 다른 빌라로 안내드립니다.</p>
-<p>Q. 공항 픽업도 같이 되나요</p>
-<p>됩니다. 16인승 차량으로 공항에서 빌라까지 픽업 잡아드립니다. 골프장 픽드랍도 함께 묶을 수 있으니 예약 때 같이 말씀 주세요.</p>
-<p>Q. BBQ 재료는 어떻게 준비하나요</p>
-<p>마당에 BBQ 시설이 있어서 장만 봐오면 바로 구워 드십니다. 한인마트 장보기 동선을 알려드리고, 원하시면 장보기 대행도 마상무이 챙깁니다.</p>
-<p>Q. 결제는 어떻게 하나요</p>
-<p>원화 한국 계좌이체로 받습니다. 인원과 날짜 주시면 견적부터 잡아드리고, 확정되면 안내해 드립니다.</p>
+
 <p>다낭 한인타운 파티 독채 풀빌라 일정 짜기 전에 카톡 한 통 양쪽 견적과 안전한 동선을 카톡으로 안내드립니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 풀빌라 더 보기</p>
-<p>다낭 풀빌라 전체 보기</p>
-<p>다낭 유흥·밤문화 가이드</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 몇 명까지 묵을 수 있나요</h3><p>5~6룸 구성으로 10명에서 14명까지 한 집에서 묵습니다. 인원이 어중간하면 카톡으로 말씀 주세요. 마상무이 사이즈 맞는 다른 빌라로 안내드립니다.</p></div>
+<div class="qa"><h3>Q. 공항 픽업도 같이 되나요</h3><p>됩니다. 16인승 차량으로 공항에서 빌라까지 픽업 잡아드립니다. 골프장 픽드랍도 함께 묶을 수 있으니 예약 때 같이 말씀 주세요.</p></div>
+<div class="qa"><h3>Q. BBQ 재료는 어떻게 준비하나요</h3><p>마당에 BBQ 시설이 있어서 장만 봐오면 바로 구워 드십니다. 한인마트 장보기 동선을 알려드리고, 원하시면 장보기 대행도 마상무이 챙깁니다.</p></div>
+<div class="qa"><h3>Q. 결제는 어떻게 하나요</h3><p>원화 한국 계좌이체로 받습니다. 인원과 날짜 주시면 견적부터 잡아드리고, 확정되면 안내해 드립니다.</p></div></div>
+
+<h2>📌 마상무의 다낭 풀빌라 더 보기</h2>
+
+<ul class="checklist"><li>다낭 풀빌라 전체 보기</li><li>다낭 유흥·밤문화 가이드</li></ul>
+
 <p>다낭에 단체로 들어오시는 형님들 고민이 늘 비슷합니다. 인원은 10명 넘는데 호텔 방을 쪼개자니 다 흩어지고, 밤에 한 방에 모이려니 좁고 눈치 보이고요. 그래서 마상무이 미는 게 한인타운 독채 풀빌라입니다. 집 한 채를 통째로 빌려서 우리 일행만 쓰니까, 수영하다 올라와서 거실에 모이고 마당에서 고기 굽다가 노래방으로 넘어가는 그 동선이 전부 한 지붕 안에서 돌아갑니다.</p>
-<h2>1. 위치·구역</h2>
+
 <p>이 빌라는 선짜구 한인타운 안에 있습니다. 다낭 한인 식당, 마트, 술집이 몰려 있는 구역이라 야식 사러 나가기도 편하고, 한국말 통하는 가게가 지천이라 어른들 모시고 와도 마음이 놓입니다. 미케 비치까지는 차로 15분 안쪽이라, 낮에 바다 보고 들어와서 저녁은 빌라에서 노는 식으로 하루를 짜기 좋습니다.</p>
+
 <p>공항에서도 가깝습니다. 마상무이 16인승 차량으로 공항 픽업까지 묶어서 잡아드리니까, 비행기 내리면 캐리어 끌고 우왕좌왕할 일 없이 바로 빌라로 직행합니다. 단체로 택시 여러 대 잡느라 흩어지는 그 스트레스가 없습니다.</p>
-<h2>2. 시설·구성</h2>
+
 <p>집 자체가 4층 단독입니다. 5~6개 방에 침대가 넉넉하게 들어가서 10명, 많게는 14명까지 한 집에서 잡니다. 거실이 2개라 위층 아래층 따로 모일 수 있고, 밤늦게 떠드는 팀과 먼저 자려는 팀이 층을 나눠 쓰기도 좋습니다.</p>
-<p>다낭 가족 풀빌라 소개 더보기 다낭 한인타운 파티 독채 풀빌라 영업 정보 - 주소·시간·언어 위치 문의 후 안내 영업시간 문의 후 안내 한국어 가능 (상주 직원 또는 한국어 메뉴) 특징 선짜 한인타운 미케 15분 · 5~6룸 10~14인 독채 · 단독 수영장·사우나 · 노래방·BBQ·거실2 · 4층 통째 단독 · 16인승 공항픽업 2 다낭 풀빌라 4 곳 중 이번주 조회 2 위 · 매주 갱신 알아두기 방문 전 카톡 채널 사전 예약을 권장합니다. 한국어 응대이며 한국어 메뉴판 사진은 카톡으로 미리 보내드릴 수 있습니다. 다낭 한인타운 파티 독채 풀빌라 메뉴와 코스 안내 이용 요금은 인원·기간 기준으로 사전 고지되는 정찰제입니다. 숙박 구성(객실·풀·부대시설)과 추가 인원 조건이 예약 단계에서 확정되어 현장 추가 부담이 없습니다. 다낭 한인타운 파티 독채 풀빌라 위치와 가는 법 다낭 한인타운 파티 독채 풀빌라는 선짜구 한인타운(미케 15분)에서 운영되는 풀빌라입니다. 오시는 길은 머무시는 숙소와 일정에 따라 달라져, 예약 문의 시 그날 기준으로 안내드립니다. 숙소 위치를 알려주시면 이동 수단과 걸리는 시간을 함께 확인해 드립니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 다낭 한인타운 파티 독채 풀빌라 이용 팁 성수기·주말은 조기 마감되는 경우가 많아 일정이 잡히는 대로 문의 주시는 게 안전합니다. 보증금·이용 규정은 예약 확정 시 문서로 안내드립니다. 다낭 한인타운 파티 독채 풀빌라 실제 방문 후기 28개 한국 손님이 직접 작성한 익명 후기 28개입니다. 도배 방지 + 디바이스 fingerprint 검증 후 노출됩니다. 4.0 28 개 후기 5 점 12 4 점 8 3 점 4 2 점 3 1 점 1 최근 후기 “ 10명 파티 기준으로 각자 부담 나눠보면 호텔보다 훨씬 ” · 익명3906 · 2026년 8월 방문 손님들이 많이 남긴 점 친절해요 68 % 깔끔해요 46 % 가성비 좋아요 46 % 응대가 빨라요 39 % 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명3918 4.0 2025년 10월 방문 침구류 교체 잘 돼있고 욕실 청결함 파티 후 정리하고 나왔는데 보증금 전액 돌려줬음 정직하게 운영하는 것 같아서 좋음 15 신고 익명5656 2.0 2025년 9월 방문 사진에 있는 BBQ 그릴이 실제론 녹슨 거 줌 관리 안된 느낌 인원 많아서 뭐라 말하기도 뭐했음 13 신고 익명1542 1.0 2025년 11월 방문 체크아웃 정산 때 추가요금 갑자기 청구함 예약할 때 얘기없던 거라 황당했음 견적서 꼼꼼히 보고 가는 거 추천 12 신고 익명6559 5.0 2026년 5월 방문 수영장 수질 ㄱㅊ 조명도 분위기 있고 사진 진짜 잘 나옴 인스타 배경 용으로도 최고 ㅋㅋ 11 신고 익명9032 4.0 2026년 2월 방문 사우나 있는 줄 몰랐는데 수영 후 사우나까지 하니까 ㄹㅇ 개운했음 시설 생각보다 알차더라 10 신고 익명1351 4.0 2025년 11월 방문 노래방 음향 생각보다 잘 깔려있음 술 가져와서 먹어도 되고 BBQ 재료도 근처에서 쉽게 살 수 있어서 편했음 10 신고 익명4322 5.0 2025년 10월 방문 한국어 응대 되는 거 진짜 편함 견적도 빠르게 나오고 인원맞춰서 세팅해줬음 ㅋ 또 올 것 같음 10 신고 익명3906 5.0 2026년 8월 방문 10명 파티 기준으로 각자 부담 나눠보면 호텔보다 훨씬 남 여기다 다 불러서 수영장에서 놀고 BBQ하고 노래방 코스 짱임 9 신고 익명4093 4.0 2026년 5월 방문 사진이랑 실물 비슷함 수영장 생각보다 깊지 않은데 파티 용도로는 충분 침구는 깔끔했어요 9 신고 익명6128 5.0 2025년 11월 방문 골프팀이랑 14명 왔는데 딱이었음 수영장에서 BBQ까지 하루종일 놀았고 ㄹㅇ 가성비 미침 독채라 눈치 안봐도 되는게 최고 7 신고 후기 28 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 선짜구 한인타운(미케 15분) 근처 추천 풀빌라 다낭에서 풀빌라 추가 후보를 찾으신다면 사이트 등록 매장 중 유사 라인업을 확인하세요. 전체보기 사진 5 다낭 미케비치 오션뷰 풀빌라 4.0 · 후기 28 · 미케비치 · 미케비치 한인타운 도보권 미케비치 한인타운 도보권, 6~9인 단독 수영장 독채. 가족·단체 호캉스는 마상무이 검증해서 매칭합니다. 사진 5 다낭 가족 풀빌라 (한강변 독채) 4.0 · 후기 24 · 한강변 · 한강변 주택가 독채 한강변 주택가 2~3룸 독채 풀빌라. 단독 수영장에 주방·BBQ까지, 4~7인 가족·커플 휴식형. 견적은 카톡 문의. 사진 5 다낭 그룹 워크샵 풀빌라 4.0 · 후기 26 · 미케·논느억 · 미케·논느억 해변 인근 미케·논느억 7~8룸 14~16인 독채. 워크샵·대가족·기업 단체용 대형 풀빌라, 마상무이 매칭·예약 대행. 다낭 풀빌라 추천 가이드 다낭 풀빌라 추천 TOP 4 - 파티·가족·골프 독채 비교 (2026) 다낭 풀빌라를 가족·파티·워크샵·골프 용도별로 마상무이 직접 비교한 TOP 4. 인원과 날짜만 주시면 맞는 독채 한 채로 견적 매칭해드립니다. 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 풀빌라 다낭 한인타운 파티 독채 풀빌라 텔레그램으로 문의</p>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>언어</b> 한국어 가능 (상주 직원 또는 한국어 메뉴)</li>
+<li><b>포지션</b> 2 다낭 풀빌라 4 곳 중 이번주 조회 2 위 · 매주 갱신</li>
+</ul>
+<p class="addrline">📌 다낭 한인타운 파티 독채 풀빌라 영업 정보 - 주소·시간·언어 위치 문의 후 안내 영업시간 문의 후 안내   15분 · 5~6룸 10~14인 독채 · 단독 수영장·사우나 · 노래방·BBQ·거실2 · 4층 통째 단독 · 16인승 공항픽업   알아두기 방문 전 카톡 채널 사전 예약을 권장합니다. 한국어 응대이며 한국어 메뉴판 사진은 카톡으로 미리 보내드릴 수 있습니다. 다낭 한인타운 파티 독채 풀빌라</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>이용 요금은 인원·기간 기준으로 사전 고지되는 정찰제입니다. 숙박 구성(객실·풀·부대시설)과 추가 인원 조건이 예약 단계에서 확정되어 현장 추가 부담이 없습니다. 다낭 한인타운 파티 독채 풀빌라</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>다낭 한인타운 파티 독채 풀빌라는 선짜구 한인타운(미케 15분)에서 운영되는 풀빌라입니다. 오시는 길은 머무시는 숙소와 일정에 따라 달라져, 예약 문의 시 그날 기준으로 안내드립니다. 숙소 위치를 알려주시면 이동 수단과 걸리는 시간을 함께 확인해 드립니다.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 다낭 한인타운 파티 독채 풀빌라</div>
+
+<h2>🔥 이용 팁</h2>
+<p>성수기·주말은 조기 마감되는 경우가 많아 일정이 잡히는 대로 문의 주시는 게 안전합니다. 보증금·이용 규정은 예약 확정 시 문서로 안내드립니다. 다낭 한인타운 파티 독채 풀빌라</p>
+
+<h2>💬 실제 방문 후기 (28개)</h2>
+<div class="review-summary"><span class="big">4.0</span><span class="cnt">후기 28개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>12</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:67%"></div></div><b>8</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:33%"></div></div><b>4</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:25%"></div></div><b>3</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:8%"></div></div><b>1</b></div></div></div>
+<div class="featq">“10명 파티 기준으로 각자 부담 나눠보면 호텔보다 훨씬”<span>· 익명3906 · 2026년 8월 방문</span></div>
+<div class="featrow"><span class="chip">친절해요 <b>68%</b></span><span class="chip">깔끔해요 <b>46%</b></span><span class="chip">좋아요 <b>46%</b></span><span class="chip">빨라요 <b>39%</b></span></div>
+<div class="reviews">
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명3918 · 2025년 10월 방문</span></div><p>침구류 교체 잘 돼있고 욕실 청결함 파티 후 정리하고 나왔는데 보증금 전액 돌려줬음 정직하게 운영하는 것 같아서 좋음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★☆☆☆ 2.0</span><span class="rmeta">익명5656 · 2025년 9월 방문</span></div><p>사진에 있는 BBQ 그릴이 실제론 녹슨 거 줌 관리 안된 느낌 인원 많아서 뭐라 말하기도 뭐했음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명1542 · 2025년 11월 방문</span></div><p>체크아웃 정산 때 추가요금 갑자기 청구함 예약할 때 얘기없던 거라 황당했음 견적서 꼼꼼히 보고 가는 거 추천</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명6559 · 2026년 5월 방문</span></div><p>수영장 수질 ㄱㅊ 조명도 분위기 있고 사진 진짜 잘 나옴 인스타 배경 용으로도 최고 ㅋㅋ</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명9032 · 2026년 2월 방문</span></div><p>사우나 있는 줄 몰랐는데 수영 후 사우나까지 하니까 ㄹㅇ 개운했음 시설 생각보다 알차더라</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명1351 · 2025년 11월 방문</span></div><p>노래방 음향 생각보다 잘 깔려있음 술 가져와서 먹어도 되고 BBQ 재료도 근처에서 쉽게 살 수 있어서 편했음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명4322 · 2025년 10월 방문</span></div><p>한국어 응대 되는 거 진짜 편함 견적도 빠르게 나오고 인원맞춰서 세팅해줬음 ㅋ 또 올 것 같음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명3906 · 2026년 8월 방문</span></div><p>10명 파티 기준으로 각자 부담 나눠보면 호텔보다 훨씬 남 여기다 다 불러서 수영장에서 놀고 BBQ하고 노래방 코스 짱임</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명4093 · 2026년 5월 방문</span></div><p>사진이랑 실물 비슷함 수영장 생각보다 깊지 않은데 파티 용도로는 충분 침구는 깔끔했어요</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명6128 · 2025년 11월 방문</span></div><p>골프팀이랑 14명 왔는데 딱이었음 수영장에서 BBQ까지 하루종일 놀았고 ㄹㅇ 가성비 미침 독채라 눈치 안봐도 되는게 최고</p></div>
+</div>
+
+<h2>✍️ 이 업소, 어떠셨나요?</h2>
+<p class="lead">아래 댓글창에서 별점과 경험을 공유해주세요. <strong>별점을 누르면 사진·후기 작성창이 바로 열려요.</strong></p>
+
+<h2>🗺️ 다낭 불건마 다른 매장 비교</h2>
+
+<div class="relgrid"><a class="relcard"><b>다낭 미케비치 오션뷰 풀빌라</b><span>4.0점 · 후기 28 · 미케비치 · 미케비치 한인타운 도보권 미케비치 한인타운 도보권, 6~9인 단독 수영장 독채. 가족·단체 호캉스는 마상무이 검증해서 매칭합니다.</span></a>
+<div class="relcard"><b>다낭 가족 풀빌라 (한강변 독채) 4.0 · 후기 24 · 한강변 · 한강변 주택가 독채 한강변 주택가 2~3룸 독채 풀빌라.</b></div>
+<a class="relcard"><b>다낭 그룹 워크샵 풀빌라</b><span>4.0점 · 후기 26 · 미케·논느억 · 미케·논느억 해변 인근 미케·논느억 7~8룸 14~16인 독채. 워크샵·대가족·기업 단체용 대형 풀빌라, 마상무이 매칭·예약 대행.</span></a></div>
+
+<h2>📚 관련 가이드</h2>
+
+<div class="relgrid"><a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 유흥·밤문화 총정리 2026</b><span>숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리.</span></a>
+<a class="relcard" href="../category/massage.html"><b>전체 카테고리 보기</b><span>다낭 불건마</span></a></div>
+
+<div class="tagrow"><a href="../category/massage.html">다낭 불건마</a><a href="../category/karaoke.html">다낭 가라오케</a><a href="../category/bar.html">다낭 착석바</a><a href="../category/club.html">다낭 클럽</a><a href="../category/etc.html">다낭 에코걸</a><a href="../category/pool-villa.html">다낭 풀빌라</a></div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>

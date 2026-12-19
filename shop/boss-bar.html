@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,51 +135,93 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 보스바, 30초 결론부터</p>
+
 <p>정면 BOSS Lounge 간판에 골드 LED 커튼 조명 파사드. 개업 리본이 아직 붙어 있는 신상입니다</p>
+
 <p>마상무이 다낭에서 제일 많이 받는 질문이 이겁니다. 가라오케는 부담스럽고 그냥 술만 마시자니 호텔 바는 심심한데 갈 데 없냐. 그동안은 답이 마땅치 않았습니다. 다낭에 착석바 라인 자체가 없었으니까요. 이번에 다낭 신규 바 몇 곳이 한꺼번에 열려서, 마상무이 직접 들어가 눈으로 본 것만 정리해 올립니다.</p>
+
 <p>간판은 검정 바탕에 BOSS Lounge 라고 박혀 있습니다. 건물 정면을 골드 LED 커튼 조명으로 세로로 쭉 흘려놔서 밤에는 멀리서도 눈에 걸립니다. 사진 찍을 때는 개업 축하 붉은 리본이 아직 그대로 걸려 있었습니다.</p>
-<h2>1. 보스바는 소파룸이 강점입니다</h2>
+
 <p>들어가면 오른쪽으로 긴 스탠딩 바 카운터가 깔리고, 브라운 가죽 바스툴이 다섯 석 넘게 붙어 있습니다. 혼자 오시거나 둘이 가볍게 걸치실 거면 여기가 답입니다. 카운터 안쪽 벽면에는 주류 진열장이 서 있습니다.</p>
+
 <p>마상무이 보는 진짜 강점은 반대편입니다. 단상을 한 단 올려놓고 그 위에 체스터필드 가죽 소파를 앉힌 자리, 그리고 흰 시어 커튼으로 구획한 소파룸이 세 개에서 네 개 있습니다. 커튼을 치면 안쪽은 마주보기로 놓인 가죽 소파 두 개에 원목 테이블, 천장에는 샹들리에가 걸립니다. 홀 소음에서 한 겹 떨어진 자리가 만들어집니다.</p>
+
 <p>여기에 벽면 대형 프로젝터가 두 곳 걸려 있습니다. 한쪽 소파룸은 벽 전체에 야경 영상이 흘러서, 앉아 있으면 창밖 보는 느낌이 납니다. 다낭 로컬 바에서 이 정도 영상 설비를 깔아놓은 집은 아직 많지 않습니다.</p>
-<h2>2. 솔직한 단점 (내상 방지)</h2>
+
 <p>정직하게 짚고 갑니다. 여기 룸은 커튼으로 나눈 구조입니다. 문 달린 완전한 밀실이 아닙니다. 커튼을 쳐도 소리는 넘어가고, 옆 자리 인기척은 느껴집니다. 완전히 닫힌 룸에서 노래까지 부르는 그림을 원하시면 보스바가 아니라 다낭 가라오케 라인으로 가시는 게 맞습니다.</p>
+
 <p>실내가 어두운 편이라는 것도 알고 가셔야 합니다. 조명을 낮게 깔고 프로젝션 영상으로 밝기를 잡는 구조라, 밝은 데서 얼굴 보며 얘기하는 자리를 기대하면 어긋납니다.</p>
+
 <p>그리고 문 연 지 얼마 안 된 집이라 후기 표본이 적습니다. 마상무도 사진과 실물로 확인한 시설만 적고, 주대나 구성처럼 확인 안 된 건 단정하지 않습니다. 그날 조건은 마상무이 가게에 물어서 카톡으로 알려드리는 게 맞습니다. 커튼룸 중에서도 안쪽 조용한 칸이 있으니, 조용한 자리 필요하시면 마상무이 그쪽으로 선배정해드립니다.</p>
-<h2>3. 자리 구성과 결제</h2>
+
 <p>테이블에 뭐가 올라오는지부터 보겠습니다. 위스키 병에 얼음통, 맥주잔, 과일 접시, 마른안주, 물수건이 한 상으로 깔립니다. 특이한 건 생맥주 타워 디스펜서입니다. 테이블에 통째로 올려놓고 직접 따라 마시는 방식이라, 맥주 좋아하는 형님들 일행이면 이게 물건입니다.</p>
+
 <p>자리는 세 가지로 갈립니다. 가볍게 걸치는 바 카운터, 단상 위 체스터필드 소파석, 그리고 커튼으로 가린 소파룸입니다. 혼자나 둘이면 카운터, 셋에서 여섯 명 일행이면 커튼 소파룸이 편합니다. 인원 알려주시면 마상무이 그날 자리 상황 보고 배정합니다.</p>
+
 <p>결제는 이렇게 하십시오. 다낭 로컬 바는 베트남동이 기본입니다. 출장 오신 형님들 환전소에서 손해 보실 필요 없이, 마상무 통해 가시면 원화 계좌이체나 환율 좋은 날 송금 같은 편의를 사전에 맞춰드립니다. 가격 숫자는 가게 정책상 여기 적지 않습니다. 인원이랑 날짜 주시면 그날 기준으로 바로 견적 드립니다.</p>
-<h2>4. 실전 방문과 마상무 버프</h2>
+
 <p>보스바는 워크인으로 들어가도 되는 바입니다. 그래도 커튼룸을 쓰실 거면 마상무 카톡을 거치는 게 확실히 낫습니다.</p>
+
 <p>커튼룸 선점: 세 개에서 네 개뿐이라 일행 오는 시간대에는 먼저 찹니다. 미리 잡아둡니다</p>
+
 <p>자리 매칭: 카운터가 맞는지 소파룸이 맞는지 인원 보고 정합니다</p>
+
 <p>시간대 코치: 조용히 마실 거면 문 여는 저녁 여섯 시에서 여덟 시, 프로젝션 영상이랑 조명이 제대로 사는 건 열 시 이후입니다</p>
+
 <p>조건 확인: 주류 구성이랑 그날 조건은 마상무이 가게에 확인해 알려드립니다</p>
+
 <p>결제 편의: 원화 송금이나 환율 좋은 날 결제 시점 안내</p>
-<p>자주 묻는 질문</p>
-<p>Q. 워크인 되나요?</p>
-<p>됩니다. 예약 없이 걸어 들어가도 되는 바입니다. 다만 커튼 소파룸은 수가 적어서, 일행 있으시면 마상무 카톡으로 미리 잡는 걸 권합니다.</p>
-<p>Q. 룸은 완전히 가려지나요?</p>
-<p>아닙니다. 흰 시어 커튼으로 나눈 구조라 시선은 가려지지만 소리는 넘어갑니다. 이건 있는 그대로 알고 가셔야 합니다.</p>
-<p>Q. 한국어 되나요?</p>
-<p>마상무이 확인한 범위에서는 한국어 응대가 된다고 단정할 수 없습니다. 안 되는 걸 된다고 적지 않겠습니다. 언어가 걱정되시면 마상무이 미리 가게에 얘기 넣어드립니다.</p>
-<p>Q. 몇 시까지 하나요?</p>
-<p>저녁 여섯 시부터 새벽 두 시까지입니다. 라스트 오더는 그날 상황을 타니 마상무한테 미리 물어보고 가십시오.</p>
+
 <p>보스바, 가시기 전에 카톡 한 통 양쪽 견적과 안전한 동선을 카톡으로 안내드립니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 밤문화 실전 가이드 더 보기</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 워크인 되나요?</h3><p>됩니다. 예약 없이 걸어 들어가도 되는 바입니다. 다만 커튼 소파룸은 수가 적어서, 일행 있으시면 마상무 카톡으로 미리 잡는 걸 권합니다.</p></div>
+<div class="qa"><h3>Q. 룸은 완전히 가려지나요?</h3><p>아닙니다. 흰 시어 커튼으로 나눈 구조라 시선은 가려지지만 소리는 넘어갑니다. 이건 있는 그대로 알고 가셔야 합니다.</p></div>
+<div class="qa"><h3>Q. 한국어 되나요?</h3><p>마상무이 확인한 범위에서는 한국어 응대가 된다고 단정할 수 없습니다. 안 되는 걸 된다고 적지 않겠습니다. 언어가 걱정되시면 마상무이 미리 가게에 얘기 넣어드립니다.</p></div>
+<div class="qa"><h3>Q. 몇 시까지 하나요?</h3><p>저녁 여섯 시부터 새벽 두 시까지입니다. 라스트 오더는 그날 상황을 타니 마상무한테 미리 물어보고 가십시오.</p></div></div>
+
+<h2>📌 마상무의 다낭 밤문화 실전 가이드 더 보기</h2>
+
 <p>다낭 준코 가라오케, 룸에서 길게 가는 라인</p>
-<p>다낭 바 전체 보기</p>
-<p>다낭 유흥·밤문화 도시 허브</p>
-<p>소개 더보기 보스바 영업 정보 - 주소·시간·언어 위치 문의 후 안내 영업시간 18:00 – 02:00 한국어 제한적 특징 골드 LED 파사드 · 긴 스탠딩 바 카운터 · 커튼 소파룸 3~4개 · 체스터필드 가죽 소파 · 대형 프로젝터 영상 · 생맥주 타워 1 다낭 바 4 곳 중 이번주 조회 1 위 · 매주 갱신 Google Maps에서 보스바 위치 보기 알아두기 위치는 문의 시 일정 기준으로 안내드리며 영문 응대 위주합니다. 마지막 점검은 운영자가 직접 확인했습니다. 보스바 메뉴와 코스 안내 기본 주류 구성부터 시작해 취향에 맞게 추가하는 방식입니다. 정찰제 운영이라 결제 시 영수증 확인 부담이 적고, 자리 예약은 카톡으로 미리 잡으실 수 있습니다. 보스바 위치와 가는 법 보스바의 위치는 다낭 다낭 시내 기준으로 안내드립니다. 상세 주소는 예약이 잡히는 시점에 카카오톡·텔레그램으로 보내드리고, 숙소에서 가는 방법도 같이 알려드립니다. 일행 인원과 도착 예정 시간을 미리 주시면 도착 시각에 맞춰 안내드립니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 보스바 이용 팁 혼자 오셔도 바 자리에서 편하게 드실 수 있는 구성입니다. 조용한 자리를 원하시면 방문 전 카톡으로 알려주세요. 결제는 영수증 기준 정찰제라 부담이 없습니다. 보스바 실제 방문 후기 1개 방문 손님이 직접 남긴 1개 후기입니다. 가짜 후기 필터를 거친 뒤 게시됩니다. 4.0 1 개 후기 5 점 0 4 점 1 3 점 0 2 점 0 1 점 0 최근 후기 “ 애들은 이쁨. 가격은 비쌈 ” · 익명8837 · 2026년 12월 방문 익명8837 4.0 2026년 12월 방문 애들은 이쁨. 가격은 비쌈 무슨 한인업소보다 로컬업소가 이리 더 비싸냐.</p>
-<p>베트남 물가가 맞는지 의심이될정도</p>
+
+<ul class="checklist"><li>다낭 바 전체 보기</li><li>다낭 유흥·밤문화 도시 허브</li><li>베트남 물가가 맞는지 의심이될정도</li></ul>
+
 <p>긴 스탠딩 바 카운터에 브라운 가죽 바스툴 다섯 석 이상. 카운터도 되고 소파도 되는 구조</p>
+
 <p>흰 시어 커튼으로 나눈 소파룸이 세 개에서 네 개. 체스터필드 가죽 소파 마주보기 세팅</p>
+
 <p>벽면 대형 프로젝터 영상 두 곳에 생맥주 타워 디스펜서까지 갖췄습니다</p>
+
 <p>소파에 파묻혀 일행이랑 길게 마시고 싶은 형님 추천 / 완전한 밀실 룸을 원하는 분은 가라오케 라인이 맞습니다</p>
+
 <p>보스바 자리·예약, 마상무이 안내드립니다 양쪽 견적과 안전한 동선을 카톡으로 안내드립니다. 텔레그램으로 예약 문의</p>
+
 <p>그래도 애들은이쁘더라 0 신고 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 다낭 시내 근처 추천 바 보스바 일정이 안 맞으시면 같은 다낭 바 매장 중 분위기·가격이 비슷한 곳을 보세요. 전체보기 사진 4 스위트바 다낭 시내 · 샹들리에 바 카운터 다낭 스위트바. 야외 테이블 있는 1층 로드숍, 룸 세팅에 참이슬과 타이거가 기본입니다. 자리는 마상무 카톡으로. 사진 5 엑스바 다낭 시내 · 다인용 롱테이블 5대 다낭 엑스바. 롱테이블 다섯 대에 무대까지 갖춘 대형 홀, 커튼 부스석과 프라이빗 룸도 있습니다. 단체 자리는 마상무 카톡으로. 사진 3 미스터리 바 1.0 · 후기 1 · 다낭 시내 · LED 발광 바 카운터 다낭 시내 착석바 미스터리 바. ㄱ자 LED 바 카운터에 양주 백바가 통째로 깔립니다. 간판은 MYSTERY, 자리는 마상무 카톡으로. 다낭 바 추천 가이드 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 바 보스바 텔레그램으로 문의</p>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>영업시간</b> 18:00 – 02:00</li>
+<li><b>언어</b> 한국어 제한적</li>
+<li><b>특징</b> 골드 LED 파사드 · 긴 스탠딩 바 카운터 · 커튼 소파룸 3~4개 · 체스터필드 가죽 소파 · 대형 프로젝터 영상 · 생맥주 타워</li>
+<li><b>포지션</b> 1 다낭 바 4 곳 중 이번주 조회 1 위 · 매주 갱신</li>
+</ul>
+<p class="addrline">📌 보스바 영업 정보 - 주소·시간·언어 위치 문의 후 안내 알아두기 위치는 문의 시 일정 기준으로 안내드리며 영문 응대 위주합니다. 마지막 점검은 운영자가 직접 확인했습니다. 보스바</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>기본 주류 구성부터 시작해 취향에 맞게 추가하는 방식입니다. 정찰제 운영이라 결제 시 영수증 확인 부담이 적고, 자리 예약은 카톡으로 미리 잡으실 수 있습니다. 보스바</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>보스바의 위치는 다낭 다낭 시내 기준으로 안내드립니다. 상세 주소는 예약이 잡히는 시점에 카카오톡·텔레그램으로 보내드리고, 숙소에서 가는 방법도 같이 알려드립니다. 일행 인원과 도착 예정 시간을 미리 주시면 도착 시각에 맞춰 안내드립니다.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 보스바</div>
+
+<h2>🔥 이용 팁</h2>
+<p>혼자 오셔도 바 자리에서 편하게 드실 수 있는 구성입니다. 조용한 자리를 원하시면 방문 전 카톡으로 알려주세요. 결제는 영수증 기준 정찰제라 부담이 없습니다. 보스바</p>
+
+<h2>💬 실제 방문 후기 (1개)</h2>
+<div class="review-summary"><span class="big">4.0</span><span class="cnt">후기 1개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>1</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div></div></div>
+<div class="featq">“애들은 이쁨. 가격은 비쌈”<span>· 익명8837 · 2026년 12월 방문</span></div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>

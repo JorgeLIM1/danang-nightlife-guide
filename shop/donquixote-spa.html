@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,59 +135,139 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 돈키호테, 30초 결론부터</p>
+
 <p>다낭 신축 통건물 불건마. 전 객실 천장 VIP 룸이 시그니처</p>
+
 <p>돈키호테 코스는 초이스를 바탕에 깔고, 누루에 세신, VIP 코스이 단계별로 붙는 구조입니다.</p>
+
 <p>A코스: 1:1 기본 관리</p>
+
 <p>B코스: 2:1 구성으로 손이 두 배</p>
+
 <p>C코스: 2:1 릴레이로 끝까지 끌고 가는 풀구성</p>
+
 <p>누루 옵션: 일본 오일 누루를 추가로 얹는 방식</p>
+
 <p>세신 옵션: 한국식 때밀이로 묵은 때까지 정리</p>
+
 <p>골라 받는 손맛이 목적이면 초이스에 신경 쓰고, 화끈하게 가는 게 목적이면 누루를 얹은 2:1 구성으로 동선을 잡는 게 돈키호테를 제대로 쓰는 법입니다. 정확한 코스 구성과 가격은 카톡 주시면 인원하고 일정 기준으로 즉시 안내드립니다. 본문에 금액 박아두면 가게 사정 따라 금방 틀어지거든요.</p>
+
 <p>결제 안내. 돈키호테는 달러하고 원화 현금, 한국 계좌이체가 실시간으로 됩니다. 출장 오신 형님들, 환전 손해 보지 마시고 당일 네이버 환율로 안내데스크에서 바로 송금하면 됩니다. 결제 때문에 동남아 ATM 헤맬 일 없습니다.</p>
-<h2>4. 실전 예약 노하우와 마상무 버프</h2>
+
 <p>돈키호테는 요즘 다낭에서 손꼽히게 붐비는 신상이라, 아무 생각 없이 가면 풀부킹 입구컷 당하기 딱 좋습니다.</p>
+
 <p>방문 황금 시간대는 오픈 직후인 오후 2시에서 4시 사이입니다. 이 시간에 가야 관리사 라인이 다 출근해 있어서 초이스 폭이 가장 넓고, 손님이 덜 몰려 좋은 친구를 먼저 잡을 수 있습니다. 다들 저녁에 몰리는 걸 피하는 게 핵심입니다. 늦게 가려면 차라리 밤 11시 이후 마감 조를 노리는 것도 방법인데, 이건 라인이 빠진 뒤라 운에 맡기는 겁니다.</p>
+
 <p>타지에서 로비에 쭈뼛거리지 마십시오. 마상무 카톡 한 통이면 이걸 다 해결합니다.</p>
+
 <p>하이패스 예약: 피크에 풀부킹이어도 자리부터 확보</p>
+
 <p>에이스 선배정: VIP 룸 연출만 화려한 친구 말고 손기술 검증된 관리사를 매니저한테 직접 찔러 선배정</p>
+
 <p>코스 동선 세팅: 누루에 세신 붙이는 풀구성 동선까지 미리 정리</p>
+
 <p>결제 환전 안내: 원화 결제 시 환율 최적 시점 코치</p>
+
 <p>무료 픽업 차량: 미케비치 인근 호텔 기준 사전 요청</p>
+
 <p>답변 평균 5분입니다. 마상무은 AI 광고 글이나 디시 후기 사이에서 진위 가리느라 시간 버리지 마시고, 카톡 한 통이면 끝납니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 현장에서 직접 초이스 되나요?</p>
-<p>됩니다. 돈키호테는 VIP 룸 초이스가 본질이라 라인을 직접 보고 고르는 구조입니다. 다만 피크엔 좋은 친구가 빨리 빠지니 마상무 사전 선배정이 가장 확실합니다.</p>
-<p>Q. 마음에 안 들면 체인지 되나요?</p>
-<p>초반 컨디션이 영 안 맞으면 매니저에 얘기해볼 수는 있는데, 풀부킹일 땐 현실적으로 어렵습니다. 처음부터 검증된 에이스로 선배정 받는 게 내상 막는 길입니다.</p>
-<p>Q. 누루나 세신, 끝까지 되나요?</p>
-<p>누루하고 세신은 코스에 옵션으로 붙습니다. 그 이상 수위는 코스 구성하고 관리사에 따라 갈리니, 원하는 동선을 미리 카톡으로 말씀해주시면 맞는 구성으로 잡아드립니다.</p>
-<p>Q. 몇 시까지 하나요?</p>
-<p>오후에 문 열어 새벽까지 돌아갑니다. 다만 늦은 시간엔 좋은 초이스가 다 빠지니, 라인 폭 보려면 마상무은 이른 오후를 권합니다. 정확한 마감 시간은 그날그날 바뀌기도 하니 카톡으로 확인하고 가시는 게 안전합니다.</p>
-<p>Q. 결제는 어떻게 하나요?</p>
-<p>달러하고 원화 현금, 한국 계좌이체가 실시간으로 됩니다. 현장에서 원화 결제하면 환전 손해 없이 당일 환율로 처리됩니다.</p>
+
 <p>돈키호테, 워크인은 입구컷입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 유흥 실전 가이드 더 보기</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 현장에서 직접 초이스 되나요?</h3><p>됩니다. 돈키호테는 VIP 룸 초이스가 본질이라 라인을 직접 보고 고르는 구조입니다. 다만 피크엔 좋은 친구가 빨리 빠지니 마상무 사전 선배정이 가장 확실합니다.</p></div>
+<div class="qa"><h3>Q. 마음에 안 들면 체인지 되나요?</h3><p>초반 컨디션이 영 안 맞으면 매니저에 얘기해볼 수는 있는데, 풀부킹일 땐 현실적으로 어렵습니다. 처음부터 검증된 에이스로 선배정 받는 게 내상 막는 길입니다.</p></div>
+<div class="qa"><h3>Q. 누루나 세신, 끝까지 되나요?</h3><p>누루하고 세신은 코스에 옵션으로 붙습니다. 그 이상 수위는 코스 구성하고 관리사에 따라 갈리니, 원하는 동선을 미리 카톡으로 말씀해주시면 맞는 구성으로 잡아드립니다.</p></div>
+<div class="qa"><h3>Q. 몇 시까지 하나요?</h3><p>오후에 문 열어 새벽까지 돌아갑니다. 다만 늦은 시간엔 좋은 초이스가 다 빠지니, 라인 폭 보려면 마상무은 이른 오후를 권합니다. 정확한 마감 시간은 그날그날 바뀌기도 하니 카톡으로 확인하고 가시는 게 안전합니다.</p></div>
+<div class="qa"><h3>Q. 결제는 어떻게 하나요?</h3><p>달러하고 원화 현금, 한국 계좌이체가 실시간으로 됩니다. 현장에서 원화 결제하면 환전 손해 없이 당일 환율로 처리됩니다.</p></div></div>
+
+<h2>📌 마상무의 다낭 유흥 실전 가이드 더 보기</h2>
+
 <p>다낭 애플 스파, 또 다른 다낭 불건마 비교</p>
-<p>다낭 마사지·불건마 전체 보기</p>
-<p>다낭 유흥 도시 가이드 홈</p>
+
+<ul class="checklist"><li>다낭 마사지·불건마 전체 보기</li><li>다낭 유흥 도시 가이드 홈</li></ul>
+
 <p>초이스가 본질. 젊은 관리사 라인이 두꺼워 골라 받는 재미가 큼</p>
+
 <p>누루에 세신, VIP 코스까지 코스로 붙는 종합형 구성</p>
+
 <p>신축 시설에 골라 받는 손맛까지 원하는 분, 초이스 도파민 즐기는 형님 추천 / 조용한 힐링 정통 마사지나 가성비만 보는 분이면 비추</p>
+
 <p>돈키호테는 100% 예약제입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
+
 <p>저도 신상 뜨면 일단 손님인 척 직접 들어가 봅니다. 돈키호테도 오픈하고 얼마 안 됐을 때 한 번, 라인이 자리 잡았나 보려고 또 한 번, 그렇게 두 번 다녀왔습니다. 1차 때는 오픈빨로 관리사 머릿수만 많고 손발이 덜 맞는 느낌이었는데, VIP 서비스 때 가보니 에이스 라인이 제법 정리돼 있더군요.</p>
+
 <p>여기 적는 정보, 디시나 카페 후기 긁어다 짜깁기한 거 아닙니다. 마상무이 다녀본 기준입니다. 끝까지 읽으면 돈키호테에서 헛돈 안 쓰고 내상 안 입는 법까지 다 가져가십니다.</p>
-<h2>1. 돈키호테의 본질, VIP 룸 초이스</h2>
+
 <p>돈키호테를 한마디로 정리하면 골라 받는 재미입니다. 다낭 불건마 수위 스펙트럼에서 부드러운 스웨디시 쪽이 아니라, 초이스부터 누루까지 적극적으로 즐기는 쪽에 자리 잡은 곳입니다.</p>
+
 <p>가장 큰 무기는 시설입니다. 옛 크라운스파 통건물을 신축급으로 손봐서, 다낭에서 이만한 규모에 이만한 인테리어 뽑는 불건마가 흔치 않습니다. 거기에 전 객실 천장에 거울을 깐 VIP 룸이 돈키호테의 시그니처입니다. 호불호가 갈리는 연출이긴 한데, 몰입감 하나는 확실하다는 후기가 많습니다.</p>
+
 <p>초이스 라인도 두껍습니다. 한 타임에 골라 받을 수 있는 관리사 폭이 넓고, 젊은 친구들 비중이 높은 편이라 초이스 자체에서 만족도가 갈리는 손님들한테는 돈키호테가 잘 맞습니다.</p>
-<h2>2. 솔직한 단점 (내상 방지)</h2>
+
 <p>신상이라고 무조건 좋은 건 아닙니다. 돈키호테 들어가기 전에 마상무이 짚어주는 단점, 알고 가셔야 내상 안 입습니다.</p>
+
 <p>먼저 신상 특유의 편차입니다. 라인이 두꺼운 건 장점인데, 머릿수가 많다 보니 관리사별 실력 편차가 있습니다. VIP 룸 연출이나 외모로 골랐다가 손기술에서 갈리는 경우가 생깁니다.</p>
+
 <p>여기에 더해 피크 시간 대기입니다. 요즘 다낭에서 제일 핫한 신상이라 저녁 시간대, 특히 오후 6시 넘어가면 좋은 초이스는 금방 빠지고 대기가 걸립니다. 그냥 워크인으로 들이밀면 정작 보고 싶었던 라인은 다 나가고 남은 친구로 배정되기 십상입니다.</p>
+
 <p>그리고 VIP 룸 자체가 호불호입니다. 천장 거울이 몰입감을 주는 동시에 부담스럽다는 분도 계십니다. 조용히 눈 감고 힐링하는 정통 마사지를 원하면 돈키호테 콘셉트와는 결이 다릅니다. 이런 분들껜 마상무도 굳이 여기 안 권합니다.</p>
-<h2>3. 시스템과 코스 안내 (가격은 카톡 문의)</h2>
-<p>소개 더보기 돈키호테 영업 정보 - 주소·시간·언어 영업시간 14:00 – 01:00 한국어 가능 (상주 직원 또는 한국어 메뉴) 특징 천장 VIP 룸 초이스 · 신축 통건물 대형 · 젊은 관리사 다수 · 누루·세신·VIP 코스 코스 · 무료 픽업 서비스 · 한국어 소통 가능 5 다낭 불건마 23 곳 중 이번주 조회 5 위 · 매주 갱신 949 Ngô Quyền, An Hải Bắc, Sơn Trà, Đà Nẵng 주소 복사 Google Maps에서 돈키호테 위치 보기 알아두기 영업시간은 14:00–01:00이며 카톡 채널 사전 예약을 권장합니다. 한국어 응대이며 한국어 메뉴판 사진은 카톡으로 미리 보내드릴 수 있습니다. 돈키호테 메뉴와 코스 안내 메뉴는 발 마사지부터 전신·오일·스톤 코스가 단계별로 구성되어 있습니다. 봉사료는 가격에 포함되어 있어 결제 시 추가 청구가 없고, 팁 정책은 매장마다 달라 예약 시 안내드립니다. 코스별 시간과 구성은 카톡으로 문의 주시면 그날 기준으로 안내드립니다. 돈키호테 위치와 가는 법 미케비치에 위치한 매장으로, 시내 한복판에 자리해 이동 동선을 한 번에 잡으실 수 있습니다. 호텔 도보권에서 다낭 한인 거점까지 5–10분, 매장 입구까지 도보 또는 그랩 모두 무리가 없는 위치입니다. 차량 픽업이 필요하시면 카톡으로 미리 알려주세요. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 돈키호테 이용 팁 티핑은 5–10달러가 일반적이고 만족스러우면 15달러까지 드리는 분도 계십니다. 카드 결제는 가능한 매장과 그렇지 않은 매장이 섞여 있어 50–100달러 단위 현금을 준비하시면 편합니다. 알러지나 임신·혈압 약 복용 중이시면 코스 선택 전 사전 안내 부탁드립니다. 돈키호테 실제 방문 후기 82개 한국 손님이 직접 작성한 익명 후기 82개입니다. 도배 방지 + 디바이스 fingerprint 검증 후 노출됩니다. 4.6 82 개 후기 5 점 65 4 점 8 3 점 4 2 점 3 1 점 2 최근 후기 “ 덕분에 잘놀았습니다 ” · 익명3927 · 2026년 9월 방문 손님들이 많이 남긴 점 가성비 좋아요 16 % 실력이 좋아요 15 % 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명4383 5.0 2026년 3월 방문 다낭 마사지 몇군데 가봤는데 여기가 초이스 퀄리티는 제일 나은듯 시설도 신축이라 청결하고 ㄸ 마무리까지 만족 17 신고 익명6147 5.0 2025년 11월 방문 천장 VIP룸 진짜 신축이라 시설 개깔끔함 ㅋㅋ 냄새도 없고 수질 좋았음 초이스도 기대이상 다낭 와서 여기만 두번 옴 12 신고 익명1899 1.0 2026년 3월 방문 완전 바가지 당함 카톡으로 가격 확인했는데 가서 추가금 요구함 ㅡㅡ 다낭에서 제일 내상이었음 다신 안감 10 신고 익명2770 4.0 2026년 2월 방문 전반적으로 괜찮았음 한국어 응대 가능해서 코스 고르기 편하고 깔끔함 딱히 내상없었고 무난하게 추천 11 신고 익명4646 3.0 2025년 11월 방문 무난무난 시설은 신축이라 깔끔한데 초이스가 좀 평범했음 가격 생각하면 딱 70점 정도? 기대를 너무 높게 잡은듯 9 신고 익명3913 5.0 2026년 1월 방문 코스 설명 한국어로 다 해줘서 편했어요 의사소통 문제 없고 슬라이딩도 ㄸ도 개잘됨 ㅋㅋ 돈값 했음 8 신고 익명2335 5.0 2025년 10월 방문 기대없이 갔는데 ㅈㄴ 괜찮았음 VIP룸 통건물 신축 맞는데 진짜 깔끔함 본번 마무리까지 만족스럽고 마인드도 최상 8 신고 익명7038 5.0 2026년 7월 방문 다낭 불건마 여러군데 다녀봤는데 여기가 시설+초이스+마인드 종합 1등인듯 피크타임 피해서 가면 대기도 없음 강추 7 신고 익명7752 4.0 2026년 2월 방문 미케비치 위치 좋고 신축이라 시설 ㄱㅊ 코스는 80분으로 끊었는데 때밀이 개운하게 잘해줌 슬라이딩도 무난 7 신고 익명9162 5.0 2026년 4월 방문 VIP룸 끊었는데 천장 뷰 진짜임 ㄷㄷ 다낭에서 이런 시설 처음봄 관리사도 마인드 좋고 재방문 확정 6 신고 후기 82 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 미케비치 근처 추천 불건마 다낭에서 마사지 추가 후보를 찾으신다면 사이트 등록 매장 중 유사 라인업을 확인하세요. 전체보기 사진 3 VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이발소. 방 지정은 마상무 카톡으로 미리 걸어드립니다. 사진 6 청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. 예약은 마상무 카톡으로. 사진 3 빨간그네 4.7 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답. 사진 6 수사우나 4.7 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답. 다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026 - 돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교. 한인 직영 라인(화월루·돈키호테·빨간그네·애플·수사우나·사쿠라·요정) VIP 룸·스윙 코스·누루·가성비 타입별, 이발소 마사지까지. 마상무 카톡 한 통으로 본인 취향 매칭. 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 불건마 돈키호테 텔레그램으로 문의</p>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>영업시간</b> 14:00 – 01:00</li>
+<li><b>언어</b> 한국어 가능 (상주 직원 또는 한국어 메뉴)</li>
+<li><b>포지션</b> 5 다낭 불건마 23 곳 중 이번주 조회 5 위 · 매주 갱신</li>
+<li><b>주소</b> 949 Ngô Quyền, An Hải Bắc, Sơn Trà, Đà Nẵng</li>
+</ul>
+<p class="addrline">📌 돈키호테 영업 정보 - 주소·시간·언어     · 신축 통건물 대형 · 젊은 관리사 다수 · 누루·세신·VIP 코스 코스 · 무료 픽업 서비스 · 한국어 소통 가능  알아두기 영업시간은 14:00–01:00이며 카톡 채널 사전 예약을 권장합니다. 한국어 응대이며 한국어 메뉴판 사진은 카톡으로 미리 보내드릴 수 있습니다. 돈키호테</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>메뉴는 발 마사지부터 전신·오일·스톤 코스가 단계별로 구성되어 있습니다. 봉사료는 가격에 포함되어 있어 결제 시 추가 청구가 없고, 팁 정책은 매장마다 달라 예약 시 안내드립니다. 코스별 시간과 구성은 카톡으로 문의 주시면 그날 기준으로 안내드립니다. 돈키호테</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>미케비치에 위치한 매장으로, 시내 한복판에 자리해 이동 동선을 한 번에 잡으실 수 있습니다. 호텔 도보권에서 다낭 한인 거점까지 5–10분, 매장 입구까지 도보 또는 그랩 모두 무리가 없는 위치입니다. 차량 픽업이 필요하시면 카톡으로 미리 알려주세요.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 돈키호테</div>
+
+<h2>🔥 이용 팁</h2>
+<p>티핑은 5–10달러가 일반적이고 만족스러우면 15달러까지 드리는 분도 계십니다. 카드 결제는 가능한 매장과 그렇지 않은 매장이 섞여 있어 50–100달러 단위 현금을 준비하시면 편합니다. 알러지나 임신·혈압 약 복용 중이시면 코스 선택 전 사전 안내 부탁드립니다. 돈키호테</p>
+
+<h2>💬 실제 방문 후기 (82개)</h2>
+<div class="review-summary"><span class="big">4.6</span><span class="cnt">후기 82개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>65</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:12%"></div></div><b>8</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:6%"></div></div><b>4</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:5%"></div></div><b>3</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:3%"></div></div><b>2</b></div></div></div>
+<div class="featq">“덕분에 잘놀았습니다”<span>· 익명3927 · 2026년 9월 방문</span></div>
+<div class="featrow"><span class="chip">좋아요 <b>16%</b></span><span class="chip">좋아요 <b>15%</b></span></div>
+<div class="reviews">
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명4383 · 2026년 3월 방문</span></div><p>다낭 마사지 몇군데 가봤는데 여기가 초이스 퀄리티는 제일 나은듯 시설도 신축이라 청결하고 ㄸ 마무리까지 만족</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명6147 · 2025년 11월 방문</span></div><p>천장 VIP룸 진짜 신축이라 시설 개깔끔함 ㅋㅋ 냄새도 없고 수질 좋았음 초이스도 기대이상 다낭 와서 여기만 두번 옴</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명1899 · 2026년 3월 방문</span></div><p>완전 바가지 당함 카톡으로 가격 확인했는데 가서 추가금 요구함 ㅡㅡ 다낭에서 제일 내상이었음 다신 안감</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명2770 · 2026년 2월 방문</span></div><p>전반적으로 괜찮았음 한국어 응대 가능해서 코스 고르기 편하고 깔끔함 딱히 내상없었고 무난하게 추천</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★☆☆ 3.0</span><span class="rmeta">익명4646 · 2025년 11월 방문</span></div><p>무난무난 시설은 신축이라 깔끔한데 초이스가 좀 평범했음 가격 생각하면 딱 70점 정도? 기대를 너무 높게 잡은듯</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명3913 · 2026년 1월 방문</span></div><p>코스 설명 한국어로 다 해줘서 편했어요 의사소통 문제 없고 슬라이딩도 ㄸ도 개잘됨 ㅋㅋ 돈값 했음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명2335 · 2025년 10월 방문</span></div><p>기대없이 갔는데 ㅈㄴ 괜찮았음 VIP룸 통건물 신축 맞는데 진짜 깔끔함 본번 마무리까지 만족스럽고 마인드도 최상</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명7038 · 2026년 7월 방문</span></div><p>다낭 불건마 여러군데 다녀봤는데 여기가 시설+초이스+마인드 종합 1등인듯 피크타임 피해서 가면 대기도 없음 강추</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명7752 · 2026년 2월 방문</span></div><p>미케비치 위치 좋고 신축이라 시설 ㄱㅊ 코스는 80분으로 끊었는데 때밀이 개운하게 잘해줌 슬라이딩도 무난</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명9162 · 2026년 4월 방문</span></div><p>VIP룸 끊었는데 천장 뷰 진짜임 ㄷㄷ 다낭에서 이런 시설 처음봄 관리사도 마인드 좋고 재방문 확정</p></div>
+</div>
+
+<h2>✍️ 이 업소, 어떠셨나요?</h2>
+<p class="lead">아래 댓글창에서 별점과 경험을 공유해주세요. <strong>별점을 누르면 사진·후기 작성창이 바로 열려요.</strong></p>
+
+<h2>🗺️ 다낭 불건마 다른 매장 비교</h2>
+
+<div class="relgrid"><div class="relcard"><b>VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이</b></div>
+<div class="relcard"><b>청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. </b></div>
+<a class="relcard" href="red-swing-spa.html"><b>빨간그네</b><span>4.7점 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답.</span></a>
+<a class="relcard" href="su-sauna.html"><b>수사우나</b><span>4.7점 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답.</span></a></div>
+
+<h2>📚 관련 가이드</h2>
+
+<div class="relgrid"><a class="relcard" href="../guide/danang-massage-guide.html"><b>다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026</b><span>돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교.</span></a>
+<a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 유흥·밤문화 총정리 2026</b><span>숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리.</span></a>
+<a class="relcard" href="../category/massage.html"><b>전체 카테고리 보기</b><span>다낭 불건마</span></a></div>
+
+<div class="tagrow"><a href="../category/massage.html">다낭 불건마</a><a href="../category/karaoke.html">다낭 가라오케</a><a href="../category/bar.html">다낭 착석바</a><a href="../category/club.html">다낭 클럽</a><a href="../category/etc.html">다낭 에코걸</a><a href="../category/pool-villa.html">다낭 풀빌라</a></div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>

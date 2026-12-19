@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,48 +135,113 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 아우디, 30초 결론부터</p>
+
 <p>손트라 쩐흥다오 대로변 신규 오픈이라 인테리어랑 음향 조명 하드웨어가 다낭 가라오케 중 최신입니다</p>
-<p>다낭 가라오케 전체 보기</p>
-<p>다낭 유흥 총정리</p>
-<p>다낭 가라오케 추천 TOP</p>
+
+<ul class="checklist"><li>다낭 가라오케 전체 보기</li><li>다낭 유흥 총정리</li><li>다낭 가라오케 추천 TOP</li></ul>
+
 <p>한국식 음향이랑 무대 조명 연출이 화려해서 공연장 온 느낌이라는 평이 많습니다</p>
+
 <p>룸이 소형부터 VIP 단체룸까지 갖춰져서 소수 접대도 대규모 회식도 한 집에서 커버됩니다</p>
+
 <p>신축 프리미엄으로 깔끔하게 접대하고 싶은 형님한테 맞고, 오래 굴러 손발 맞은 로테이션이 목적이면 다른 데가 나을 수 있습니다</p>
+
 <p>아우디는 100% 예약제입니다 워크인은 골든타임 입구컷. 마담·도우미 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
+
 <p>아우디를 마상무 통해 다녀온 형님들 반응을 모아보면 공통으로 나오는 말이 있습니다. 룸에 들어서는 순간 신축 티가 확 난다는 겁니다. 다낭 가라오케 중에 이 정도로 하드웨어가 새것인 곳이 요즘 드뭅니다. 낡은 소파나 눅눅한 카펫 냄새 없이, 조명 딱 켜지고 음향 딱 잡히는 그 첫인상에서 아우디는 점수를 벌고 시작합니다. 마상무이 여러 다낭 가라오케를 손님한테 붙여보면서 느낀 건데, 접대 자리 만족도는 결국 시설 첫인상에서 절반이 갈립니다.</p>
-<h2>1. 왜 아우디인가, 신축 프리미엄이라는 하드웨어값</h2>
+
 <p>아우디의 첫 번째 무기는 신축 하드웨어입니다. 손트라 쩐흥다오 대로변에 이제 막 문을 연 초대형 KTV라, 인테리어부터 음향 조명 장비까지 전부 최신입니다. 특히 한국식 음향 세팅이 다낭 최고 수준이라는 평이 붙는데, 노래방 좀 다녀보신 형님들이 소리 나오는 순간 바로 알아챕니다. 무대 조명 연출도 화려해서 룸에 들어가면 작은 공연장에 온 느낌이라는 얘기가 많습니다. 접대 자리에서 은근히 분위기를 좌우하는 게 이 음향이랑 조명인데, 아우디는 거기서 확실하게 앞서갑니다.</p>
+
 <p>룸 구성도 아우디의 강점입니다. 소형이랑 중형 룸은 소수 인원이나 혼자 오신 형님도 아늑하게 커버되고, VIP 룸이랑 단체룸은 규모가 커서 대규모 회식까지 한 번에 소화합니다. 비즈니스 접대로 조용히 가든, 회사 단체로 크게 놀든 아우디 한 집에서 다 되니까 마상무 입장에서도 손님 인원 상관없이 붙이기 편한 집입니다. 신축이라 방음이나 화장실 청결 같은 기본기도 아직 깨끗하게 유지되고 있어서 재방문율이 높은 편입니다.</p>
-<h2>2. 솔직한 단점, 신상이라 아직 자리 잡는 중입니다</h2>
+
 <p>좋은 얘기만 하면 마상무 소리 못 듣습니다. 아우디의 약점부터 짚겠습니다. 먼저 신규 오픈이라 초이스 인원 로테이션이 아직 완전히 자리 잡는 중입니다. 오래 굴러온 집처럼 손발 척척 맞는 베테랑 로테이션을 기대하면 살짝 아쉬울 수 있습니다. 여기에 더해 위치가 손트라 쪽이라, 숙소가 팜반동 한인타운이면 강 건너라 이동이 조금 붙습니다. 그래서 아우디는 아무 정보 없이 워크인으로 밀고 들어가기보다, 미리 예약 잡고 동선 짜서 가는 집에 가깝습니다.</p>
+
 <p>이 단점은 사실 마상무이 붙으면 대부분 해결됩니다. 이동은 픽업 동선을 미리 잡아드리고, 초이스는 예약을 걸어두면 그날 출근 인원 중 좋은 순번으로 세팅합니다. 신상이라 로테이션이 자리 잡는 중이라도, 마상무이 마담이랑 미리 조율해두면 형님 취향에 맞는 친구로 채워집니다. 혼자 판단해서 헛걸음하지 마시고 저한테 시간이랑 인원만 주시면 아우디 자리에 맞춰 세팅해 드립니다.</p>
-<h2>3. 시스템이랑 주대, 이렇게 돌아갑니다</h2>
+
 <p>아우디 초이스는 룸에서 직접 보고 고르는 구조입니다. 룸에서 편하게 보고 고르는 방식이라 처음 오시는 형님도 어색함이 덜합니다. 초이스가 본격적으로 도는 시간대는 저녁 무렵부터고, 이때가 출근 인원이 가장 두껍습니다.</p>
+
 <p>도우미는 룸 안에서 함께 놀아주는 구성이고, 자리를 이어서 2차로 가져갈지 숏타임이나 롱타임으로 갈지는 그날 컨디션이랑 상대에 따라 조율합니다. 마담이 출근부를 잡고 돌리기 때문에 어떤 스타일을 원하는지 미리 말해두면 결에 맞는 친구로 붙여줍니다. 주대나 코스는 시즌이랑 구성에 따라 바뀌어서 아우디 본문에 숫자로 박아두지 않습니다. 그날 인원이랑 원하는 코스 알려주시면 마상무이 정확히 안내해 드립니다.</p>
+
 <p>결제는 원화 계좌이체가 됩니다. 다낭 현지에서 동을 급하게 환전하느라 손해 보지 마시고, 네이버 환율 기준으로 한국 계좌에 원화로 보내시면 됩니다. 카드나 현금이 편하면 그것도 가능하니 편한 방법으로 말씀만 주십시오. 이런 결제 편의는 아우디를 마상무 통해 한국에서 미리 예약할 때 확실하게 챙겨집니다.</p>
-<h2>4. 아우디 실전 예약 마상무 버프</h2>
+
 <p>아우디를 제대로 즐기려면 이렇게 하시면 됩니다.</p>
+
 <p>인원이랑 날짜를 먼저 주십시오. 그래야 룸이랑 초이스 순번을 미리 잡아둡니다.</p>
+
 <p>원하는 스타일을 편하게 말해두면 마담한테 미리 전달해서 결에 맞는 친구로 붙입니다.</p>
+
 <p>숙소 위치를 알려주시면 픽업 동선을 짜서 강 건너 이동 시간을 줄여드립니다.</p>
+
 <p>인원에 맞춰 룸 타입을 미리 잡습니다. 소수면 아늑한 소형, 단체면 대규모 단체룸으로 세팅합니다.</p>
+
 <p>주대랑 코스는 그날 구성으로 정확히 안내받고 들어가시면 계산이 깔끔하고, 결제는 원화 계좌이체로 환전 손해 없이 처리합니다.</p>
+
 <p>시간대는 초저녁에 자리를 잡는 걸 추천합니다. 초이스 인원이 가장 두껍게 도는 시간이라 선택지가 넓거든요. 반대로 마감 가까운 늦은 시간은 인원이 빠져서 폭이 좁아지니, 신상 아우디에서 좋은 초이스 보시려면 초저녁 세팅이 유리합니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 예약 없이 워크인으로 그냥 가도 되나요</p>
-<p>아우디는 신규 오픈이라 피크에는 초이스 순번이 밀릴 수 있습니다. 헛걸음 안 하시려면 마상무한테 미리 시간을 잡아두시는 게 좋습니다.</p>
-<p>Q. 혼자 가도 괜찮나요</p>
-<p>혼자 오시는 형님도 많습니다. 아우디는 소형 룸이 있어서 소수나 혼자도 아늑하게 커버되고, 인원이 적을수록 오히려 초이스 순번을 앞으로 당기기 좋으니 편하게 문의 주십시오.</p>
-<p>Q. 단체 회식도 되나요</p>
-<p>됩니다. 아우디는 대규모 단체룸을 갖추고 있어서 회사 단체 회식이나 대규모 접대에 강합니다. 인원만 미리 주시면 마상무이 룸이랑 세팅을 맞춰둡니다.</p>
-<p>Q. 결제는 원화로 되나요</p>
-<p>됩니다. 한국 계좌로 원화 이체가 가능해서 환전 손해 없이 처리합니다. 카드나 현금도 됩니다.</p>
-<p>Q. 라스트 오더는 몇 시인가요</p>
-<p>새벽까지 도는 편이지만 요일이랑 상황에 따라 다릅니다. 늦게 가실 계획이면 그날 아우디 영업 상황을 마상무이 확인해서 알려드립니다.</p>
+
 <p>아우디, 워크인은 입구컷입니다 워크인은 골든타임 입구컷. 마담·도우미 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 가라오케 더 보기</p>
-<p>소개 더보기 아우디 영업 정보 - 주소·시간·언어 위치 문의 후 안내 영업시간 18:00 – 02:00 한국어 가능 (상주 직원 또는 한국어 메뉴) 특징 신축 프리미엄 KTV · 한국식 음향 조명 · 대형 단체룸 · 1인 소수룸 · 비즈니스 접대 · 원화 계좌이체 11 다낭 가라오케 12 곳 중 이번주 조회 11 위 · 매주 갱신 Google Maps에서 아우디 위치 보기 알아두기 위치는 문의 시 일정 기준으로 안내드리며 한국어 응대가 가능합니다. 마지막 점검은 운영자가 직접 확인했습니다. 아우디 메뉴와 코스 안내 가격은 룸비 + 음료 패키지로 분리되어 있어 시간과 인원에 맞춰 예산을 잡으실 수 있습니다. 인기곡 위주 D/B가 갖춰져 있고, 봉사료 분쟁이 없는 매장이라 결제 시 영수증 확인 부담이 적은 편입니다. 아우디 위치와 가는 법 아우디의 위치는 다낭 손트라 쩐흥다오 기준으로 안내드립니다. 상세 주소는 예약이 잡히는 시점에 카카오톡·텔레그램으로 보내드리고, 숙소에서 가는 방법도 같이 알려드립니다. 일행 인원과 도착 예정 시간을 미리 주시면 도착 시각에 맞춰 안내드립니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 아우디 이용 팁 예약은 카톡으로 룸 사진과 시간대를 미리 확인하시는 게 가장 정확합니다. 룸 사이즈는 인원보다 한 단계 큰 곳을 잡으시면 답답하지 않습니다. 음료 패키지는 4인 기준이라 인원이 늘면 추가 청구가 발생하니 미리 예산을 잡으세요. 봉사료는 룸비에 포함되어 있어 결제 시 영수증 한 번 확인하시면 됩니다. 아우디 실제 방문 후기 37개 방문 손님이 직접 남긴 37개 후기입니다. 가짜 후기 필터를 거친 뒤 게시됩니다. 3.4 37 개 후기 5 점 11 4 점 9 3 점 6 2 점 6 1 점 5 최근 후기 “ 40대 아재입니다ㅎㅎ 비 오는 날 서비스는 좋았고 시설 ” · 익명9286 · 2026년 9월 방문 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명9286 4.0 2026년 9월 방문 40대 아재입니다ㅎㅎ 비 오는 날 서비스는 좋았고 시설에서 살짝 아쉬움이 있었습니다. 매니저 응대 좋고 피크 시간대라 조금 정신없었어요. 다음에 또 갈 듯. 0 신고 익명3378 4.0 2026년 9월 방문 일행 반응은 좋았고 룸이 조금 좁았습니다 그래도 괜찮음. 0 신고 익명3477 2.0 2026년 8월 방문 방문해본 결과 제가 방문한 날만 그런지 전체적으로 정신없었어요. 대기와 진행이 길어져서 피곤했습니다. 제 취향과는 안 맞았네요. 0 신고 익명2275 1.0 2026년 8월 방문 여기 은근 기대를 많이 했는데 만족스럽지 않았어요. 룸과 응대 모두 기대보다 아쉬웠어요. 기대보단 많이 아쉬움 0 신고 익명1696 4.0 2026년 8월 방문 50대도 부담 없이 검색하다가 서비스는 조앗고 시설에서 살짝 아쉬움이 있었습니다. 룸과 음향은 조앗는데 대기가 조금 있었어요. 친구한테도 추천할 만함. 0 신고 익명8159 4.0 2026년 8월 방문 개인적으로 좋긴 한데 기대를 많이 해서 별 하나 뺐어요. 분위기는 만족했고 가격이 살짝 높게 느껴졌습니다. 4점 정도가 딱 맞는 듯 0 신고 익명7186 5.0 2026년 8월 방문 친구 형님들이랑 주말 오후에 응대가 빠르고 처음부터 끝까지 편했습니다. 룸 컨디션이 깔끔하고 음향도 괜찮았어요. 전체적으로 만족. 0 신고 익명6578 3.0 2026년 8월 방문 방문해본 결과 딱 가격만큼 한다는 느낌. 룸은 무난했고 분위기도 평범. 엄청 특별하진 않았습니다. 0 신고 익명1678 3.0 2026년 7월 방문 혼자 쉬려고 평균 정도라고 보면 될 것 같습니다. 크게 나쁘진 않았지만 특별한 느낌은 없었어요. 취향 맞으면 괜찮을 듯. 0 신고 익명5013 5.0 2026년 6월 방문 개인적으로 친절하고 진행도 빨라서 마음에 들었습니다. 룸 분위기가 좋아서 시간 가는 줄 몰랐어요. 재방문각ㅋㅋ 0 신고 후기 37 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 손트라 쩐흥다오 근처 추천 가라오케 아우디 일정이 안 맞으시면 같은 다낭 가라오케 매장 중 분위기·가격이 비슷한 곳을 보세요. 전체보기 사진 9 업타운 가라오케 4.6 · 후기 153 · 미케비치 · 미케비치 5분 거리 다낭 미케비치 1티어 업타운 가라오케. 신축 11룸에 출근 90명 위로, 초이스 투명. 마상무 카톡 한 통이 답입니다. 사진 7 원오페라 4.6 · 후기 84 · 무엉탄 송한호텔 · 5성급 호텔 4층 5성급 무엉탄 송한호텔 4층 원오페라 가라오케. 시설과 프라이버시가 다낭 상위권입니다. 초이스 예약은 마상무 카톡으로. 사진 6 에덴 가라오케 4.5 · 후기 384 · 하이쩌우 · 다낭 유일 VIP 룸 초이스 다낭 에덴 가라오케, VIP 룸 초이스로 떠밀림 없이 형님들이 직접 선택. 에덴 플라자 호텔 안에 있어 픽업 동선 깔끔하고, 하루 50명+ 출근에 한국어 실장 상주. 정찰제로 계산서 깔끔합니다. 마상무 카톡 한 통이면 예약 끝. 사진 7 벤츠 가라오케 4.3 · 후기 106 · 팜반동 한인촌 · 한국인 사장 직영 다낭 벤츠 가라오케, 팜반동 한인촌 누민플라자 5층 한국인 사장 직영 KTV입니다. 룸 9개 풀시설에 예약제 전용으로 형님들 시간 안 버리게 돌립니다. 정찰제, 마상무 카톡 한 통이면 세팅 끝. 다낭 가라오케 추천 가이드 다낭 가라오케 추천 TOP 5·가격 비교 2026 - KTV 한인 직영 후기 다낭 가라오케 1티어 5곳 솔직 비교. 한인촌 정찰제(벤츠)·미케 신축 출근 90+(업타운)·VIP 룸 초이스(에덴)·한강 인기(준코)·안하이 테마룸(더나인) 타입별. 줄세우기 X 본인 일행대로. 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 가라오케 아우디 텔레그램으로 문의</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 예약 없이 워크인으로 그냥 가도 되나요</h3><p>아우디는 신규 오픈이라 피크에는 초이스 순번이 밀릴 수 있습니다. 헛걸음 안 하시려면 마상무한테 미리 시간을 잡아두시는 게 좋습니다.</p></div>
+<div class="qa"><h3>Q. 혼자 가도 괜찮나요</h3><p>혼자 오시는 형님도 많습니다. 아우디는 소형 룸이 있어서 소수나 혼자도 아늑하게 커버되고, 인원이 적을수록 오히려 초이스 순번을 앞으로 당기기 좋으니 편하게 문의 주십시오.</p></div>
+<div class="qa"><h3>Q. 단체 회식도 되나요</h3><p>됩니다. 아우디는 대규모 단체룸을 갖추고 있어서 회사 단체 회식이나 대규모 접대에 강합니다. 인원만 미리 주시면 마상무이 룸이랑 세팅을 맞춰둡니다.</p></div>
+<div class="qa"><h3>Q. 결제는 원화로 되나요</h3><p>됩니다. 한국 계좌로 원화 이체가 가능해서 환전 손해 없이 처리합니다. 카드나 현금도 됩니다.</p></div>
+<div class="qa"><h3>Q. 라스트 오더는 몇 시인가요</h3><p>새벽까지 도는 편이지만 요일이랑 상황에 따라 다릅니다. 늦게 가실 계획이면 그날 아우디 영업 상황을 마상무이 확인해서 알려드립니다.</p></div></div>
+
+<h2>📌 마상무의 다낭 가라오케 더 보기</h2>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>영업시간</b> 18:00 – 02:00</li>
+<li><b>언어</b> 한국어 가능 (상주 직원 또는 한국어 메뉴)</li>
+<li><b>포지션</b> 11 다낭 가라오케 12 곳 중 이번주 조회 11 위 · 매주 갱신</li>
+</ul>
+<p class="addrline">📌 아우디 영업 정보 - 주소·시간·언어 위치 문의 후 안내     · 한국식 음향 조명 · 대형 단체룸 · 1인 소수룸 · 비즈니스 접대 · 원화 계좌이체 알아두기 위치는 문의 시 일정 기준으로 안내드리며 한국어 응대가 가능합니다. 마지막 점검은 운영자가 직접 확인했습니다. 아우디</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>가격은 룸비 + 음료 패키지로 분리되어 있어 시간과 인원에 맞춰 예산을 잡으실 수 있습니다. 인기곡 위주 D/B가 갖춰져 있고, 봉사료 분쟁이 없는 매장이라 결제 시 영수증 확인 부담이 적은 편입니다. 아우디</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>아우디의 위치는 다낭 손트라 쩐흥다오 기준으로 안내드립니다. 상세 주소는 예약이 잡히는 시점에 카카오톡·텔레그램으로 보내드리고, 숙소에서 가는 방법도 같이 알려드립니다. 일행 인원과 도착 예정 시간을 미리 주시면 도착 시각에 맞춰 안내드립니다.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 아우디</div>
+
+<h2>🔥 이용 팁</h2>
+<p>예약은 카톡으로 룸 사진과 시간대를 미리 확인하시는 게 가장 정확합니다. 룸 사이즈는 인원보다 한 단계 큰 곳을 잡으시면 답답하지 않습니다. 음료 패키지는 4인 기준이라 인원이 늘면 추가 청구가 발생하니 미리 예산을 잡으세요. 봉사료는 룸비에 포함되어 있어 결제 시 영수증 한 번 확인하시면 됩니다. 아우디</p>
+
+<h2>💬 실제 방문 후기 (37개)</h2>
+<div class="review-summary"><span class="big">3.4</span><span class="cnt">후기 37개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>11</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:82%"></div></div><b>9</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:55%"></div></div><b>6</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:55%"></div></div><b>6</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:45%"></div></div><b>5</b></div></div></div>
+<div class="featq">“40대 아재입니다ㅎㅎ 비 오는 날 서비스는 좋았고 시설”<span>· 익명9286 · 2026년 9월 방문</span></div>
+<div class="reviews">
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명9286 · 2026년 9월 방문</span></div><p>40대 아재입니다ㅎㅎ 비 오는 날 서비스는 좋았고 시설에서 살짝 아쉬움이 있었습니다. 매니저 응대 좋고 피크 시간대라 조금 정신없었어요. 다음에 또 갈 듯.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명3378 · 2026년 9월 방문</span></div><p>일행 반응은 좋았고 룸이 조금 좁았습니다 그래도 괜찮음.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★☆☆☆ 2.0</span><span class="rmeta">익명3477 · 2026년 8월 방문</span></div><p>방문해본 결과 제가 방문한 날만 그런지 전체적으로 정신없었어요. 대기와 진행이 길어져서 피곤했습니다. 제 취향과는 안 맞았네요.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명2275 · 2026년 8월 방문</span></div><p>여기 은근 기대를 많이 했는데 만족스럽지 않았어요. 룸과 응대 모두 기대보다 아쉬웠어요. 기대보단 많이 아쉬움</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명1696 · 2026년 8월 방문</span></div><p>50대도 부담 없이 검색하다가 서비스는 조앗고 시설에서 살짝 아쉬움이 있었습니다. 룸과 음향은 조앗는데 대기가 조금 있었어요. 친구한테도 추천할 만함.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명8159 · 2026년 8월 방문</span></div><p>개인적으로 좋긴 한데 기대를 많이 해서 별 하나 뺐어요. 분위기는 만족했고 가격이 살짝 높게 느껴졌습니다. 4점 정도가 딱 맞는 듯</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명7186 · 2026년 8월 방문</span></div><p>친구 형님들이랑 주말 오후에 응대가 빠르고 처음부터 끝까지 편했습니다. 룸 컨디션이 깔끔하고 음향도 괜찮았어요. 전체적으로 만족.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★☆☆ 3.0</span><span class="rmeta">익명6578 · 2026년 8월 방문</span></div><p>방문해본 결과 딱 가격만큼 한다는 느낌. 룸은 무난했고 분위기도 평범. 엄청 특별하진 않았습니다.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★☆☆ 3.0</span><span class="rmeta">익명1678 · 2026년 7월 방문</span></div><p>혼자 쉬려고 평균 정도라고 보면 될 것 같습니다. 크게 나쁘진 않았지만 특별한 느낌은 없었어요. 취향 맞으면 괜찮을 듯.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명5013 · 2026년 6월 방문</span></div><p>개인적으로 친절하고 진행도 빨라서 마음에 들었습니다. 룸 분위기가 좋아서 시간 가는 줄 몰랐어요. 재방문각ㅋㅋ</p></div>
+</div>
+
+<h2>✍️ 이 업소, 어떠셨나요?</h2>
+<p class="lead">아래 댓글창에서 별점과 경험을 공유해주세요. <strong>별점을 누르면 사진·후기 작성창이 바로 열려요.</strong></p>
+
+<h2>🗺️ 다낭 불건마 다른 매장 비교</h2>
+
+<div class="relgrid"><a class="relcard" href="uptown-karaoke.html"><b>업타운 가라오케</b><span>4.6점 · 후기 153 · 미케비치 · 미케비치 5분 거리 다낭 미케비치 1티어 업타운 가라오케. 신축 11룸에 출근 90명 위로, 초이스 투명. 마상무 카톡 한 통이 답입니다.</span></a>
+<a class="relcard" href="wonopera-casino.html"><b>원오페라</b><span>4.6점 · 후기 84 · 무엉탄 송한호텔 · 5성급 호텔 4층 5성급 무엉탄 송한호텔 4층 원오페라 가라오케. 시설과 프라이버시가 다낭 상위권입니다. 초이스 예약은 마상무 카톡으로.</span></a>
+<a class="relcard" href="eden-karaoke.html"><b>에덴 가라오케</b><span>4.5점 · 후기 384 · 하이쩌우 · 다낭 유일 VIP 룸 초이스 다낭 에덴 가라오케, VIP 룸 초이스로 떠밀림 없이 형님들이 직접 선택. 에덴 플라자 호텔 안에 있어 픽업 동선 깔끔하고, 하루 50명+ 출근에 한국어 실장 상주. 정찰제로 계산서 깔끔합니다. 마상무 카톡 한 통이면 예약 끝.</span></a>
+<a class="relcard" href="benz-karaoke.html"><b>벤츠 가라오케</b><span>4.3점 · 후기 106 · 팜반동 한인촌 · 한국인 사장 직영 다낭 벤츠 가라오케, 팜반동 한인촌 누민플라자 5층 한국인 사장 직영 KTV입니다. 룸 9개 풀시설에 예약제 전용으로 형님들 시간 안 버리게 돌립니다. 정찰제, 마상무 카톡 한 통이면 세팅 끝.</span></a></div>
+
+<h2>📚 관련 가이드</h2>
+
+<div class="relgrid"><a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 가라오케 추천 가이드 다낭 가라오케 추천 TOP 5·가격 비교 2026</b><span>KTV 한인 직영 후기 다낭 가라오케 1티어 5곳 솔직 비교.</span></a>
+<a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 유흥·밤문화 총정리 2026</b><span>숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리.</span></a>
+<a class="relcard" href="../category/massage.html"><b>전체 카테고리 보기</b><span>다낭 불건마</span></a></div>
+
+<div class="tagrow"><a href="../category/massage.html">다낭 불건마</a><a href="../category/karaoke.html">다낭 가라오케</a><a href="../category/bar.html">다낭 착석바</a><a href="../category/club.html">다낭 클럽</a><a href="../category/etc.html">다낭 에코걸</a><a href="../category/pool-villa.html">다낭 풀빌라</a></div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>

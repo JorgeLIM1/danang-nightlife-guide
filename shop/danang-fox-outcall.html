@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,76 +135,135 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 다낭 여우 출장마사지, 30초 결론부터</p>
+
 <p>다낭 출장마사지 한인 운영 라인. 24시간 연중무휴, 한인 실장 카톡 상담에 다낭 현지 사무실 운영</p>
+
 <p>다음번에 또 맛있게 먹으러올게... 0 신고 익명1062 5.0 2026년 6월 방문 와.. 일단 테크닉 합격 전문적으로 ㄸ만 치러 다니는 애들 같은데 마상무님 추천으로 불렀다가 난 10분컷당함</p>
+
 <p>매장형(애플스파·수사우나·요정스파) 직접 가는 게 부담스럽거나 호텔 밖 동선 0으로 가고 싶을 때 정답</p>
+
 <p>출장 특성상 사진과 실물 차이·도착시간 변수는 있음. 마상무 사전 매칭이 내상 방지의 핵심</p>
+
 <p>호텔에서 안 나가고 부르고 싶은 분·새벽에 즐기고 싶은 분 추천 / 직접 시설 보고 가시려면 매장형 애플스파 추천</p>
+
 <p>다낭 여우 출장마사지는 카톡 예약제입니다 사진 초이스·호텔 도착시간, 마상무 카톡으로 미리 잡고 부르셔야 안전합니다. 텔레그램으로 예약 문의</p>
+
 <p>저도 다낭 안내 들어가면 호텔로 부르는 출장은 여우로 묶어둡니다. 거래처 분 호텔로 모시고, 출장 오신 형님 새벽에 안내까지. 부를 때마다 도착시간이 정확한지, 실장 응대가 빠른지, 마인드가 흔들리지 않는지 라인업 변동을 마상무이 직접 따라가는 중입니다.</p>
+
 <p>여기 적는 정보, 디시·커뮤니티에서 베껴온 거 아닙니다. 다낭 출장마사지를 직접 부르고 손님 안내까지 마친 기준입니다. 끝까지 읽으면 다낭 여우 출장마사지에서 헛돈 안 쓰고 내상 안 입는 법까지 다 가져가십니다.</p>
-<h2>1. 여우가 다낭 출장마사지 한인 운영 1번지인 이유</h2>
+
 <p>다낭은 매장형 한인 불건마 라인이 비교적 두꺼운 도시입니다. 팜반동에 애플스파 같은 신축 매장이 있고, 시내에는 수사우나·요정스파 같은 매장이 도는 구조입니다. 그런 시장에서 출장이 살아남으려면 매장이 못 채우는 시간·동선을 정확히 잡아야 합니다.</p>
+
 <p>다낭 여우 출장마사지는 거기에 맞춰서 굴러갑니다. 가족이나 일행이 호텔에 있어 매장 가기 애매한 형님, 새벽에 매장 다 닫혔는데 즐기고 싶은 형님, 출장 일정상 호텔 밖 동선을 줄이고 싶은 형님 같은 수요를 받습니다. 한인 실장이 24시간 카톡으로 상담하고 다낭 현지 사무실에서 관리사 라인을 굴리니까, 매장형이 안 되는 시간대를 출장 한 줄로 메웁니다.</p>
+
 <p>부르는 흐름은 이렇습니다.</p>
-<p>카톡으로 한인 실장 상담 (24시간 연중무휴)</p>
-<p>관리사 사진 보내드리고 초이스</p>
-<p>호텔·룸넘버·도착시간 지정</p>
-<p>관리사가 호텔로 직접 방문</p>
+
+<ul class="checklist"><li>카톡으로 한인 실장 상담 (24시간 연중무휴)</li><li>관리사 사진 보내드리고 초이스</li><li>호텔·룸넘버·도착시간 지정</li><li>관리사가 호텔로 직접 방문</li></ul>
+
 <p>페르소나별로 보면 호텔에서 동선 0으로 부르고 싶거나, 일행 늦은 일정 끝나고 새벽에 즐기고 싶거나, 매장 가는 자체가 부담이면 다낭 여우 출장마사지입니다. 반대로 매장 가서 직접 시설 보고 초이스 우선이면 애플스파 쪽이 답입니다. 같은 다낭 안에서도 수요가 갈립니다.</p>
-<h2>2. 솔직한 단점 (내상 방지)</h2>
+
 <p>다낭 여우 출장마사지, 다 좋은데 출장 특성상 짚어야 할 약점은 있습니다.</p>
+
 <p>먼저 사진과 실물 차이. 모든 출장이 마찬가지지만, 카톡으로 받은 사진과 실제 도착한 관리사가 100% 일치하지 않는 케이스가 있습니다. 여우는 한인 운영이라 사진 신뢰도가 업계 평균 대비 높은 편이지만 0은 아닙니다.</p>
+
 <p>다음으로 도착 대기 시간. 다낭은 시내·미케·한강·팜반동까지 호텔 분포가 넓은 도시라, 호텔 위치에 따라 도착 시간 편차가 큽니다. 시내 중심부 호텔은 빠르면 15분 대지만, 외곽 리조트나 미케 끝쪽은 30~50분까지 걸리는 경우가 있습니다. 새벽 시간대는 도로 한산해서 대체로 안정적입니다.</p>
+
 <p>마지막으로 일정 변수. 출장은 매장처럼 룸에 들어가서 받는 게 아니라 관리사가 호텔로 오는 구조이기 때문에, 일정이 갑자기 바뀌면 시간 조정이 매장보다 까다롭습니다.</p>
-<p>디시·커뮤니티에 가끔 올라오는 &amp;quot;다낭 출장마사지 사진과 달랐다&amp;quot; 후기, 십중팔구 사진과 실물 차이 케이스입니다. 브랜드가 나쁜 게 아니라 출장 자체의 구조적 변수.</p>
+
+<p>디시·커뮤니티에 가끔 올라오는 "다낭 출장마사지 사진과 달랐다" 후기, 십중팔구 사진과 실물 차이 케이스입니다. 브랜드가 나쁜 게 아니라 출장 자체의 구조적 변수.</p>
+
 <p>그래서 마상무 카톡으로 사전 매칭을 받으시면 사진 신뢰도 높은 라인에 호텔 위치·도착 시간대까지 직접 챙겨드립니다. 다낭 여우 출장마사지에서 내상 안 입는 가장 확실한 방법입니다.</p>
-<h2>3. 이용 시스템과 VIP 코스 (가격은 카톡 문의)</h2>
+
 <p>다낭 출장마사지 이용 흐름은 카톡 예약 → 사진 초이스 → 호텔 도착시간 지정 → 관리사 방문, 이 네 단계로 끝납니다. 호텔 룸 안에서 미리 알고 있으면 도착 후 안 헤맵니다.</p>
+
 <p>카톡 예약: 24시간 상담, 일정·시간 미리</p>
+
 <p>사진 초이스: 한인 실장이 보내준 라인에서 직접 선택</p>
+
 <p>호텔 방문: 룸넘버·체크인 시간 기준으로 도착</p>
+
 <p>VIP 코스: 풀코스 단일 라인업, 누루 포함 여부·시간은 코스 안에서</p>
+
 <p>시간대 전략. 새벽 0~3시가 다낭 도로 한산해서 도착이 가장 안정적이고, 관리사 풀도 잘 돌아갑니다. 오후 6~9시는 시내·미케 트래픽으로 도착이 늦어질 수 있어 미리 예약 권장입니다.</p>
+
 <p>예약 타이밍. 당일 카톡으로 충분합니다. 단 주말·연휴는 인기 라인이 일찍 빠지니까 호텔 체크인 직후 한 번 잡아두시는 게 안전합니다.</p>
+
 <p>VIP 코스 정확한 견적과 시간 구성은 카톡으로 인원·일정 알려주시면 즉시 안내드립니다. 가격은 매월 환율·로컬 시세 변동이 있어 글로 박지 않습니다. 한 번 잘못 박힌 가격이 손님과 관리사 양쪽 다 손해입니다.</p>
+
 <p>결제는 카드·베트남동·원화 다 됩니다. 출장 형님들, 원화 결제가 되니까 환전 손해가 없습니다. 환율 좋은 날 원화로 긁으면 카드 해외수수료보다 유리한 경우도 많은데, 마상무이 그날그날 환율 보고 알려드리니까 직접 계산 안 하셔도 됩니다.</p>
-<h2>4. 안전·실장 케어와 마상무 버프</h2>
+
 <p>다낭 출장마사지 시장에서 여우가 한인 운영 라인으로 자리 잡은 진짜 이유는 관리사 신원보증과 매주 마인드 집체교육입니다. 다른 출장에서 보기 드문 운영입니다.</p>
+
 <p>관리사 신분확인 + 신원보증: 채용 단계 검증</p>
+
 <p>위생 교육: 정기적</p>
+
 <p>매주 마인드 집체교육: 마인드 흔들림 최소화</p>
+
 <p>내상 시 실장 즉시 처리: 한인 실장이 직접 개입</p>
-<p>이게 다낭 여우 출장마사지가 디시·커뮤니티에서 &amp;quot;안 망한다&amp;quot;는 평가를 받는 구조적 이유입니다.</p>
+
+<p>이게 다낭 여우 출장마사지가 디시·커뮤니티에서 "안 망한다"는 평가를 받는 구조적 이유입니다.</p>
+
 <p>여기에 마상무 카톡 한 통이 붙으면 이렇습니다.</p>
+
 <p>사진 신뢰도 높은 라인 선매칭: 사진과 실물 차이 변수 최소화</p>
+
 <p>도착 시간 안정: 호텔 위치·체크인 시간 기준 예약</p>
+
 <p>결제·환전 안내: 원화 결제 시 환율 최적 시점</p>
+
 <p>내상 발생 시 마상무 + 실장 양쪽 처리: 한 명 더 백업이 있는 셈</p>
+
 <p>출장 vs 매장 비교: 일정·동선 보고 매장형이 나으면 애플스파 안내</p>
+
 <p>답변 평균 5분. AI 광고 글이나 디시 후기 헤매지 마시고, 카톡 한 통이면 끝납니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 호텔 방문 가능 지역은요?</p>
-<p>다낭 시내·미케비치·한강·팜반동 호텔 대부분 가능합니다. 외곽 리조트는 도착 시간이 길어질 수 있으니 카톡으로 호텔 위치 알려주시면 안내드립니다.</p>
-<p>Q. 도착까지 시간 얼마나 걸리나요?</p>
-<p>시내 호텔 기준 15~30분, 미케·외곽은 30~50분 정도입니다. 새벽 0~3시는 도로 한산해서 평균이 짧고, 저녁 7~9시 시내 트래픽 시간엔 길어질 수 있습니다.</p>
-<p>Q. 사진과 실물 다르면 어떡하나요?</p>
-<p>도착 직후 마음에 안 드시면 카톡으로 마상무이나 한인 실장에 즉시 알려주십시오. 다른 관리사로 교체하거나, 일정 조정해드립니다. 그냥 참고 받지 마세요.</p>
-<p>Q. 결제 어떻게 하나요?</p>
-<p>카드·베트남동·원화 다 됩니다. 환율 좋은 날 원화 결제가 카드 해외수수료보다 유리한 경우 많습니다.</p>
-<p>Q. 다낭 출장마사지 안전한가요?</p>
-<p>관리사 신분확인 + 신원보증 + 위생 교육 + 매주 마인드 교육이 한인 운영 라인 기준입니다. 한인 실장 24시간 응대로 어떤 상황이든 즉시 처리됩니다.</p>
+
 <p>다낭 여우 출장마사지, 부르기 전 카톡 한 통 사진 초이스·호텔 도착시간, 마상무 카톡으로 미리 잡고 부르셔야 안전합니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 유흥 실전 가이드 더 보기</p>
-<p>다낭 여우 에코걸 (시간제 동행 매칭)</p>
-<p>다낭 애플스파 (팜반동 신축 매장형 불건마)</p>
-<p>다낭 기타 유흥 카테고리</p>
-<p>소개 더보기 다낭 여우 출장마사지 영업 정보 - 주소·시간·언어 영업시간 24시간 영업 한국어 가능 (상주 직원 또는 한국어 메뉴) 특징 다낭 출장마사지 한인 운영 · 24시간 연중무휴 · 한인 실장 카톡 상담 · 관리사 신원보증·위생교육 · 매주 마인드 집체교육 · 원화·계좌이체 가능 1 다낭 기타 유흥 3 곳 중 이번주 조회 1 위 · 매주 갱신 다낭 시내 (호텔 방문 출장) 주소 복사 Google Maps에서 다낭 여우 출장마사지 위치 보기 알아두기 주소는 다낭 시내 (호텔 방문 출장), 영업시간은 24시간이며 한국어 응대가 가능합니다. 마지막 점검은 운영자가 직접 확인했습니다. 다낭 여우 출장마사지 메뉴와 코스 안내 이용 구성은 소개 글에 정리된 내용이 기준이며, 세부 조건은 시즌·요일에 따라 달라질 수 있습니다. 방문 전 카톡으로 일정을 알려주시면 가능한 구성과 비용을 확정해 드립니다. 다낭 여우 출장마사지 위치와 가는 법 매장 위치는 다낭 시내 (호텔 방문 출장)이며 다낭 메인 호텔가에서 그랩으로 10–20분 거리입니다. 시내 어디서든 그랩 앱으로 매장명을 입력하시면 정확히 잡힙니다. 도보로 오시는 경우 시내 안내 표지판을 따라 오시거나, 카톡으로 좌표를 받으시면 가장 정확합니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 다낭 여우 출장마사지 이용 팁 일정·인원을 먼저 알려주시면 이용 가능한 구성과 비용을 당일 기준으로 확정해 드립니다. 예약금은 없으며, 조건 변동이 있으면 사전에 고지됩니다. 다낭 여우 출장마사지 실제 방문 후기 6개 방문 손님이 직접 남긴 6개 후기입니다. 가짜 후기 필터를 거친 뒤 게시됩니다. 4.0 6 개 후기 5 점 4 4 점 0 3 점 1 2 점 0 1 점 1 최근 후기 “ 부르면 30분안에 오고, 바로 가볍게 스웨좀 해주고 ” · 익명9926 · 2026년 8월 방문 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명4190 1.0 2026년 1월 방문 환불도 안 해주고 개쓰레기. 업체 샤워도 같이 안 하고 지 씻고 왔다고 나 혼자서 샤워하라고 하고 서비스 개 엉망이네 0 신고 ypop 3.0 2026년 9월 방문 만족합니다 마사지 핸플 서비스 만족</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 호텔 방문 가능 지역은요?</h3><p>다낭 시내·미케비치·한강·팜반동 호텔 대부분 가능합니다. 외곽 리조트는 도착 시간이 길어질 수 있으니 카톡으로 호텔 위치 알려주시면 안내드립니다.</p></div>
+<div class="qa"><h3>Q. 도착까지 시간 얼마나 걸리나요?</h3><p>시내 호텔 기준 15~30분, 미케·외곽은 30~50분 정도입니다. 새벽 0~3시는 도로 한산해서 평균이 짧고, 저녁 7~9시 시내 트래픽 시간엔 길어질 수 있습니다.</p></div>
+<div class="qa"><h3>Q. 사진과 실물 다르면 어떡하나요?</h3><p>도착 직후 마음에 안 드시면 카톡으로 마상무이나 한인 실장에 즉시 알려주십시오. 다른 관리사로 교체하거나, 일정 조정해드립니다. 그냥 참고 받지 마세요.</p></div>
+<div class="qa"><h3>Q. 결제 어떻게 하나요?</h3><p>카드·베트남동·원화 다 됩니다. 환율 좋은 날 원화 결제가 카드 해외수수료보다 유리한 경우 많습니다.</p></div>
+<div class="qa"><h3>Q. 다낭 출장마사지 안전한가요?</h3><p>관리사 신분확인 + 신원보증 + 위생 교육 + 매주 마인드 교육이 한인 운영 라인 기준입니다. 한인 실장 24시간 응대로 어떤 상황이든 즉시 처리됩니다.</p></div></div>
+
+<h2>📌 마상무의 다낭 유흥 실전 가이드 더 보기</h2>
+
+<ul class="checklist"><li>다낭 여우 에코걸 (시간제 동행 매칭)</li><li>다낭 애플스파 (팜반동 신축 매장형 불건마)</li><li>다낭 기타 유흥 카테고리</li></ul>
+
 <p>가격 고려하면 건전마사지나 붐붐이 좋겠지만 재방의사 있어요 0 신고 익명9926 5.0 2026년 8월 방문 부르면 30분안에 오고, 바로 가볍게 스웨좀 해주고 그리고 본론으로 들어가는데, 얘가 자극 포인트를 너무 잘아네 0 신고 익명6247 5.0 2026년 6월 방문 마인드 굿 솔직 평 : 사진과 조금은 다름. 물론 포토샵은 했겠지.</p>
+
 <p>근데, 마인드나 허리 돌리는건 진짜 인정함.</p>
+
 <p>그래서 5점 줌 0 신고 익명6154 5.0 2026년 5월 방문 하악.. 애플.. 냠냠.. 옴뇸뇸... 맛있는 ㄴ...</p>
+
 <p>그정도로 쫍ㅂ에 자극이 강렬함 0 신고 후기 6 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 시내 근처 추천 기타 유흥 다낭 여우 출장마사지 일정이 안 맞으시면 같은 다낭 기타 유흥 매장 중 분위기·가격이 비슷한 곳을 보세요. 전체보기 사진 5 다낭 여우 에코걸 4.1 · 후기 40 · 시내 · 다낭 에코걸 한인 운영 다낭 에코걸 한인 실장 직영. 24시간 매칭에 실프로필 공개, 마음 안 맞으면 교체까지 가능합니다. 광고 노이즈 큰 다낭 시장에서 형님들 안전선 하나 잡아 두세요. 마상무 카톡 한 통이면 끝납니다. 사진 5 다낭 황제투어 3.8 · 후기 30 · 미케비치 · 전담 한인 가이드 동행 다낭 황제투어 2박3일 종합 패키지. 가라오케, 마사지, 에코걸, 카지노까지 전담 한인 가이드가 동행하고 차량·통역 풀세트 정찰제로 진행합니다. 4인이면 분담 유리, 마상무 카톡으로 인원·일정 맞춰 견적 드릴게요. 다낭 기타 유흥 추천 가이드 푸꾸옥 골프 총정리 2026 - 골프장 2곳 그린피·패키지 가격 푸꾸옥은 코스가 두 곳뿐인데도 찾는 이유가 있습니다. 56만 6천원부터 시작하고 단지 안에서 전부 해결됩니다. 다낭 골프 총정리 2026 - 골프장 7곳 그린피·패키지 가격 전부 다낭 골프장 7곳 그린피와 패키지 30개 상품 가격을 숫자 그대로 공개합니다. 문의 주세요 없이 바로 비교하십시오. 베트남 골프여행 총정리 2026 - 골프장 51곳 가격·패키지 전부 베트남 골프장 51곳 그린피와 여섯 도시 패키지 최저가를 한 글에 전부 정리했습니다. 어느 도시로 갈지부터 정하십시오. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 베트남 마상무 가이드 다낭 기타 유흥 다낭 여우 출장마사지 텔레그램으로 문의</p>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>언어</b> 한국어 가능 (상주 직원 또는 한국어 메뉴)</li>
+<li><b>포지션</b> 1 다낭 기타 유흥 3 곳 중 이번주 조회 1 위 · 매주 갱신</li>
+</ul>
+<p class="addrline">📌 다낭 여우 출장마사지 영업 정보 - 주소·시간·언어 영업시간 24시간 영업   · 24시간 연중무휴 · 한인 실장 카톡 상담 · 관리사 신원보증·위생교육 · 매주 마인드 집체교육 · 원화·계좌이체 가능   다낭 시내 (호텔 방문 출장)  알아두기 주소는 다낭 시내 (호텔 방문 출장), 영업시간은 24시간이며 한국어 응대가 가능합니다. 마지막 점검은 운영자가 직접 확인했습니다. 다낭 여우 출장마사지</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>이용 구성은 소개 글에 정리된 내용이 기준이며, 세부 조건은 시즌·요일에 따라 달라질 수 있습니다. 방문 전 카톡으로 일정을 알려주시면 가능한 구성과 비용을 확정해 드립니다. 다낭 여우 출장마사지</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>매장 위치는 다낭 시내 (호텔 방문 출장)이며 다낭 메인 호텔가에서 그랩으로 10–20분 거리입니다. 시내 어디서든 그랩 앱으로 매장명을 입력하시면 정확히 잡힙니다. 도보로 오시는 경우 시내 안내 표지판을 따라 오시거나, 카톡으로 좌표를 받으시면 가장 정확합니다.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 다낭 여우 출장마사지</div>
+
+<h2>🔥 이용 팁</h2>
+<p>일정·인원을 먼저 알려주시면 이용 가능한 구성과 비용을 당일 기준으로 확정해 드립니다. 예약금은 없으며, 조건 변동이 있으면 사전에 고지됩니다. 다낭 여우 출장마사지</p>
+
+<h2>💬 실제 방문 후기 (6개)</h2>
+<div class="review-summary"><span class="big">4.0</span><span class="cnt">후기 6개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>4</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:25%"></div></div><b>1</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:25%"></div></div><b>1</b></div></div></div>
+<div class="featq">“부르면 30분안에 오고, 바로 가볍게 스웨좀 해주고”<span>· 익명9926 · 2026년 8월 방문</span></div>
+<div class="reviews">
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명4190 · 2026년 1월 방문</span></div><p>환불도 안 해주고 개쓰레기. 업체 샤워도 같이 안 하고 지 씻고 왔다고 나 혼자서 샤워하라고 하고 서비스 개 엉망이네</p></div>
+</div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>

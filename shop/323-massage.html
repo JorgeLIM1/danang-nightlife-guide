@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,51 +135,116 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 323 마사지, 30초 결론부터</p>
+
 <p>룸 안에 코너 자쿠지랑 독립 유리 샤워부스가 같이 붙어 있습니다. 이 집 최대 차별점입니다</p>
+
 <p>골드 새장 프레임에 바로크 조각 거울까지, 콘셉트 확실히 잡고 꾸민 방입니다</p>
-<p>베드가 1인 기준이라 조용히 혼자 받는 구조입니다</p>
+
+<ul class="checklist"><li>베드가 1인 기준이라 조용히 혼자 받는 구조입니다</li></ul>
+
 <p>1층에 대기 라운지가 따로 있어서 일행 기다릴 자리가 있습니다</p>
+
 <p>물에 몸 담그고 머리 비우는 게 목적인 형님한테 맞는 집입니다. 여럿이 몰려가서 시끌벅적하게 놀 그림 그리셨으면 여긴 아닙니다.</p>
+
 <p>323 마사지는 100% 예약제입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
+
 <p>마상무이 323 마사지 직접 들어가서 방문을 하나씩 열어봤습니다. 다낭 불건마 검색하면 늘 이름값 있는 데만 돌아서 이런 집은 잘 안 걸리는데, 저는 이렇게 안 알려진 데부터 먼저 밟아봅니다. 문 열자마자 눈에 박힌 게 코너에 들어앉은 원형 자쿠지였습니다. 관리 베드가 있는 그 방 안에 자쿠지가 있고, 그 옆에 유리로 막은 샤워부스가 또 따로 있습니다. 씻겠다고 방 밖으로 나갈 일이 없다는 뜻입니다. 여기 적는 건 디시나 카페 후기 긁어온 게 아니라 마상무이 직접 보고 온 기준입니다.</p>
-<h2>1. 323 마사지의 승부처, 방 하나에서 다 끝난다</h2>
+
 <p>다낭 마사지 다녀보신 형님들은 아실 겁니다. 자쿠지 있다고 해놓고 막상 가보면 공용 욕조 한 칸을 손님들이 돌려 쓰는 데가 많습니다. 323 마사지는 그 구조가 아닙니다. 관리받는 방 안 코너에 원형 자쿠지가 따로 들어가 있고, 몸 헹구는 유리 샤워부스가 그 방 안에 또 있습니다. 문 닫고 들어가면 물 쓰는 동선이 전부 방 안에서 해결됩니다.</p>
+
 <p>방 분위기도 다낭 평균이랑 결이 다릅니다. 침대 위로 골드 새장 프레임을 씌워놨고, 벽은 블랙에 골드 다마스크 무늬입니다. 화이트 바로크 헤드보드에 버건디 매트, 흰 타월 세팅까지 콘셉트를 끝까지 밀어붙였습니다. 세면대 위 조각 거울이랑 대리석에 벽돌 섞은 벽까지 보고 나면, 사진 찍어놓고 안 지키는 집은 아니구나 소리가 나옵니다. 룸마다 벽걸이 에어컨이 따로 붙어 있어서 온도도 방 안에서 잡습니다.</p>
+
 <p>1층에 대기 라운지가 따로 있는 것도 마상무이 점수 주는 부분입니다. 골드 엠보싱 벽 패널에 크림색 체스터필드 소파가 두 세트 놓여 있고, 대형 아치창으로 빛이 들어옵니다. 일행이랑 시간 어긋나도 좁은 복도에 서서 기다릴 일이 없습니다.</p>
-<h2>2. 솔직한 단점 (내상 방지)</h2>
+
 <p>좋은 얘기만 하면 마상무 소리 못 듣습니다. 323 마사지 약점부터 까고 가겠습니다.</p>
+
 <p>먼저 건물입니다. 회색 대리석 파사드에 아치창 두 개가 시원하게 나 있긴 한데, 건물 자체는 연식이 느껴집니다. 간판도 눈에 확 띄는 물건이 아니라서 처음 가는 형님은 앞을 그냥 지나칠 수 있습니다. 안이 이 정도인데 밖이 왜 이러냐 싶은 미스매치가 있습니다.</p>
+
 <p>여기에 더해 룸이 1인 베드 기준입니다. 프라이빗은 확실하게 잡히는데, 일행 서넛이 한 방에서 같이 받는 그림은 안 나옵니다. 단체로 우르르 가서 떠들 생각으로 잡으면 서로 아쉬워집니다. 323 마사지는 혼자 조용히 물 쓰고 나오는 자리로 보시는 게 맞습니다.</p>
+
 <p>이 두 가지는 마상무이 붙으면 대부분 정리됩니다. 건물 못 찾아 헤매지 마시고 저한테 숙소만 주시면 진입 동선을 사진까지 붙여서 보내드립니다. 인원이 여럿이면 룸을 나눠서 시간대를 겹치게 걸어드립니다.</p>
-<h2>3. 코스와 결제 (가격은 카톡 문의)</h2>
+
 <p>323 마사지 코스는 자쿠지를 쓰느냐 마느냐로 갈리는 구조입니다. 방 안에 욕조가 있다고 해서 모든 구성에 물이 들어가는 건 아니니, 예약할 때 자쿠지 포함으로 잡는지부터 확인하고 들어가셔야 합니다. 이거 안 짚고 갔다가 그냥 베드에서만 받고 나오는 형님들이 실제로 있습니다.</p>
+
 <p>코스 구성이랑 금액은 시즌이랑 시간에 따라 바뀌어서 여기 숫자로 박아두지 않습니다. 마상무한테 날짜랑 원하는 시간만 주시면 그날 기준 정확한 구성과 금액으로 안내드립니다.</p>
+
 <p>결제 얘기도 짚고 가겠습니다. 현지에서 급하게 환전하다 손해 보지 마십시오. 원화 계좌이체나 현금 결제 중에 편한 쪽으로 잡아드리고, 당일 네이버 환율 기준으로 마상무이 미리 계산해서 알려드립니다. 얼마 나올지 모르는 상태로 방에 들어가는 것만큼 찝찝한 게 없습니다.</p>
-<h2>4. 실전 예약과 마상무 버프</h2>
+
 <p>323 마사지는 자쿠지 딸린 룸 숫자가 정해져 있어서 몰리는 시간에 그냥 가면 방이 없습니다. 마상무 카톡 한 통이면 이걸 다 해결합니다.</p>
-<p>자쿠지 룸 확보로 물 쓰는 방을 미리 걸어둡니다</p>
-<p>진입 동선 안내로 간판 못 찾고 헤매는 일을 없앱니다</p>
-<p>인원 배분으로 일행 여럿이어도 시간대를 겹치게 잡습니다</p>
-<p>그날 기준 코스와 금액을 미리 확정해서 알려드립니다</p>
-<p>원화 결제 시 환율 좋은 시점을 짚어드립니다</p>
+
+<ul class="checklist"><li>자쿠지 룸 확보로 물 쓰는 방을 미리 걸어둡니다</li><li>진입 동선 안내로 간판 못 찾고 헤매는 일을 없앱니다</li><li>인원 배분으로 일행 여럿이어도 시간대를 겹치게 잡습니다</li><li>그날 기준 코스와 금액을 미리 확정해서 알려드립니다</li><li>원화 결제 시 환율 좋은 시점을 짚어드립니다</li></ul>
+
 <p>시간대는 이른 오후를 추천합니다. 저녁에는 자쿠지 룸부터 먼저 나가서 남는 방으로 밀리는데, 오후에 들어가면 원하는 방을 골라서 여유 있게 물 받고 시작할 수 있거든요. 1층 라운지도 오후에는 한적해서 나오고 나서 앉아 쉬기 좋습니다.</p>
+
 <p>예약이랑 현지 소통은 마상무이 대신 잡아드립니다. 말 안 통할까 봐 로비에서 쭈뼛거릴 일 없습니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 자쿠지가 방마다 다 있나요?</p>
-<p>제가 본 룸은 코너에 원형 자쿠지랑 독립 유리 샤워부스가 같이 있는 구성이었습니다. 방마다 세팅이 다를 수 있으니 예약할 때 자쿠지 룸으로 지정해서 잡는 게 확실합니다.</p>
-<p>Q. 여럿이 같이 받을 수 있나요?</p>
-<p>베드가 1인 기준이라 한 방에 여럿은 어렵습니다. 일행이 있으면 방을 나눠서 시간대를 맞추는 쪽으로 마상무이 잡아드립니다.</p>
-<p>Q. 한국어가 통하나요?</p>
-<p>현장 한국어 응대는 확인된 바 없습니다. 예약이랑 코스 조율은 마상무이 중간에서 다 잡아드리니 가서 말로 씨름할 일은 없습니다.</p>
-<p>Q. 가격은 얼마인가요?</p>
-<p>구성이랑 시간에 따라 달라져서 여기 적지 않습니다. 카톡 주시면 그날 기준으로 바로 안내드립니다.</p>
+
 <p>323 마사지, 워크인은 입구컷입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 유흥 실전 가이드 더 보기</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 자쿠지가 방마다 다 있나요?</h3><p>제가 본 룸은 코너에 원형 자쿠지랑 독립 유리 샤워부스가 같이 있는 구성이었습니다. 방마다 세팅이 다를 수 있으니 예약할 때 자쿠지 룸으로 지정해서 잡는 게 확실합니다.</p></div>
+<div class="qa"><h3>Q. 여럿이 같이 받을 수 있나요?</h3><p>베드가 1인 기준이라 한 방에 여럿은 어렵습니다. 일행이 있으면 방을 나눠서 시간대를 맞추는 쪽으로 마상무이 잡아드립니다.</p></div>
+<div class="qa"><h3>Q. 한국어가 통하나요?</h3><p>현장 한국어 응대는 확인된 바 없습니다. 예약이랑 코스 조율은 마상무이 중간에서 다 잡아드리니 가서 말로 씨름할 일은 없습니다.</p></div>
+<div class="qa"><h3>Q. 가격은 얼마인가요?</h3><p>구성이랑 시간에 따라 달라져서 여기 적지 않습니다. 카톡 주시면 그날 기준으로 바로 안내드립니다.</p></div></div>
+
+<h2>📌 마상무의 다낭 유흥 실전 가이드 더 보기</h2>
+
 <p>다낭 베안스파, 프라이빗 개인룸으로 비교</p>
-<p>다낭 마사지·스파 전체 보기</p>
-<p>다낭 유흥·밤문화 도시 허브</p>
-<p>소개 더보기 323 마사지 영업 정보 - 주소·시간·언어 위치 문의 후 안내 영업시간 11:00 – 00:00 한국어 제한적 특징 룸 내 코너 자쿠지 · 독립 유리 샤워부스 · 1인 프라이빗 룸 · 1층 대기 라운지 · 룸별 개별 에어컨 · 바로크 콘셉트 인테리어 22 다낭 불건마 23 곳 중 이번주 조회 22 위 · 매주 갱신 Google Maps에서 323 마사지 위치 보기 알아두기 위치는 문의 시 일정 기준으로 안내드리며 영문 응대 위주합니다. 마지막 점검은 운영자가 직접 확인했습니다. 323 마사지 메뉴와 코스 안내 코스 구성은 한국에서 받기 어려운 가성비로 짜여 있습니다. 기본 코스부터 스페셜 코스까지 단계별로 잡혀 있고, 커플·일행 단위 패키지도 가능합니다. 코스별 시간과 구성은 소개 글과 문의 안내 기준으로 확인하세요. 323 마사지 위치와 가는 법 323 마사지의 위치는 다낭 다낭 시내 기준으로 안내드립니다. 상세 주소는 예약이 잡히는 시점에 카카오톡·텔레그램으로 보내드리고, 숙소에서 가는 방법도 같이 알려드립니다. 일행 인원과 도착 예정 시간을 미리 주시면 도착 시각에 맞춰 안내드립니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 323 마사지 이용 팁 사전 예약: 주말 저녁이나 성수기엔 워크인 시 30–60분 대기가 발생합니다. 카톡으로 시간을 잡으시면 픽업 차량 안내까지 받으실 수 있습니다. 강도 선택: 압의 강도는 약·중·강으로 미리 알려주시면 다음 날 통증을 피하실 수 있습니다. 알러지: 오일·아로마 받으시면 향 알러지 사전 확인이 필요합니다. 323 마사지 실제 방문 후기 9개 방문 손님이 직접 남긴 9개 후기입니다. 가짜 후기 필터를 거친 뒤 게시됩니다. 2.3 9 개 후기 5 점 1 4 점 1 3 점 1 2 점 3 1 점 3 최근 후기 “ 50대도 부담 없이 근처에 있다가 기다림이 거의 없어서 ” · 익명3756 · 2026년 8월 방문 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명3756 5.0 2026년 8월 방문 50대도 부담 없이 근처에 있다가 기다림이 거의 없어서 시간 안 버린 게 좋았음. 룸이 깔끔하고 관리 상태도 좋았어요. 다낭 오면 한 번 더 들를 생각. 0 신고 익명6909 1.0 2026년 6월 방문 이번 방문은 솔직히 별로였어요 별로. 0 신고 익명4654 1.0 2026년 6월 방문 30대 직장인입니다. 비 오는 날 이번 방문은 솔직히 별로였어요. 저한테는 코스 구성이 잘 맞지 않았습니다. 제 취향과는 안 맞았네요. 0 신고 익명9667 2.0 2026년 5월 방문 50대도 부담 없이 출장 끝나고 시설과 응대 모두 기대보다 아쉬웠습니다. 마사지 압이 저와 잘 맞지 않았어요. 다음에는 다른 곳을 알아볼 듯. 0 신고 익명1410 4.0 2026년 4월 방문 후기 잘 안 쓰는데 전반적으로는 만족했는데 대기가 조금 있었어요. 마사지 자체는 괜찮았는데 방이 조금 좁았어요. 그래도 다시 갈 의향 있음 0 신고 익명7760 1.0 2026년 3월 방문 ㅋㅋ 생각보다 가격과 서비스 모두 제 기대와는 차이가 컸습니다. 대기와 진행 모두 만족스럽지 않았습니다. 기대보단 많이 아쉬움 0 신고 익명6669 2.0 2026년 2월 방문 ㅋㅋ 생각보다 제가 방문한 날만 그런지 전체적으로 정신없었어요. 대기 후 안내가 늦어져서 아쉬웠습니다. 저는 좀 아쉬움 0 신고 익명9634 3.0 2026년 2월 방문 여기 은근 평균 정도라고 보면 될 것 같습니다. 코스가 특별하다기보다는 기본적인 느낌. 그냥 무난 0 신고 익명1508 2.0 2026년 8월 방문 뭐노..?? 내가 여길 왜갔지...?? 0 신고 후기 9 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 다낭 시내 근처 추천 불건마 323 마사지 일정이 안 맞으시면 같은 다낭 마사지 매장 중 분위기·가격이 비슷한 곳을 보세요. 전체보기 사진 3 VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이발소. 방 지정은 마상무 카톡으로 미리 걸어드립니다. 사진 6 청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. 예약은 마상무 카톡으로. 사진 3 빨간그네 4.7 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답. 사진 6 수사우나 4.7 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답. 다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026 - 돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교. 한인 직영 라인(화월루·돈키호테·빨간그네·애플·수사우나·사쿠라·요정) VIP 룸·스윙 코스·누루·가성비 타입별, 이발소 마사지까지. 마상무 카톡 한 통으로 본인 취향 매칭. 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 불건마 323 마사지 텔레그램으로 문의</p>
+
+<ul class="checklist"><li>다낭 마사지·스파 전체 보기</li><li>다낭 유흥·밤문화 도시 허브</li></ul>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>영업시간</b> 11:00 – 00:00</li>
+<li><b>언어</b> 한국어 제한적</li>
+<li><b>특징</b> 룸 내 코너 자쿠지 · 독립 유리 샤워부스 · 1인 프라이빗 룸 · 1층 대기 라운지 · 룸별 개별 에어컨 · 바로크 콘셉트 인테리어</li>
+<li><b>포지션</b> 22 다낭 불건마 23 곳 중 이번주 조회 22 위 · 매주 갱신</li>
+</ul>
+<p class="addrline">📌 323 마사지 영업 정보 - 주소·시간·언어 위치 문의 후 안내 알아두기 위치는 문의 시 일정 기준으로 안내드리며 영문 응대 위주합니다. 마지막 점검은 운영자가 직접 확인했습니다. 323 마사지</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>코스 구성은 한국에서 받기 어려운 가성비로 짜여 있습니다. 기본 코스부터 스페셜 코스까지 단계별로 잡혀 있고, 커플·일행 단위 패키지도 가능합니다. 코스별 시간과 구성은 소개 글과 문의 안내 기준으로 확인하세요. 323 마사지</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>323 마사지의 위치는 다낭 다낭 시내 기준으로 안내드립니다. 상세 주소는 예약이 잡히는 시점에 카카오톡·텔레그램으로 보내드리고, 숙소에서 가는 방법도 같이 알려드립니다. 일행 인원과 도착 예정 시간을 미리 주시면 도착 시각에 맞춰 안내드립니다.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 323 마사지</div>
+
+<h2>🔥 이용 팁</h2>
+<p>사전 예약: 주말 저녁이나 성수기엔 워크인 시 30–60분 대기가 발생합니다. 카톡으로 시간을 잡으시면 픽업 차량 안내까지 받으실 수 있습니다. 강도 선택: 압의 강도는 약·중·강으로 미리 알려주시면 다음 날 통증을 피하실 수 있습니다. 알러지: 오일·아로마 받으시면 향 알러지 사전 확인이 필요합니다. 323 마사지</p>
+
+<h2>💬 실제 방문 후기 (9개)</h2>
+<div class="review-summary"><span class="big">2.3</span><span class="cnt">후기 9개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:33%"></div></div><b>1</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:33%"></div></div><b>1</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:33%"></div></div><b>1</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>3</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>3</b></div></div></div>
+<div class="featq">“50대도 부담 없이 근처에 있다가 기다림이 거의 없어서”<span>· 익명3756 · 2026년 8월 방문</span></div>
+<div class="reviews">
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명3756 · 2026년 8월 방문</span></div><p>50대도 부담 없이 근처에 있다가 기다림이 거의 없어서 시간 안 버린 게 좋았음. 룸이 깔끔하고 관리 상태도 좋았어요. 다낭 오면 한 번 더 들를 생각.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명6909 · 2026년 6월 방문</span></div><p>이번 방문은 솔직히 별로였어요 별로.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명4654 · 2026년 6월 방문</span></div><p>30대 직장인입니다. 비 오는 날 이번 방문은 솔직히 별로였어요. 저한테는 코스 구성이 잘 맞지 않았습니다. 제 취향과는 안 맞았네요.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★☆☆☆ 2.0</span><span class="rmeta">익명9667 · 2026년 5월 방문</span></div><p>50대도 부담 없이 출장 끝나고 시설과 응대 모두 기대보다 아쉬웠습니다. 마사지 압이 저와 잘 맞지 않았어요. 다음에는 다른 곳을 알아볼 듯.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명1410 · 2026년 4월 방문</span></div><p>후기 잘 안 쓰는데 전반적으로는 만족했는데 대기가 조금 있었어요. 마사지 자체는 괜찮았는데 방이 조금 좁았어요. 그래도 다시 갈 의향 있음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★☆☆☆☆ 1.0</span><span class="rmeta">익명7760 · 2026년 3월 방문</span></div><p>ㅋㅋ 생각보다 가격과 서비스 모두 제 기대와는 차이가 컸습니다. 대기와 진행 모두 만족스럽지 않았습니다. 기대보단 많이 아쉬움</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★☆☆☆ 2.0</span><span class="rmeta">익명6669 · 2026년 2월 방문</span></div><p>ㅋㅋ 생각보다 제가 방문한 날만 그런지 전체적으로 정신없었어요. 대기 후 안내가 늦어져서 아쉬웠습니다. 저는 좀 아쉬움</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★☆☆ 3.0</span><span class="rmeta">익명9634 · 2026년 2월 방문</span></div><p>여기 은근 평균 정도라고 보면 될 것 같습니다. 코스가 특별하다기보다는 기본적인 느낌. 그냥 무난</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★☆☆☆ 2.0</span><span class="rmeta">익명1508 · 2026년 8월 방문</span></div><p>뭐노..?? 내가 여길 왜갔지...??</p></div>
+</div>
+
+<h2>✍️ 이 업소, 어떠셨나요?</h2>
+<p class="lead">아래 댓글창에서 별점과 경험을 공유해주세요. <strong>별점을 누르면 사진·후기 작성창이 바로 열려요.</strong></p>
+
+<h2>🗺️ 다낭 불건마 다른 매장 비교</h2>
+
+<div class="relgrid"><div class="relcard"><b>VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이</b></div>
+<div class="relcard"><b>청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. </b></div>
+<a class="relcard" href="red-swing-spa.html"><b>빨간그네</b><span>4.7점 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답.</span></a>
+<a class="relcard" href="su-sauna.html"><b>수사우나</b><span>4.7점 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답.</span></a></div>
+
+<h2>📚 관련 가이드</h2>
+
+<div class="relgrid"><a class="relcard" href="../guide/danang-massage-guide.html"><b>다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026</b><span>돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교.</span></a>
+<a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 유흥·밤문화 총정리 2026</b><span>숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리.</span></a>
+<a class="relcard" href="../category/massage.html"><b>전체 카테고리 보기</b><span>다낭 불건마</span></a></div>
+
+<div class="tagrow"><a href="../category/massage.html">다낭 불건마</a><a href="../category/karaoke.html">다낭 가라오케</a><a href="../category/bar.html">다낭 착석바</a><a href="../category/club.html">다낭 클럽</a><a href="../category/etc.html">다낭 에코걸</a><a href="../category/pool-villa.html">다낭 풀빌라</a></div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>

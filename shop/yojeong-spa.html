@@ -47,6 +47,70 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .contact-cta{display:flex;gap:10px;margin:20px 0}.contact-cta a{flex:1;text-align:center;padding:12px;border-radius:14px;font-weight:800;font-size:0.9rem}
 .contact-cta .kakao{background:linear-gradient(90deg,#fee500,#ffd166);color:#191600;box-shadow:0 4px 16px rgba(255,229,0,.25)}.contact-cta .tg{background:linear-gradient(90deg,#2AABEE,#1e96d0);color:#fff;box-shadow:0 4px 16px rgba(42,171,238,.25)}
 footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:0.78rem}footer a{color:var(--accent2)}footer .links{margin-top:8px}
+/* === readability components === */
+.tldr{background:linear-gradient(135deg,rgba(255,77,109,.12),rgba(255,209,102,.08));border:1px solid rgba(255,77,109,.35);border-radius:18px;padding:20px 22px;margin:22px 0}
+.tldr h2{margin-top:0!important;color:var(--text)!important}
+.tldr ul{margin:6px 0 0!important;list-style:none}
+.tldr li{position:relative;padding-left:22px;margin-bottom:9px;color:#ececf6!important;font-size:0.92rem}
+.tldr li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.imgnote{font-size:0.72rem!important;color:#7a7a99!important;text-align:center;letter-spacing:.3px}
+.keybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px 14px;margin:20px 0}
+.qa{padding:12px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border-bottom:none}
+.qa h3{margin:0 0 6px!important;color:var(--gold)!important;font-size:0.95rem}
+.qa p{margin-bottom:0!important;font-size:0.88rem}
+.info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0;border-top:3px solid var(--accent)}
+.info-card h2{margin-top:0!important}
+ul.spec{list-style:none;margin:10px 0 14px!important}
+ul.spec li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:0.88rem;color:#e3e3ee}
+ul.spec li b{display:inline-block;min-width:70px;color:var(--accent2);margin-right:8px}
+ul.spec li:last-child{border-bottom:none}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px}
+.relcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.18s}
+.relcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.relcard b{display:block;color:var(--text);font-size:0.92rem;margin-bottom:3px}
+.relcard span{color:var(--muted);font-size:0.76rem;line-height:1.5}
+@media(max-width:600px){.relgrid{grid-template-columns:1fr}}
+ul.course{list-style:none;margin:14px 0 20px!important}
+ul.course li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:8px;font-size:0.88rem}
+ul.course li b{color:var(--gold);margin-right:10px;font-size:0.82rem;background:rgba(255,209,102,.12);padding:2px 9px;border-radius:10px}
+ul.checklist{list-style:none;margin:14px 0 20px!important}
+ul.checklist li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line);font-size:0.88rem}
+ul.checklist li::before{content:"✔";position:absolute;left:4px;color:var(--accent2);font-weight:900}
+ul.checklist li:last-child{border-bottom:none}
+ul.checklist li b{color:var(--accent2)}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:16px 0}
+.review-summary .big{font-size:2.6rem;font-weight:900;color:var(--gold);line-height:1}
+.review-summary .cnt{color:var(--muted);font-size:0.82rem}
+.review-summary .bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar i{font-style:normal;font-size:0.7rem;color:var(--muted);width:26px;text-align:right}
+.bar b{font-size:0.7rem;color:var(--muted);width:20px}
+.bar .track{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:4px}
+.reviews{display:flex;flex-direction:column;gap:10px;margin:16px 0 24px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.review .rhead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.review .rstar{color:var(--gold);font-weight:800;font-size:0.82rem}
+.review .rmeta{color:var(--muted);font-size:0.72rem}
+.review p{margin-bottom:6px!important;font-size:0.88rem}
+.review .rfoot{color:var(--muted);font-size:0.72rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tagrow a{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 14px;border-radius:18px;font-size:0.78rem;transition:.15s}
+.tagrow a:hover{color:var(--text);border-color:var(--accent)}
+.prose h2{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:-2px;width:48px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.prose p{font-size:0.94rem}
+.prose strong{color:#fff}
+.keybox ul.plainlist{list-style:none;margin:6px 0 4px!important}
+.keybox ul.plainlist li{position:relative;padding-left:20px;margin-bottom:8px;color:#ececf6;font-size:0.9rem;line-height:1.7}
+.keybox ul.plainlist li::before{content:"▸";position:absolute;left:2px;color:var(--accent)}
+.prose p.lead{font-size:1rem;color:#fff;font-weight:600}
+.featq{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:0.9rem;color:#ececf6}
+.featq span{display:block;color:var(--muted);font-size:0.72rem;margin-top:4px}
+.featrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.featrow .chip{background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);color:var(--gold);padding:5px 12px;border-radius:14px;font-size:0.76rem}
+
 @media(max-width:600px){.hero h1{font-size:1.4rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -71,62 +135,145 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 </div>
 </div>
 <div class="prose">
-<p>30초 결론 다낭 요정스파, 30초 결론부터</p>
+
 <p>다낭 불건마 라인 중 때밀이·누루 코스를 부담 없는 라인업으로 묶은 가성비 매장</p>
-<p>Q. 끝까지 되나요?</p>
-<p>요정은 세신과 누루가 본질입니다. 사우나에서 욕조로 풀고, 세신·누루까지가 코스이고 그 이상은 다루지 않습니다.</p>
-<p>Q. 한국어 되나요?</p>
-<p>한국어 가능 직원 응대로 코스 안내·결제 모두 한국어 진행 가능합니다. 베트남어 한 마디 안 해도 됩니다.</p>
-<p>Q. 매니저 체인지 되나요?</p>
-<p>가능합니다. 입실 후 톤이 안 맞으시면 한국어 직원한테 말씀하시면 됩니다. 골든타임은 출근판 변동이 빠르니 사전 지정이 안정적입니다.</p>
-<p>Q. 원화 결제 되나요?</p>
-<p>됩니다. 카드, 베트남동, 원화, 달러, 계좌이체 다 가능합니다.</p>
+
 <p>요정스파, 워크인은 입구컷입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
-<p>📌 마상무의 다낭 유흥 실전 가이드 더 보기</p>
-<p>다낭 애플스파 (남성전용 때밀이·누루 신축 라인)</p>
-<p>다낭 수사우나 (누루 명가 계열)</p>
-<p>다낭 마사지 전체 보기</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 끝까지 되나요?</h3><p>요정은 세신과 누루가 본질입니다. 사우나에서 욕조로 풀고, 세신·누루까지가 코스이고 그 이상은 다루지 않습니다.</p></div>
+<div class="qa"><h3>Q. 한국어 되나요?</h3><p>한국어 가능 직원 응대로 코스 안내·결제 모두 한국어 진행 가능합니다. 베트남어 한 마디 안 해도 됩니다.</p></div>
+<div class="qa"><h3>Q. 매니저 체인지 되나요?</h3><p>가능합니다. 입실 후 톤이 안 맞으시면 한국어 직원한테 말씀하시면 됩니다. 골든타임은 출근판 변동이 빠르니 사전 지정이 안정적입니다.</p></div>
+<div class="qa"><h3>Q. 원화 결제 되나요?</h3><p>됩니다. 카드, 베트남동, 원화, 달러, 계좌이체 다 가능합니다.</p></div></div>
+
+<h2>📌 마상무의 다낭 유흥 실전 가이드 더 보기</h2>
+
+<ul class="checklist"><li>다낭 애플스파 (남성전용 때밀이·누루 신축 라인)</li><li>다낭 수사우나 (누루 명가 계열)</li><li>다낭 마사지 전체 보기</li></ul>
+
 <p>사우나로 몸 풀고 세신·누루까지 한 흐름. 코스 구성이 단정해서 처음 오시는 형님들도 헤맬 일 없음</p>
+
 <p>신축 라인이 아니라 시설 마감은 평타. 매니저 출근판 변동은 있어서 가는 날 사전 확인이 안전</p>
+
 <p>가성비로 때밀이·누루를 한 번에 누르고 싶은 분 추천 / 신축 시설이 우선이면 애플스파, 누루 명가 톤이 우선이면 수사우나</p>
+
 <p>요정스파는 100% 예약제입니다 워크인은 풀부킹 입구컷. 에이스 관리사 선배정 받고 가셔야 안 망합니다. 텔레그램으로 예약 문의</p>
+
 <p>저도 가성비 라인은 한 달에 두세 번씩 점검 들어갑니다. 요정스파는 코스 구성 자체가 자주 변동되는 매장은 아닌데, 매니저 라인은 출근판 따라서 톤이 좀 움직이는 편이라 마상무이 매주 출근 라인을 확인해 두고 안내합니다. 같은 코스라도 톤 잘 맞추는 매니저가 들어왔는지에 따라 만족도가 달라져서 그렇습니다.</p>
+
 <p>여기 적는 정보, 디시·커뮤니티에서 베껴온 거 아닙니다. 다녀본 기준입니다. 끝까지 읽으면 다낭 요정스파에서 가성비로 때밀이·누루 풀세트 챙기는 법까지 가져가십니다. 마상무 카톡 한 통이면 그게 더 빠릅니다.</p>
-<h2>1. 다낭 요정스파의 본질, 때밀이와 누루 가성비 라인</h2>
+
 <p>요정스파는 다낭 한인 불건마 라인 중 가성비 축을 잡고 가는 매장입니다. 신축 매장의 화려한 시설을 따라가지 않는 대신, 때밀이·누루 코스 구성과 매니저 진행을 단정하게 가져가서 부담 없는 라인으로 끝까지 마무리됩니다.</p>
+
 <p>코스 흐름은 간단합니다. 사우나로 몸을 풀고, 한국식 세신으로 정돈한 다음, 끈적한 바디 누루로 마무리까지 가는 한 흐름입니다. 다낭 다른 가성비 라인에서 흔한 코스 끝 추가 권유 라인이 요정엔 거의 안 들어옵니다.</p>
+
 <p>매장 안 들어가 보면 이렇게 굴러갑니다.</p>
+
 <p>때밀이·누루 코스를 부담 없는 라인업으로 묶은 가성비 운영</p>
+
 <p>사우나·욕조 라인 보유, 코스 도입 단계 몸 풀기 흐름이 자연스러움</p>
+
 <p>한국어 가능 직원 응대, 코스·결제까지 한국어 진행 가능</p>
+
 <p>예약제 운영, 골든타임 매니저 라인 사전 지정 흐름</p>
-<p>원화·베트남동·계좌이체 결제 옵션 폭넓음</p>
+
+<ul class="checklist"><li>원화·베트남동·계좌이체 결제 옵션 폭넓음</li></ul>
+
 <p>인원·코스별로 보면 1~2명이 코스 흐름에 가장 자연스럽고, 출장 일정 짧을 때도 핵심 라인은 챙겨집니다. 단체로 들어가시는 형님들은 사전 예약 단계에서 마상무한테 룸 사이즈·시간대 잡아달라고 말씀해 주십시오.</p>
-<h2>2. 솔직한 단점 (내상 방지)</h2>
+
 <p>다낭 요정스파도 가성비 라인이라고 다 좋은 건 아닙니다. 약점 두세 가지는 짚고 갑니다.</p>
+
 <p>먼저 시설 마감입니다. 신축 매장이 아니라 베드·욕조·사우나 마감 라인이 최신 매장만큼 정돈된 느낌은 아닙니다. 시설 마감이 손님 만족에서 큰 비중을 차지하시면 애플스파 라인이 답이고, 요정은 코스 흐름·가성비로 보시는 게 맞습니다.</p>
-<p>다음으로 매니저 출근판 변동입니다. 가성비 라인 특성상 출근판이 주별·요일별로 도는데, 톤 잘 맞추는 매니저가 빠지는 날이 있습니다. 디시·커뮤니티에 가끔 올라오는 &amp;quot;다낭 요정스파 그날 운이 좋아야 한다&amp;quot; 후기, 십중팔구 사전 지정 없이 들어간 케이스입니다. 매장이 나쁜 게 아니라 톤 잘 맞는 매니저를 운에 맡긴 경우입니다.</p>
+
+<p>다음으로 매니저 출근판 변동입니다. 가성비 라인 특성상 출근판이 주별·요일별로 도는데, 톤 잘 맞추는 매니저가 빠지는 날이 있습니다. 디시·커뮤니티에 가끔 올라오는 "다낭 요정스파 그날 운이 좋아야 한다" 후기, 십중팔구 사전 지정 없이 들어간 케이스입니다. 매장이 나쁜 게 아니라 톤 잘 맞는 매니저를 운에 맡긴 경우입니다.</p>
+
 <p>마지막으로 룸 사이즈입니다. 가성비 매장이라 룸이 다 큰 편은 아니어서, 단체로 들어가시면 동선이 살짝 좁게 느껴지실 수 있습니다. 1~2명 흐름은 문제없습니다.</p>
+
 <p>그래서 마상무 카톡으로 사전 예약을 받으시면 가는 날 출근판 기준으로 톤 잘 맞추는 매니저 라인 직접 챙겨드립니다. 다낭 요정스파에서 내상 안 입는 가장 확실한 방법입니다.</p>
-<h2>3. 코스 안내 (가격은 카톡 문의)</h2>
+
 <p>요정 코스는 가성비 매장답게 흐름이 단정합니다. 가격 숫자는 정책상 본문에 안 박고, 카톡 주시면 마상무이 인원·코스·시간대 기준으로 즉시 안내드립니다.</p>
+
 <p>기본 코스: 사우나·욕조 + 세신 + 바디 누루 한 흐름</p>
+
 <p>풀코스: 기본 코스 + 마무리 라인 시간 확장</p>
+
 <p>세신 강도·매니저 지정 같은 디테일은 입실 전 카톡으로 짚어두시는 게 편합니다. 누루는 매트와 오일까지가 코스이고, 그 이상의 라인은 다루지 않습니다. 다낭 다른 가성비 라인처럼 코스 끝에 추가 권유 들어오는 케이스가 거의 없어 동선이 편합니다.</p>
+
 <p>결제는 카드, 베트남동, 원화, 달러, 계좌이체 다 됩니다. 출장 형님들, 원화·한국 계좌이체가 되니까 환전 손해가 없습니다. 환율 좋은 날 원화로 긁으면 카드 해외수수료보다 유리한 경우도 많은데, 마상무이 그날그날 환율 보고 알려드리니까 직접 계산 안 하셔도 됩니다.</p>
-<h2>4. 실전 예약 노하우와 마상무 버프</h2>
+
 <p>다낭 요정스파는 예약 받고 들어가시는 게 정답입니다. 워크인으로 가면 매니저 라인이 운에 맡겨지고, 가성비 매장이라 골든타임 룸도 빠르게 빠집니다.</p>
+
 <p>타지에서 시간·돈 버리지 마십시오. 마상무 카톡 한 통이면 이걸 다 해결합니다.</p>
+
 <p>하이패스 예약: 코스 라인·룸 사이즈 사전 배정</p>
+
 <p>매니저 에이스 라인: 톤 잘 맞추는 매니저 사전 지정</p>
+
 <p>출근판 사전 확인: 평일·주말 출근 라인 안내</p>
+
 <p>결제·환전 안내: 원화 결제 시 환율 최적 시점</p>
+
 <p>동선·픽업 안내: 팜반동 한인촌·미케 라인 숙소 기준 차량 정리</p>
+
 <p>답변 평균 5분. AI 광고 글이나 디시 후기 헤매지 마시고, 카톡 한 통이면 끝납니다.</p>
-<p>자주 묻는 질문</p>
-<p>Q. 다낭 요정스파 워크인 가능한가요?</p>
-<p>가능은 합니다만 가성비 매장이라 골든타임은 룸이 빠릅니다. 사전 예약이 안전합니다.</p>
-<p>다낭 요정스파 가성비 라인, 마상무 카톡 한 통이면 빠르게 정리해 드립니다. 소개 더보기 요정스파 영업 정보 - 주소·시간·언어 영업시간 12:00 – 02:00 라스트오더 01:00 입장 마감 한국어 가능 (상주 직원 또는 한국어 메뉴) 특징 때밀이·누루 코스 · 가성비 라인 · 사우나 시설 · 한국어 가능 · 예약제 운영 · 원화·동 결제 8 다낭 불건마 23 곳 중 이번주 조회 8 위 · 매주 갱신 Lô9 - H2, Phạm Văn Đồng, An Hải, Đà Nẵng 550000 베트남 주소 복사 Google Maps에서 요정스파 위치 보기 알아두기 주소는 Lô9 - H2, Phạm Văn Đồng, An Hải, Đà Nẵng 550000 베트남, 영업시간은 12:00부터 02:00까지이며 한국어 응대가 가능합니다. 마지막 점검은 운영자가 직접 확인했습니다. 요정스파 메뉴와 코스 안내 코스 구성은 한국에서 받기 어려운 가성비로 짜여 있습니다. 기본 코스부터 스페셜 코스까지 단계별로 잡혀 있고, 커플·일행 단위 패키지도 가능합니다. 코스별 시간과 구성은 소개 글과 문의 안내 기준으로 확인하세요. 요정스파 위치와 가는 법 매장 위치는 Lô9 - H2, Phạm Văn Đồng, An Hải, Đà Nẵng 550000 베트남이며 다낭 메인 호텔가에서 그랩으로 10–20분 거리입니다. 시내 어디서든 그랩 앱으로 매장명을 입력하시면 정확히 잡힙니다. 도보로 오시는 경우 다낭 시내 안내 표지판을 따라 오시거나, 카톡으로 좌표를 받으시면 가장 정확합니다. 이용 안내 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 요정스파 이용 팁 사전 예약: 주말 저녁이나 성수기엔 워크인 시 30–60분 대기가 발생합니다. 카톡으로 시간을 잡으시면 픽업 차량 안내까지 받으실 수 있습니다. 강도 선택: 압의 강도는 약·중·강으로 미리 알려주시면 다음 날 통증을 피하실 수 있습니다. 알러지: 오일·아로마 받으시면 향 알러지 사전 확인이 필요합니다. 요정스파 실제 방문 후기 73개 방문 손님이 직접 남긴 73개 후기입니다. 가짜 후기 필터를 거친 뒤 게시됩니다. 4.6 73 개 후기 5 점 52 4 점 13 3 점 6 2 점 2 1 점 0 최근 후기 “ 잘받았습니다~! 또 연락드릴게요~ ” · 익명7964 · 2026년 8월 방문 손님들이 많이 남긴 점 재방문할래요 27 % 친절해요 26 % 가성비 좋아요 23 % 응대가 빨라요 23 % 사진순 추천순 최신순 별점 높은순 별점 낮은순 익명7964 4.0 2026년 8월 방문 잘받았습니다~! 또 연락드릴게요~ 0 신고 익명5639 5.0 2026년 9월 방문 대만족입니다 좋은마사지였어용 0 신고 익명2597 5.0 2026년 9월 방문 개인약속과 마상무님 소개로 가봤는데 나오는 사람이 들리네요. 장소가 각 각 틀리긴 했지만 그래도 마상무님 소개로 간곳은 확실했습니다. 0 신고 익명1343 5.0 2026년 9월 방문 평일 저녁에 응대가 빠르고 처음부터 끝까지 편했습니다. 서비스 강도도 제 취향에 잘 맞았습니다. 친구한테도 추천할 만함. 0 신고 익명6172 5.0 2026년 9월 방문 30대 직장인입니다. 출장 끝나고 후기 보고 간 건데 기대 이상이었음. 샤워 공간까지 깨끗해서 좋았어요. 친구한테도 추천할 만함. 0 신고 익명6873 4.0 2026년 9월 방문 개인적으로 서비스는 좋았고 시설에서 살짝 아쉬움이 있었습니다. 관리사 스타일이 제 취향과 100% 맞지는 않았음. 그래도 다시 갈 의향 있음 0 신고 익명4031 4.0 2026년 9월 방문 40대 아재입니다ㅎㅎ 근처에 있다가 직원 응대는 친절했고 시간대 선택이 중요할 듯. 시설은 무난하고 직원 응대가 괜찮았어요. 다음에 또 갈 듯. 0 신고 익명7689 5.0 2026년 8월 방문 솔직히 부담스럽게 영업하는 느낌이 없어서 좋았습니다. 서비스 강도도 제 취향에 잘 맞았습니다. 재방문각ㅋㅋ 0 신고 익명3044 5.0 2026년 8월 방문 숙소 들어가기 전에 기다림이 거의 없어서 시간 안 버린 게 좋았음. 예약 시간 맞춰가니 바로 안내받았어요. 재방문 의사 있습니다. 0 신고 익명9985 5.0 2026년 8월 방문 출장 끝나고 부담스럽게 영업하는 느낌이 없어서 좋았습니다. 서비스 강도도 제 취향에 잘 맞았습니다. 다음에 또 갈 듯. 0 신고 후기 73 개 모두 보기 이 업소, 어떠셨어요? 후기 쓰기 별점을 누르면 사진·후기 작성창이 바로 열려요 · 사진 후기 최대 10만P 마상무에게 물어보기 예약금 없음 날짜·인원은 골라도 되고 안 골라도 됩니다. 텔레그램으로 바로 문의 마상무 형님, 언제 가실 예정입니까? 오늘 저녁 12.19 (토) 내일 12.20 (일) 이번 주말 12.19–12.20 날짜 미정 상담으로 다낭 다낭 시내 근처 추천 불건마 요정스파 일정이 안 맞으시면 같은 다낭 마사지 매장 중 분위기·가격이 비슷한 곳을 보세요. 전체보기 사진 3 VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이발소. 방 지정은 마상무 카톡으로 미리 걸어드립니다. 사진 6 청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. 예약은 마상무 카톡으로. 사진 3 빨간그네 4.7 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답. 사진 6 수사우나 4.7 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답. 다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026 - 돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교. 한인 직영 라인(화월루·돈키호테·빨간그네·애플·수사우나·사쿠라·요정) VIP 룸·스윙 코스·누루·가성비 타입별, 이발소 마사지까지. 마상무 카톡 한 통으로 본인 취향 매칭. 다낭 유흥·밤문화 총정리 2026 - 숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리. 가라오케·불건마·출장·에코걸·황제투어 카테고리별 1티어 매장과 동선까지. 마상무 카톡 한 통으로 다낭 유흥 다 중개. 다낭 다른 유흥도 둘러보기 다낭 불건마 다낭 가라오케 다낭 착석바 다낭 클럽 다낭 에코걸 다낭 출장마사지 베트남 마상무 가이드 다낭 불건마 요정스파 텔레그램으로 문의</p>
+
+<div class="keybox"><h2>❓ 자주 묻는 질문</h2><div class="qa"><h3>Q. 다낭 요정스파 워크인 가능한가요?</h3><p>가능은 합니다만 가성비 매장이라 골든타임은 룸이 빠릅니다. 사전 예약이 안전합니다.</p></div></div>
+
+<div class="info-card">
+<h2>🪪 영업 정보</h2>
+<ul class="spec">
+<li><b>영업시간</b> 12:00 – 02:00</li>
+<li><b>라스트오더</b> 01:00 입장 마감</li>
+<li><b>언어</b> 한국어 가능</li>
+<li><b>특징</b> 때밀이·누루 코스 · 가성비 라인 · 사우나 시설 ·   · 예약제 운영 · 원화·동 결제</li>
+<li><b>포지션</b> 8 다낭 불건마 23 곳 중 이번주 조회 8 위 · 매주 갱신</li>
+</ul>
+<p class="addrline">📌 요정스파 영업 정보 - 주소·시간·언어     한국어 가능 (상주 직원 또는 한국어 메뉴)     Lô9 - H2, Phạm Văn Đồng, An Hải, Đà Nẵng 550000 베트남  알아두기 주소는 Lô9 - H2, Phạm Văn Đồng, An Hải, Đà Nẵng 550000 베트남, 영업시간은 12:00부터 02:00까지이며 한국어 응대가 가능합니다. 마지막 점검은 운영자가 직접 확인했습니다. 요정스파</p>
+</div>
+
+<h2>🧾 메뉴와 코스 안내</h2>
+<p>코스 구성은 한국에서 받기 어려운 가성비로 짜여 있습니다. 기본 코스부터 스페셜 코스까지 단계별로 잡혀 있고, 커플·일행 단위 패키지도 가능합니다. 코스별 시간과 구성은 소개 글과 문의 안내 기준으로 확인하세요. 요정스파</p>
+
+<h2>📍 위치와 가는 법</h2>
+<p>매장 위치는 Lô9 - H2, Phạm Văn Đồng, An Hải, Đà Nẵng 550000 베트남이며 다낭 메인 호텔가에서 그랩으로 10–20분 거리입니다. 시내 어디서든 그랩 앱으로 매장명을 입력하시면 정확히 잡힙니다. 도보로 오시는 경우 다낭 시내 안내 표지판을 따라 오시거나, 카톡으로 좌표를 받으시면 가장 정확합니다.</p>
+
+<div class="note">💡 <b>이용 안내</b> — 예약 시 “마상무가이드 보고 왔다” 고 말씀해주시면 예약 혜택·후기 쿠폰이 적용됩니다. 예약 시간 15분 초과 시 자동 취소될 수 있습니다. 과음·비매너는 예약이 제한됩니다. 요정스파</div>
+
+<h2>🔥 이용 팁</h2>
+<p>사전 예약: 주말 저녁이나 성수기엔 워크인 시 30–60분 대기가 발생합니다. 카톡으로 시간을 잡으시면 픽업 차량 안내까지 받으실 수 있습니다. 강도 선택: 압의 강도는 약·중·강으로 미리 알려주시면 다음 날 통증을 피하실 수 있습니다. 알러지: 오일·아로마 받으시면 향 알러지 사전 확인이 필요합니다. 요정스파</p>
+
+<h2>💬 실제 방문 후기 (73개)</h2>
+<div class="review-summary"><span class="big">4.6</span><span class="cnt">후기 73개</span><div class="bars"><div class="bar"><i>5점</i><div class="track"><div class="fill" style="width:100%"></div></div><b>52</b></div><div class="bar"><i>4점</i><div class="track"><div class="fill" style="width:25%"></div></div><b>13</b></div><div class="bar"><i>3점</i><div class="track"><div class="fill" style="width:12%"></div></div><b>6</b></div><div class="bar"><i>2점</i><div class="track"><div class="fill" style="width:4%"></div></div><b>2</b></div><div class="bar"><i>1점</i><div class="track"><div class="fill" style="width:0%"></div></div><b>0</b></div></div></div>
+<div class="featq">“잘받았습니다~! 또 연락드릴게요~”<span>· 익명7964 · 2026년 8월 방문</span></div>
+<div class="featrow"><span class="chip">재방문할래요 <b>27%</b></span><span class="chip">친절해요 <b>26%</b></span><span class="chip">좋아요 <b>23%</b></span><span class="chip">빨라요 <b>23%</b></span><span class="chip">취향과 <b>100%</b></span></div>
+<div class="reviews">
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명7964 · 2026년 8월 방문</span></div><p>잘받았습니다~! 또 연락드릴게요~</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명5639 · 2026년 9월 방문</span></div><p>대만족입니다 좋은마사지였어용</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명2597 · 2026년 9월 방문</span></div><p>개인약속과 마상무님 소개로 가봤는데 나오는 사람이 들리네요. 장소가 각 각 틀리긴 했지만 그래도 마상무님 소개로 간곳은 확실했습니다.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명1343 · 2026년 9월 방문</span></div><p>평일 저녁에 응대가 빠르고 처음부터 끝까지 편했습니다. 서비스 강도도 제 취향에 잘 맞았습니다. 친구한테도 추천할 만함.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명6172 · 2026년 9월 방문</span></div><p>30대 직장인입니다. 출장 끝나고 후기 보고 간 건데 기대 이상이었음. 샤워 공간까지 깨끗해서 좋았어요. 친구한테도 추천할 만함.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명6873 · 2026년 9월 방문</span></div><p>개인적으로 서비스는 좋았고 시설에서 살짝 아쉬움이 있었습니다. 관리사 스타일이 제 취향과 100% 맞지는 않았음. 그래도 다시 갈 의향 있음</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★☆ 4.0</span><span class="rmeta">익명4031 · 2026년 9월 방문</span></div><p>40대 아재입니다ㅎㅎ 근처에 있다가 직원 응대는 친절했고 시간대 선택이 중요할 듯. 시설은 무난하고 직원 응대가 괜찮았어요. 다음에 또 갈 듯.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명7689 · 2026년 8월 방문</span></div><p>솔직히 부담스럽게 영업하는 느낌이 없어서 좋았습니다. 서비스 강도도 제 취향에 잘 맞았습니다. 재방문각ㅋㅋ</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명3044 · 2026년 8월 방문</span></div><p>숙소 들어가기 전에 기다림이 거의 없어서 시간 안 버린 게 좋았음. 예약 시간 맞춰가니 바로 안내받았어요. 재방문 의사 있습니다.</p></div>
+<div class="review"><div class="rhead"><span class="rstar">★★★★★ 5.0</span><span class="rmeta">익명9985 · 2026년 8월 방문</span></div><p>출장 끝나고 부담스럽게 영업하는 느낌이 없어서 좋았습니다. 서비스 강도도 제 취향에 잘 맞았습니다. 다음에 또 갈 듯.</p></div>
+</div>
+
+<h2>✍️ 이 업소, 어떠셨나요?</h2>
+<p class="lead">아래 댓글창에서 별점과 경험을 공유해주세요. <strong>별점을 누르면 사진·후기 작성창이 바로 열려요.</strong></p>
+
+<h2>🗺️ 다낭 불건마 다른 매장 비교</h2>
+
+<div class="relgrid"><div class="relcard"><b>VIP감성이발소 다낭 시내 · 이발 리클라이닝 체어 3대 이발 시술석에 2인룸, 베드 여섯 대 다인실까지 붙은 다낭 복합형 이</b></div>
+<div class="relcard"><b>청룡열차 호텔 내 · 호텔 내부 럭셔리 호텔 내부 럭셔리 청룡열차 마사지. 투핸드 포핸드 코스와 우수한 관리사가 강점입니다. </b></div>
+<a class="relcard" href="red-swing-spa.html"><b>빨간그네</b><span>4.7점 · 후기 94 · 미케비치 · 스윙 코스 시그니처 스윙 코스 하나로 다낭 불건마 판도 바꾼 곳. 예약 없으면 입구컷, 마상무 카톡 한 통이 답.</span></a>
+<a class="relcard" href="su-sauna.html"><b>수사우나</b><span>4.7점 · 후기 86 · 다낭 시내 · 누루 명가 계열 다낭 수사우나 하노이 누루 명가 계열, 매니저 출근 선택폭 상위권에 누루 코스 안정적입니다. 한국어 직원 상주 예약제, 정찰제 안내라 형님들 부담 없이 즐기실 수 있습니다. 마상무 카톡 한 통이 답.</span></a></div>
+
+<h2>📚 관련 가이드</h2>
+
+<div class="relgrid"><a class="relcard" href="../guide/danang-massage-guide.html"><b>다낭 불건마 추천 가이드 다낭 불건마 추천 TOP 7 비교 2026</b><span>돈키호테·빨간그네·애플스파 한인 직영 후기 다낭 불건마 추천 TOP 7 솔직 비교.</span></a>
+<a class="relcard" href="../guide/danang-nightlife-guide.html"><b>다낭 유흥·밤문화 총정리 2026</b><span>숙소별 동선·일정별 코스·물가 다낭 밤문화 한 판 정리.</span></a>
+<a class="relcard" href="../category/massage.html"><b>전체 카테고리 보기</b><span>다낭 불건마</span></a></div>
+
+<div class="tagrow"><a href="../category/massage.html">다낭 불건마</a><a href="../category/karaoke.html">다낭 가라오케</a><a href="../category/bar.html">다낭 착석바</a><a href="../category/club.html">다낭 클럽</a><a href="../category/etc.html">다낭 에코걸</a><a href="../category/pool-villa.html">다낭 풀빌라</a></div>
 </div>
 <div class="community">
 <h2>💬 커뮤니티 후기 & 댓글</h2>
