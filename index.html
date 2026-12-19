@@ -24,6 +24,10 @@ nav.topnav{display:flex;gap:4px;overflow-x:auto}nav.topnav a{color:var(--muted);
 .tab{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:8px 15px;border-radius:20px;cursor:pointer;white-space:nowrap;font-size:0.83rem;transition:.15s}
 .tab.active,.tab:hover{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-color:transparent;box-shadow:0 4px 16px rgba(255,77,109,.35)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px;padding-bottom:20px}
+.catgrid{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:20px}
+.catpill{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:9px 16px;font-size:0.86rem;font-weight:700;color:var(--text);text-decoration:none;transition:.15s;display:inline-flex;align-items:center;gap:7px}
+.catpill span{color:var(--gold);font-size:0.76rem;font-weight:800}
+.catpill:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.4)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-4px) scale(1.01);border-color:var(--accent);box-shadow:0 12px 32px rgba(0,0,0,.5),0 0 0 1px rgba(255,77,109,.3)}
 .card .thumb{aspect-ratio:16/10;background:var(--panel2);position:relative;overflow:hidden}
@@ -63,28 +67,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:v
 <div class="hero"><h1>🌙 다낭 <em>밤문화</em> 가이드</h1>
 <p>불건마 · 가라오케 · 카지노 · 클럽 · 풀빌라 — 다낭 한인 검증 업소 54곳을 한 곳에서.</p>
 <div class="stats"><div class="stat"><b>54</b>검증 업소</div><div class="stat"><b>정찰제</b>바가지 없음</div><div class="stat"><b>한국어</b>상담 가능</div></div></div>
-<h2 style="margin:18px 0 6px;font-size:1.08rem">카테고리</h2><div class="grid"><a class="card" href="./category/massage.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/323-massage.webp" alt="불건마"></div>
-<div class="body"><div class="row"><span class="catbadge">불건마</span><span class="stars">23곳</span></div>
-<h3>불건마</h3><p>다낭 불건마 검증 업소 23곳 한눈에 보기</p></div></a><a class="card" href="./category/karaoke.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/audi-karaoke.webp" alt="가라오케"></div>
-<div class="body"><div class="row"><span class="catbadge">가라오케</span><span class="stars">12곳</span></div>
-<h3>가라오케</h3><p>다낭 가라오케 검증 업소 12곳 한눈에 보기</p></div></a><a class="card" href="./category/casino.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/club88-casino.webp" alt="카지노"></div>
-<div class="body"><div class="row"><span class="catbadge">카지노</span><span class="stars">6곳</span></div>
-<h3>카지노</h3><p>다낭 카지노 검증 업소 6곳 한눈에 보기</p></div></a><a class="card" href="./category/club.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/bloom-nightclub.webp" alt="클럽"></div>
-<div class="body"><div class="row"><span class="catbadge">클럽</span><span class="stars">2곳</span></div>
-<h3>클럽</h3><p>다낭 클럽 검증 업소 2곳 한눈에 보기</p></div></a><a class="card" href="./category/bar.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/boss-bar.webp" alt="바"></div>
-<div class="body"><div class="row"><span class="catbadge">바</span><span class="stars">4곳</span></div>
-<h3>바</h3><p>다낭 바 검증 업소 4곳 한눈에 보기</p></div></a><a class="card" href="./category/pool-villa.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/danang-family-pool-villa.webp" alt="풀빌라"></div>
-<div class="body"><div class="row"><span class="catbadge">풀빌라</span><span class="stars">4곳</span></div>
-<h3>풀빌라</h3><p>다낭 풀빌라 검증 업소 4곳 한눈에 보기</p></div></a><a class="card" href="./category/etc.html">
-<div class="thumb"><img loading="lazy" src="./assets/img/danang-fox-ecogirl.webp" alt="기타 유흥"></div>
-<div class="body"><div class="row"><span class="catbadge">기타 유흥</span><span class="stars">3곳</span></div>
-<h3>기타 유흥</h3><p>다낭 기타 유흥 검증 업소 3곳 한눈에 보기</p></div></a></div>
+<h2 style="margin:18px 0 6px;font-size:1.08rem">카테고리</h2><div class="catgrid"><a class="catpill" href="./category/massage.html">불건마<span>23곳</span></a><a class="catpill" href="./category/karaoke.html">가라오케<span>12곳</span></a><a class="catpill" href="./category/casino.html">카지노<span>6곳</span></a><a class="catpill" href="./category/club.html">클럽<span>2곳</span></a><a class="catpill" href="./category/bar.html">바<span>4곳</span></a><a class="catpill" href="./category/pool-villa.html">풀빌라<span>4곳</span></a><a class="catpill" href="./category/etc.html">기타 유흥<span>3곳</span></a></div>
 <h2 style="margin:18px 0 6px;font-size:1.08rem">⭐ 이번 주 인기 업소</h2><div class="grid"><a class="card" href="./shop/red-swing-spa.html">
 <div class="thumb"><img loading="lazy" src="./assets/img/red-swing-spa.webp" alt="다낭 빨간그네 마사지, 스윙 코스 시그니처 한인 가이드"></div>
 <div class="body"><div class="row"><span class="catbadge">불건마</span><span class="stars">⭐ 4.7</span></div>
